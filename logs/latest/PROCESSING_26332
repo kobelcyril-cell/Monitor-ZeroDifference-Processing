@@ -77,3 +77,10 @@ No station excluded in MAUPRP.
 Number of station observation files for session 3320: 80; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in E=-52.27. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station PALM: soft limit 30 m exceeded in U=31.33; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in E=91.91. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station TWTF: soft limit 30 m exceeded in N=30.31, U=34.85; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
