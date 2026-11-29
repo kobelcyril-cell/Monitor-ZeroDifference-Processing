@@ -1,0 +1,161 @@
+
+=== STATION_SELECTION started ===
+V_NSTA = 80
+Deleted observation files from 155 stations
+=== STATION_SELECTION finished ===
+
+=== CHECK_OBSENTRIES started ===
+Found 1836 station entries in IGC20.CRD
+Found 80 observation files in RAW
+Deleted 0 files without matching entries
+=== CHECK_OBSENTRIES finished ===
+==== NUMBER OF STATIONS ====
+Number of observation files: 80
+=========================
+
+=== CHECK_SAT_RMS started ===
+Checking file: ORBGEN_APR3310.OUT
+RMS soft limit: 5 m; hard limit: 15 m
+-> Large RMS (5.43 m) of a priori orbit for satellite 12. Keep an eye on this.
+Satellites with RMS above soft limit (warning only): 12
+No satellites above hard limit or with invalid RMS were detected.
+=== CHECK_SAT_RMS finished ===
+
+=== CHECK_SAT_GAPS started ===
+Checking file: SMT263310.SMC
+Few observations for satellite 218 - Satellite not excluded
+No data gaps detected in PHASE OBSERVATIONS.
+=== CHECK_SAT_GAPS finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3310: 79; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+==== DELETE OUTLIER OBS FILES ====
+CODXTR file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/CODXTR.26_3310
+Timestamp  : Sat Nov 28 05:27:54 2026
+No stations with >50% bad observations found.
+Total deleted files: 0
+=========================
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3310: 79; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263310.OUT
+Stations: 79 | Outlier candidates: 0
+HELMR1 RMS: 79.60 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -9.810              47.769                  573.232
+    E         -6.150              59.497                  713.961
+    U         -2.130              38.548                  462.571
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3310: 79; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+
+=== CHECK PROCESS: PHASE-SCREENING started ===
+Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26331/Code_only_clock_estimation_bad_obs.txt
+All satellites look healthy: for every satellite, combined L1/L2 BAD observations do not exceed OK observations.
+=== CHECK PROCESS: PHASE-SCREENING finished ===
+
+=== CHECK_MAUPRP_DEL started ===
+Checking file: MPR263310.DEL
+No station excluded in MAUPRP.
+=== CHECK_MAUPRP_DEL finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3310: 79; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=71.42. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station JDPR: hard limit 50 m exceeded in E=-78.84. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in U=33.73; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=33.60; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+
+=== CHECK_AR_SAT started ===
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+=== CHECK_AR_SAT finished ===
+
+=== CHECK PROCESS: AR started ===
+Checking satellite coverage in PHACOR263310.OUT
+Checked 90 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
+=== CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Monitor station MIZU: soft limit 30 m exceeded in U=37.39; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=31.54; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.140        154      1485411        65928
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         4523           83.9
+GAL         3221           86.5
+BEI         2846           86.3
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2283391      2222758       2.7%
+GLO   23        1608689      1559631       3.0%
+GAL   30        2016332      1879889       6.8%
+BEI   30        1719518      1676484       2.5%
+QZS   3          195257       190656       2.4%
+tot   118       7823187      7529418       3.8%
+==============================================
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=64.28. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station ALIC: soft limit 30 m exceeded in N=-32.88; hard limit not exceeded.
+Monitor station INEG: soft limit 30 m exceeded in E=36.65; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-76.46. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station KARR: hard limit 50 m exceeded in E=181.17, U=-59.11. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station KAT1: soft limit 30 m exceeded in N=-45.25, E=-30.27, U=37.13; hard limit not exceeded.
+Monitor station MARS: soft limit 30 m exceeded in U=-36.10; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=45.60; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=31.10; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=77.51. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=44.01, U=-37.98; hard limit not exceeded.
+Monitor station TIDB: soft limit 30 m exceeded in U=30.58; hard limit not exceeded.
+Excluded station TWTF: hard limit 50 m exceeded in U=52.19. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station YARR: hard limit 50 m exceeded in E=142.11. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     5.670        588      5125421       148730
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        14552           88.2
+GAL        10224           89.1
+BEI         7939           87.9
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2893087      2775532       4.1%
+GLO   23        2032809      1945893       4.3%
+GAL   30        2491891      2306015       7.5%
+BEI   30        2071303      2002561       3.3%
+QZS   3          222492       216696       2.6%
+tot   118       9711582      9246697       4.8%
+==============================================
