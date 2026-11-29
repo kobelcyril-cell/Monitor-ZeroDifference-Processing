@@ -43,3 +43,17 @@ Total deleted files: 0
 Number of station observation files for session 3320: 80; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263320.OUT
+Stations: 80 | Outlier candidates: 0
+HELMR1 RMS: 64.40 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -1.800              51.165                  613.974
+    E          3.585              57.288                  687.452
+    U         -3.845              51.053                  612.640
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
