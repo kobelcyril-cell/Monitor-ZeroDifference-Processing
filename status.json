@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:28:01.959162",
+  "updated": "2026-11-30T08:30:02.693820",
   "PREPARATION": [
     {
       "session_id": "263330",
@@ -139,7 +139,7 @@
           "id": "121",
           "name": "ZD_WAIT",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "122",
@@ -244,7 +244,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 28
+      "progress": 32
     }
   ],
   "FINISHF": [
