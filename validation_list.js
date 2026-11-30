@@ -15,6 +15,7 @@ window.validation_plots = [
     "Helmert_residuals_map_Final_station_network_3day.png",
     "Helmert_residuals_map_Reduced_station_network_1day.png",
     "Helmert_residuals_map_Reduced_station_network_3day.png",
+    "Linfit_clocks_box.png",
     "Linfit_clocks_Final_station_network_1day.png",
     "Linfit_clocks_Final_station_network_3day.png",
     "Linfit_clocks_Reduced_station_network_1day.png",
