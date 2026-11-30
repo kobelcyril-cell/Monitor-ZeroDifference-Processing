@@ -121,3 +121,38 @@ GPS         4654           83.8
 GAL         3153           85.0
 BEI         2880           86.6
 =============================================================
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=62.60. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station ALIC: hard limit 50 m exceeded in N=-50.34. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station DARW: hard limit 50 m exceeded in N=88.14. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station INEG: soft limit 30 m exceeded in E=43.52; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-75.35. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in E=45.15; hard limit not exceeded.
+Monitor station NYA1: soft limit 30 m exceeded in U=-42.37; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=74.93. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=46.82, U=-42.81; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=46.77; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     5.320        590      5065477       148547
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        14772           88.4
+GAL        10397           89.0
+BEI         7987           88.2
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2891962      2767630       4.3%
+GLO   23        2004537      1912930       4.6%
+GAL   30        2477117      2287518       7.7%
+BEI   30        2073705      2001348       3.5%
+QZS   3          237740       230630       3.0%
+tot   118       9685061      9200056       5.0%
+==============================================
