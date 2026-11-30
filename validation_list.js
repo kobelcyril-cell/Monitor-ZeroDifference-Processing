@@ -35,6 +35,7 @@ window.validation_plots = [
     "plotGPSXTR_RMS_Final_station_network_3day.png",
     "plotGPSXTR_RMS_Reduced_station_network_1day.png",
     "plotGPSXTR_RMS_Reduced_station_network_3day.png",
+    "plotGPSXTR_RMS_TEST.png",
     "plotSTDELE_Final_station_network_1day.png",
     "plotSTDELE_Final_station_network_3day.png",
     "plotSTDELE_Reduced_station_network_1day.png",
