@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:59:01.277659",
+  "updated": "2026-11-30T09:00:02.208372",
   "PREPARATION": [
     {
       "session_id": "263330",
@@ -145,7 +145,7 @@
           "id": "300",
           "name": "ZD_TRPMERGE",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
@@ -196,7 +196,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 30
+      "progress": 38
     }
   ]
 }
