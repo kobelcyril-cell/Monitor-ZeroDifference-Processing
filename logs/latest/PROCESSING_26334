@@ -139,3 +139,17 @@ Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/resear
 SATCRX 5 5 entry processed for 1 satellite(s): 406
 PHACOR iteration ITER3 completed.
 === CHECK_AR_SAT finished ===
+
+=== CHECK_AR_SAT started ===
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 406 (MEDIAN=0.057) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.964) -> AR exclusion required
+Satellite 407 is DEGRADED but has sufficient 187 observations (>=100), MEDIAN=0.056, MAX=1.963 -> no AR exclusion
+Satellite 408 is DEGRADED but has sufficient 179 observations (>=100), MEDIAN=0.052, MAX=1.963 -> no AR exclusion
+Next PHACOR iteration: ITER4
+WARNING: Maximum number of PHACOR iterations (3) already reached.
+WARNING: Further satellite exclusion would be required for satellite(s): 406
+WARNING: No SATCRX entry will be created.
+WARNING: CHECK_AR_SAT will NOT jump back for another iteration.
+=== CHECK_AR_SAT finished with WARNING ===
