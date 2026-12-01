@@ -136,3 +136,25 @@ Monitor station TWTF: soft limit 30 m exceeded in U=47.10; hard limit not exceed
 Monitor station YAR3: soft limit 30 m exceeded in N=42.62; hard limit not exceeded.
 Excluded station YARR: hard limit 50 m exceeded in N=67.58. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     5.200        588      5069459       148324
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        14653           88.4
+GAL        10195           89.1
+BEI         7867           88.0
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2839542      2722191       4.1%
+GLO   23        1994298      1908206       4.3%
+GAL   30        2433023      2248226       7.6%
+BEI   30        2052903      1985298       3.3%
+QZS   3          245873       240608       2.1%
+tot   118       9565639      9104529       4.8%
+==============================================
