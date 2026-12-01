@@ -78,3 +78,10 @@ Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
 
 === CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=58.54. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station JDPR: hard limit 50 m exceeded in E=-76.26. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station PALM: soft limit 30 m exceeded in U=33.37; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in E=85.19. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SOLO: soft limit 30 m exceeded in E=-32.96; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=38.48; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
