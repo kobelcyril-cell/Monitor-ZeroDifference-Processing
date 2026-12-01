@@ -153,3 +153,8 @@ WARNING: Further satellite exclusion would be required for satellite(s): 406
 WARNING: No SATCRX entry will be created.
 WARNING: CHECK_AR_SAT will NOT jump back for another iteration.
 === CHECK_AR_SAT finished with WARNING ===
+
+=== CHECK PROCESS: AR started ===
+Checking satellite coverage in PHACOR263340.OUT
+Checked 90 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
+=== CHECK PROCESS: AR finished ===
