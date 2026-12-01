@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:01:04.280969",
+  "updated": "2026-12-01T15:02:04.603121",
   "PREPARATION": [
     {
       "session_id": "263340",
@@ -242,13 +242,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -293,7 +293,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263180",
@@ -333,13 +333,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -384,7 +384,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263190",
@@ -424,13 +424,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -475,7 +475,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263220",
@@ -606,13 +606,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -657,7 +657,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263240",
@@ -697,13 +697,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -748,7 +748,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263290",
@@ -788,13 +788,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -839,7 +839,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263300",
@@ -879,13 +879,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -930,7 +930,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     },
     {
       "session_id": "263310",
@@ -970,13 +970,13 @@
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -1021,7 +1021,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 35
+      "progress": 42
     }
   ]
 }
