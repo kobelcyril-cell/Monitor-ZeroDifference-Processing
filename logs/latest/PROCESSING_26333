@@ -122,3 +122,17 @@ GPS         4525           85.0
 GAL         3140           86.9
 BEI         2898           86.0
 =============================================================
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=61.43. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station AUCK: soft limit 30 m exceeded in E=39.50, U=30.05; hard limit not exceeded.
+Monitor station INEG: soft limit 30 m exceeded in E=38.97; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-75.03. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in E=41.07; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=74.60. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=48.44, U=-41.14; hard limit not exceeded.
+Monitor station SEYG: soft limit 30 m exceeded in E=-30.18; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=47.10; hard limit not exceeded.
+Monitor station YAR3: soft limit 30 m exceeded in N=42.62; hard limit not exceeded.
+Excluded station YARR: hard limit 50 m exceeded in N=67.58. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
