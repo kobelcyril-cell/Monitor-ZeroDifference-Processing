@@ -104,3 +104,11 @@ Monitor station MIZU: soft limit 30 m exceeded in U=40.16; hard limit not exceed
 Monitor station SOLO: soft limit 30 m exceeded in E=-33.94; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
 PHACOR failed; retrying without check for phase jumps
+
+=== CHECK_AR_SAT started ===
+Found 1 DEGRADED satellite(s): 428
+BeiDou: found 1 DEGRADED satellite(s): 428
+Satellite 428 is DEGRADED but has sufficient 290 observations (>=100), MEDIAN=0.057, MAX=1.101 -> no AR exclusion
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+=== CHECK_AR_SAT finished ===
