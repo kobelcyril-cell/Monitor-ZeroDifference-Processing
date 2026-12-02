@@ -1,0 +1,460 @@
+
+=== STATION_SELECTION started ===
+V_NSTA = 80
+Deleted observation files from 158 stations
+=== STATION_SELECTION finished ===
+
+=== CHECK_OBSENTRIES started ===
+Found 1836 station entries in IGC20.CRD
+Found 80 observation files in RAW
+Deleted 0 files without matching entries
+=== CHECK_OBSENTRIES finished ===
+==== NUMBER OF STATIONS ====
+Number of observation files: 80
+=========================
+
+=== CHECK_SAT_RMS started ===
+Checking file: ORBGEN_APR3340.OUT
+RMS soft limit: 5 m; hard limit: 15 m
+No satellites above hard limit or with invalid RMS were detected.
+=== CHECK_SAT_RMS finished ===
+
+=== CHECK_SAT_GAPS started ===
+Checking file: SMT263340.SMC
+Few observations for satellite 214 - Satellite not excluded
+Few observations for satellite 218 - Satellite not excluded
+Few observations for satellite 434 - Satellite not excluded
+No data gaps detected in PHASE OBSERVATIONS.
+=== CHECK_SAT_GAPS finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3340: 80; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+==== DELETE OUTLIER OBS FILES ====
+CODXTR file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/CODXTR.26_3340
+Timestamp  : Tue Dec  1 05:21:47 2026
+No stations with >50% bad observations found.
+Total deleted files: 0
+=========================
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3340: 80; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263340.OUT
+Stations: 80 | Outlier candidates: 0
+HELMR1 RMS: 72.78 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N          5.030              49.941                  599.297
+    E         -7.150              61.002                  732.019
+    U        -14.565              42.825                  513.899
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3340: 80; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+
+=== CHECK PROCESS: PHASE-SCREENING started ===
+Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26334/Code_only_clock_estimation_bad_obs.txt
+All satellites look healthy: for every satellite, combined L1/L2 BAD observations do not exceed OK observations.
+=== CHECK PROCESS: PHASE-SCREENING finished ===
+
+=== CHECK_MAUPRP_DEL started ===
+Checking file: MPR263340.DEL
+No station excluded in MAUPRP.
+=== CHECK_MAUPRP_DEL finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3340: 80; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=58.54. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station JDPR: hard limit 50 m exceeded in E=-76.26. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station PALM: soft limit 30 m exceeded in U=33.37; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in E=85.19. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SOLO: soft limit 30 m exceeded in E=-32.96; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=38.48; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+
+=== CHECK_AR_SAT started ===
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 406 (MEDIAN=0.057) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.964) -> AR exclusion required
+Satellite 407 is DEGRADED but has sufficient 187 observations (>=100), MEDIAN=0.056, MAX=1.963 -> no AR exclusion
+Satellite 408 is DEGRADED but has sufficient 179 observations (>=100), MEDIAN=0.052, MAX=1.963 -> no AR exclusion
+Next PHACOR iteration: ITER1
+Archived PHACOR log:
+  /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263340.OUT
+  -> /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263340_ITER1.OUT
+Processing satellite 406: DEGRADED, OBS=186, MEDIAN=0.057, MAX=1.964
+Deleted 77 OUT-files matching *3340_NLB.OUT
+Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+SATCRX 5 5 entry processed for 1 satellite(s): 406
+PHACOR iteration ITER1 completed.
+=== CHECK_AR_SAT finished ===
+
+=== CHECK_AR_SAT started ===
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 406 (MEDIAN=0.057) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.964) -> AR exclusion required
+Satellite 407 is DEGRADED but has sufficient 187 observations (>=100), MEDIAN=0.056, MAX=1.963 -> no AR exclusion
+Satellite 408 is DEGRADED but has sufficient 179 observations (>=100), MEDIAN=0.052, MAX=1.963 -> no AR exclusion
+Next PHACOR iteration: ITER2
+Archived PHACOR log:
+  /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263340.OUT
+  -> /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263340_ITER2.OUT
+Processing satellite 406: DEGRADED, OBS=186, MEDIAN=0.057, MAX=1.964
+Deleted 77 OUT-files matching *3340_NLB.OUT
+Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+SATCRX 5 5 entry processed for 1 satellite(s): 406
+PHACOR iteration ITER2 completed.
+=== CHECK_AR_SAT finished ===
+
+=== CHECK_AR_SAT started ===
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 406 (MEDIAN=0.057) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.964) -> AR exclusion required
+Satellite 407 is DEGRADED but has sufficient 187 observations (>=100), MEDIAN=0.056, MAX=1.963 -> no AR exclusion
+Satellite 408 is DEGRADED but has sufficient 179 observations (>=100), MEDIAN=0.052, MAX=1.963 -> no AR exclusion
+Next PHACOR iteration: ITER3
+Archived PHACOR log:
+  /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263340.OUT
+  -> /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263340_ITER3.OUT
+Processing satellite 406: DEGRADED, OBS=186, MEDIAN=0.057, MAX=1.964
+Deleted 77 OUT-files matching *3340_NLB.OUT
+Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+SATCRX 5 5 entry processed for 1 satellite(s): 406
+PHACOR iteration ITER3 completed.
+=== CHECK_AR_SAT finished ===
+
+=== CHECK_AR_SAT started ===
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 406 (MEDIAN=0.057) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.964) -> AR exclusion required
+Satellite 407 is DEGRADED but has sufficient 187 observations (>=100), MEDIAN=0.056, MAX=1.963 -> no AR exclusion
+Satellite 408 is DEGRADED but has sufficient 179 observations (>=100), MEDIAN=0.052, MAX=1.963 -> no AR exclusion
+Next PHACOR iteration: ITER4
+WARNING: Maximum number of PHACOR iterations (3) already reached.
+WARNING: Further satellite exclusion would be required for satellite(s): 406
+WARNING: No SATCRX entry will be created.
+WARNING: CHECK_AR_SAT will NOT jump back for another iteration.
+=== CHECK_AR_SAT finished with WARNING ===
+
+=== CHECK PROCESS: AR started ===
+Checking satellite coverage in PHACOR263340.OUT
+Checked 90 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
+=== CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Monitor station PALM: soft limit 30 m exceeded in U=30.05; hard limit not exceeded.
+Monitor station SOLO: soft limit 30 m exceeded in E=-30.42; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=42.10; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.150        154      1480955        65919
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2251243      2197128       2.4%
+GLO   23        1574421      1529982       2.8%
+GAL   30        1979145      1844300       6.8%
+BEI   30        1746661      1706027       2.3%
+QZS   3          219766       215163       2.1%
+tot   118       7771236      7492600       3.6%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         4499           84.1
+GAL         3150           86.9
+BEI         2980           86.3
+=============================================================
+
+=== ZD_CHECK_PPP_RMS started: 20263340 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC (mtime 1796193370); FIN >= 20 and FIN >= 5 x EDL
+ABMF skipped: missing float or final statistics
+ABPO skipped: missing float or final statistics
+AC24 skipped: missing float or final statistics
+ACRG skipped: missing float or final statistics
+ALBH skipped: missing float or final statistics
+ALGO skipped: missing float or final statistics
+AREQ skipped: missing float or final statistics
+ARHT skipped: missing float or final statistics
+ARUA skipped: missing float or final statistics
+ASCG skipped: missing float or final statistics
+ASPA skipped: missing float or final statistics
+AUCK skipped: missing float or final statistics
+BADG skipped: missing float or final statistics
+BAKE skipped: missing float or final statistics
+BBYS skipped: missing float or final statistics
+BELE skipped: missing float or final statistics
+BJFS skipped: missing float or final statistics
+BNDY skipped: missing float or final statistics
+BOAV skipped: missing float or final statistics
+BOGO skipped: missing float or final statistics
+BOR1 skipped: missing float or final statistics
+BRAZ skipped: missing float or final statistics
+BREW skipped: missing float or final statistics
+BRST skipped: missing float or final statistics
+BRUX skipped: missing float or final statistics
+BUCU skipped: missing float or final statistics
+CAGS skipped: missing float or final statistics
+CCJ2 skipped: missing float or final statistics
+CEDU skipped: missing float or final statistics
+CHAN skipped: missing float or final statistics
+CHPG skipped: missing float or final statistics
+CHUM skipped: missing float or final statistics
+COTE skipped: missing float or final statistics
+CRO1 skipped: missing float or final statistics
+CUIB skipped: missing float or final statistics
+DLF1 skipped: missing float or final statistics
+DRAO skipped: missing float or final statistics
+DUBO skipped: missing float or final statistics
+DYNG skipped: missing float or final statistics
+EBRE skipped: missing float or final statistics
+FAIR skipped: missing float or final statistics
+FLIN skipped: missing float or final statistics
+FRDN skipped: missing float or final statistics
+GANP skipped: missing float or final statistics
+GLSV skipped: missing float or final statistics
+GODE skipped: missing float or final statistics
+GODN skipped: missing float or final statistics
+GOL2 skipped: missing float or final statistics
+GOLD skipped: missing float or final statistics
+GOPE skipped: missing float or final statistics
+GRAC skipped: missing float or final statistics
+GRAS skipped: missing float or final statistics
+GUUG skipped: missing float or final statistics
+HARB skipped: missing float or final statistics
+HERT skipped: missing float or final statistics
+HLFX skipped: missing float or final statistics
+HNUS skipped: missing float or final statistics
+HOB2 skipped: missing float or final statistics
+HOLB skipped: missing float or final statistics
+HOLM skipped: missing float or final statistics
+HRAO skipped: missing float or final statistics
+IMPZ skipped: missing float or final statistics
+INEG skipped: missing float or final statistics
+IQAL skipped: missing float or final statistics
+IQQE skipped: missing float or final statistics
+IRKJ skipped: missing float or final statistics
+ISTA skipped: missing float or final statistics
+JDPR skipped: missing float or final statistics
+JOZ2 skipped: missing float or final statistics
+JOZE skipped: missing float or final statistics
+JPLM skipped: missing float or final statistics
+KAT1 skipped: missing float or final statistics
+KIRI skipped: missing float or final statistics
+KIRU skipped: missing float or final statistics
+KIT3 skipped: missing float or final statistics
+KOUC skipped: missing float or final statistics
+KOUG skipped: missing float or final statistics
+KRGG skipped: missing float or final statistics
+KSU1 skipped: missing float or final statistics
+LAMA skipped: missing float or final statistics
+LAMP skipped: missing float or final statistics
+LAUT skipped: missing float or final statistics
+LCK4 skipped: missing float or final statistics
+LMMF skipped: missing float or final statistics
+LPAL skipped: missing float or final statistics
+LPGS skipped: missing float or final statistics
+LROC skipped: missing float or final statistics
+M0SE skipped: missing float or final statistics
+MADR skipped: missing float or final statistics
+MAJU skipped: missing float or final statistics
+MAR6 skipped: missing float or final statistics
+MARS skipped: missing float or final statistics
+MATE skipped: missing float or final statistics
+MAUI skipped: missing float or final statistics
+MAW1 skipped: missing float or final statistics
+MCM4 skipped: missing float or final statistics
+MDO1 skipped: missing float or final statistics
+MEDI skipped: missing float or final statistics
+MET3 skipped: missing float or final statistics
+METG skipped: missing float or final statistics
+MGUE skipped: missing float or final statistics
+MIZU skipped: missing float or final statistics
+MKEA skipped: missing float or final statistics
+MONP skipped: missing float or final statistics
+MORP skipped: missing float or final statistics
+MQZG skipped: missing float or final statistics
+MRO1 skipped: missing float or final statistics
+MTKA skipped: missing float or final statistics
+NAIN skipped: missing float or final statistics
+NANO skipped: missing float or final statistics
+NICO skipped: missing float or final statistics
+NIST skipped: missing float or final statistics
+NIUM skipped: missing float or final statistics
+NNOR skipped: missing float or final statistics
+NOT1 skipped: missing float or final statistics
+NOVM skipped: missing float or final statistics
+NRC1 skipped: missing float or final statistics
+NRMD skipped: missing float or final statistics
+NYAL skipped: missing float or final statistics
+ONSA skipped: missing float or final statistics
+ORID skipped: missing float or final statistics
+OUS2 skipped: missing float or final statistics
+P779 skipped: missing float or final statistics
+PARC skipped: missing float or final statistics
+PARK skipped: missing float or final statistics
+PDEL skipped: missing float or final statistics
+PENC skipped: missing float or final statistics
+PIUR skipped: missing float or final statistics
+POAL skipped: missing float or final statistics
+POL2 skipped: missing float or final statistics
+POLV skipped: missing float or final statistics
+POTS skipped: missing float or final statistics
+POVE skipped: missing float or final statistics
+PRDS skipped: missing float or final statistics
+PTAG skipped: missing float or final statistics
+PTBB skipped: missing float or final statistics
+PTVL skipped: missing float or final statistics
+RAEG skipped: missing float or final statistics
+RAMO skipped: missing float or final statistics
+RBAY skipped: missing float or final statistics
+REDU skipped: missing float or final statistics
+REUN skipped: missing float or final statistics
+REYK skipped: missing float or final statistics
+RGDG skipped: missing float or final statistics
+RIO2 skipped: missing float or final statistics
+RIOP skipped: missing float or final statistics
+ROTH skipped: missing float or final statistics
+SALU skipped: missing float or final statistics
+SAMO skipped: missing float or final statistics
+SANT skipped: missing float or final statistics
+SBOK skipped: missing float or final statistics
+SCH2 skipped: missing float or final statistics
+SCOR skipped: missing float or final statistics
+SCRZ skipped: missing float or final statistics
+SEYG skipped: missing float or final statistics
+SFER skipped: missing float or final statistics
+SGOC skipped: missing float or final statistics
+SOD3 skipped: missing float or final statistics
+SPT0 skipped: missing float or final statistics
+SSIA skipped: missing float or final statistics
+STJ3 skipped: missing float or final statistics
+STJO skipped: missing float or final statistics
+STK2 skipped: missing float or final statistics
+STPM skipped: missing float or final statistics
+STR1 skipped: missing float or final statistics
+STR2 skipped: missing float or final statistics
+SUTM skipped: missing float or final statistics
+SUWN skipped: missing float or final statistics
+SVTL skipped: missing float or final statistics
+SYDN skipped: missing float or final statistics
+SYOG skipped: missing float or final statistics
+TABL skipped: missing float or final statistics
+TASH skipped: missing float or final statistics
+THTI skipped: missing float or final statistics
+TID1 skipped: missing float or final statistics
+TIDB skipped: missing float or final statistics
+TLSE skipped: missing float or final statistics
+TOPL skipped: missing float or final statistics
+TRO1 skipped: missing float or final statistics
+TSK2 skipped: missing float or final statistics
+UFPR skipped: missing float or final statistics
+UNB3 skipped: missing float or final statistics
+UNBD skipped: missing float or final statistics
+UNBJ skipped: missing float or final statistics
+UNSA skipped: missing float or final statistics
+URAL skipped: missing float or final statistics
+USUD skipped: missing float or final statistics
+UTQI skipped: missing float or final statistics
+VALD skipped: missing float or final statistics
+VIL0 skipped: missing float or final statistics
+VILL skipped: missing float or final statistics
+VIS0 skipped: missing float or final statistics
+VOIM skipped: missing float or final statistics
+WAB2 skipped: missing float or final statistics
+WARK skipped: missing float or final statistics
+WARN skipped: missing float or final statistics
+WGTN skipped: missing float or final statistics
+WHIT skipped: missing float or final statistics
+WIND skipped: missing float or final statistics
+WROC skipped: missing float or final statistics
+WSRT skipped: missing float or final statistics
+WTZR skipped: missing float or final statistics
+WTZZ skipped: missing float or final statistics
+WUH2 skipped: missing float or final statistics
+WUHN skipped: missing float or final statistics
+XMIS skipped: missing float or final statistics
+YAR2 skipped: missing float or final statistics
+YAR3 skipped: missing float or final statistics
+YARR skipped: missing float or final statistics
+YEBE skipped: missing float or final statistics
+YEL2 skipped: missing float or final statistics
+YELL skipped: missing float or final statistics
+ZECK skipped: missing float or final statistics
+ZIM2 skipped: missing float or final statistics
+ZIM3 skipped: missing float or final statistics
+ZIMM skipped: missing float or final statistics
+ERROR: No paired PPP statistics in /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC
+=== ZD_CHECK_PPP_RMS failed ===
+
+=== ZD_CHECK_PPP_RMS started: 20263340 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC (mtime 1796197907); FIN >= 20 and FIN >= 5 x EDL
+217 stations compared, 0 flagged, 294 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263340 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC (mtime 1796197907); minimum phase coverage 360 minutes
+GLSV flagged: 69 phase epochs x 300 s = 20700 s; start 26-11-30  4:55:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263340_GLSV.OUT
+217 active FIN stations checked, 1 flagged, 216 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.CZO
+=== ZD_CHECK_PPP_COVERAGE finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=60.28. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station INEG: soft limit 30 m exceeded in E=42.58; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-76.07. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station KAT1: hard limit 50 m exceeded in N=79.26. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MARS: soft limit 30 m exceeded in U=-32.16; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=44.32; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=77.11. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=38.86, U=-35.50; hard limit not exceeded.
+Monitor station SOLO: soft limit 30 m exceeded in N=-30.84; hard limit not exceeded.
+Monitor station TOPL: soft limit 30 m exceeded in N=-37.96; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=48.32; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     5.150        586      5068090       148371
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        14716           88.1
+GAL        10202           88.5
+BEI         8007           88.0
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2862758      2748445       4.0%
+GLO   23        2000173      1913427       4.3%
+GAL   30        2457404      2269940       7.6%
+BEI   30        2093441      2023896       3.3%
+QZS   3          246054       240128       2.4%
+tot   118       9659830      9195836       4.8%
+==============================================
