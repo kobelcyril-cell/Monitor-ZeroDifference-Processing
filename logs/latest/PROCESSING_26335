@@ -43,3 +43,23 @@ Total deleted files: 0
 Number of station observation files for session 3350: 79; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263350.OUT
+Stations: 79 | Outlier candidates: 1
+HELMR1 RMS: 90.45 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -4.660              53.374                  640.483
+    E         -2.660              51.061                  612.729
+    U        -17.280              36.383                  436.596
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+NYAL 10317M001       674.56   -257.25    474.24    863.78    13.51  N: z=12.73 > 12.00; U: z=13.51 > 12.00
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/NYAL3350.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/NYAL3350.PZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/NYAL3350.CZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/NYAL3350.CZH
+Station NYAL: deleted 4 file(s) matching NYAL3350.*.
+Deleted 4 outlier station file(s). Jumping to PID 100.
+=== FIND_OUTLIER_STA finished (repeat processing) ===
