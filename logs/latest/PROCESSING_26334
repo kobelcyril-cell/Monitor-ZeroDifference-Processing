@@ -407,3 +407,18 @@ ZIM3 skipped: missing float or final statistics
 ZIMM skipped: missing float or final statistics
 ERROR: No paired PPP statistics in /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC
 === ZD_CHECK_PPP_RMS failed ===
+
+=== ZD_CHECK_PPP_RMS started: 20263340 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC (mtime 1796197907); FIN >= 20 and FIN >= 5 x EDL
+217 stations compared, 0 flagged, 294 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263340 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263340.PRC (mtime 1796197907); minimum phase coverage 360 minutes
+GLSV flagged: 69 phase epochs x 300 s = 20700 s; start 26-11-30  4:55:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263340_GLSV.OUT
+217 active FIN stations checked, 1 flagged, 216 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.CZO
+=== ZD_CHECK_PPP_COVERAGE finished ===
