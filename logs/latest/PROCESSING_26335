@@ -38,3 +38,8 @@ Timestamp  : Wed Dec  2 05:10:57 2026
 No stations with >50% bad observations found.
 Total deleted files: 0
 =========================
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3350: 79; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
