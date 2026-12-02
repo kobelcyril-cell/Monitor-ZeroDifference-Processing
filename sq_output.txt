@@ -1,21 +1,12 @@
-[2026-12-02 16:14:13]
-02-Dec-2026 15:14:14 We  Doy: 26/336/P/15  Week: 2447/3/26W49  MJD: 61376.63488
+[2026-12-02 16:15:16]
+02-Dec-2026 15:15:17 We  Doy: 26/336/P/15  Week: 2447/3/26W49  MJD: 61376.63561
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-          24327130 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24327126 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (None)
-          24327055 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode061
-          24327057 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode062
-          24327058 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode063
-          24327059 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode060
-          24327060 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode061
-          24327063 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode062
-          24327065 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode063
-          24327066 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode060
-          24327067 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode061
-          24327068 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode062
-          24326843 icpu-aiub RUNBPE_Q ck18y530  R       1:18      1 bnode062
-          24326844 icpu-aiub RUNBPE_Q ck18y530  R       1:18      1 bnode063
-          24326845 icpu-aiub RUNBPE_Q ck18y530  R       1:18      1 bnode060
-          24326846 icpu-aiub RUNBPE_Q ck18y530  R       1:18      1 bnode061
-          24326851 icpu-aiub RUNBPE_Q ck18y530  R       1:18      1 bnode062
-          24326852 icpu-aiub RUNBPE_Q ck18y530  R       1:18      1 bnode063
+          24327156 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          24327155 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          24327154 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          24327153 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          24327152 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          24327151 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          24327150 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (None)
+          24327067 icpu-aiub RUNBPE_Q ck18y530  R       1:35      1 bnode061
+          24327068 icpu-aiub RUNBPE_Q ck18y530  R       1:35      1 bnode062
