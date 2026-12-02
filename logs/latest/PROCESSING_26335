@@ -63,3 +63,17 @@ Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/NYAL335
 Station NYAL: deleted 4 file(s) matching NYAL3350.*.
 Deleted 4 outlier station file(s). Jumping to PID 100.
 === FIND_OUTLIER_STA finished (repeat processing) ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263350.OUT
+Stations: 78 | Outlier candidates: 0
+HELMR1 RMS: 73.94 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -7.355              61.669                  740.025
+    E        -12.900              49.904                  598.852
+    U        -19.525              43.336                  520.037
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
