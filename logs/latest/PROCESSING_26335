@@ -103,3 +103,4 @@ Excluded station AC24: hard limit 50 m exceeded in U=60.11. Re-included in PPP i
 Monitor station MIZU: soft limit 30 m exceeded in U=40.16; hard limit not exceeded.
 Monitor station SOLO: soft limit 30 m exceeded in E=-33.94; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+PHACOR failed; retrying without check for phase jumps
