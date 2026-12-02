@@ -422,3 +422,17 @@ DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.PZO
 DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.CZH
 DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3340.CZO
 === ZD_CHECK_PPP_COVERAGE finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=60.28. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station INEG: soft limit 30 m exceeded in E=42.58; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-76.07. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station KAT1: hard limit 50 m exceeded in N=79.26. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MARS: soft limit 30 m exceeded in U=-32.16; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=44.32; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=77.11. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=38.86, U=-35.50; hard limit not exceeded.
+Monitor station SOLO: soft limit 30 m exceeded in N=-30.84; hard limit not exceeded.
+Monitor station TOPL: soft limit 30 m exceeded in N=-37.96; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=48.32; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
