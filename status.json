@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:47:03.502274",
+  "updated": "2026-12-02T13:49:04.101047",
   "PREPARATION": [
     {
       "session_id": "263350",
@@ -133,13 +133,13 @@
           "id": "200",
           "name": "ZD_GPSEST_P",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_GPSEST_E",
           "extra": "ZD_1DR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "250",
@@ -202,7 +202,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 14
+      "progress": 21
     }
   ]
 }
