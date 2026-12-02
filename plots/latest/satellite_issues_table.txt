@@ -36,7 +36,6 @@ Satellite Flag       Date        YY/DDD
 428       FEW        2026-11-10  26/314  
 431       FEW        2026-11-10  26/314  
 433       FEW        2026-11-10  26/314  
-1         RMS        2026-11-11  26/315  
 12        EXCL       2026-11-11  26/315  
 12        RMS        2026-11-11  26/315  
 119       GAP        2026-11-11  26/315  
@@ -82,7 +81,6 @@ Satellite Flag       Date        YY/DDD
 430       FEW        2026-11-15  26/319  
 438       FEW        2026-11-15  26/319  
 442       FEW        2026-11-15  26/319  
-1         RMS        2026-11-16  26/320  
 126       GAP        2026-11-16  26/320  
 214       FEW        2026-11-16  26/320  
 218       FEW        2026-11-16  26/320  
@@ -91,7 +89,6 @@ Satellite Flag       Date        YY/DDD
 434       FEW        2026-11-16  26/320  
 437       EXCL       2026-11-16  26/320  
 437       RMS        2026-11-16  26/320  
-1         RMS        2026-11-17  26/321  
 103       EXCL       2026-11-17  26/321  
 103       RMS        2026-11-17  26/321  
 126       FEW        2026-11-17  26/321  
@@ -122,7 +119,6 @@ Satellite Flag       Date        YY/DDD
 412       FEW        2026-11-20  26/324  
 414       FEW        2026-11-20  26/324  
 425       FEW        2026-11-20  26/324  
-1         RMS        2026-11-21  26/325  
 109       EXCL       2026-11-21  26/325  
 109       RMS        2026-11-21  26/325  
 126       FEW        2026-11-21  26/325  
@@ -146,7 +142,6 @@ Satellite Flag       Date        YY/DDD
 414       FEW        2026-11-22  26/326  
 428       FEW        2026-11-22  26/326  
 429       FEW        2026-11-22  26/326  
-1         RMS        2026-11-23  26/327  
 126       EXCL       2026-11-23  26/327  
 126       RMS        2026-11-23  26/327  
 214       FEW        2026-11-23  26/327  
@@ -188,7 +183,6 @@ Satellite Flag       Date        YY/DDD
 
 === SUMMARY (per satellite) ===
 Satellite  Count
-1         5
 12        3
 21        2
 103       2
@@ -225,7 +219,6 @@ Satellite  Count
 
 === SUMMARY (per satellite & flag) ===
 Satellite  Flag       Count
-1         RMS        5
 12        COVERAGE   1
 12        EXCL       1
 12        RMS        1
@@ -273,7 +266,6 @@ Satellite  Flag       Count
 === SUMMARY (days without logged flags) ===
 Days with completed GAP, RMS and AR satellite checks: 26
 Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
-1          5         5                          80.77
 12         2         2                          92.31
 21         1         1                          96.15
 103        1         1                          96.15
