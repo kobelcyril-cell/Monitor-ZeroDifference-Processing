@@ -308,7 +308,7 @@ Satellite 408 excluded from AR (5 5 entry created in SATCRX file /storage/resear
 SATCRX 5 5 entry processed for 2 satellite(s): 407, 408
 PHACOR iteration ITER3 completed.
 
---- CHECK_AR_SAT (open or interrupted) ---
+--- CHECK_AR_SAT ---
 Found 3 DEGRADED satellite(s): 406, 407, 408
 BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
 BeiDou DEGRADED satellite with largest MEDIAN: 407 (MEDIAN=0.047) -> AR exclusion required
@@ -319,7 +319,6 @@ WARNING: Maximum number of PHACOR iterations (3) already reached.
 WARNING: Further satellite exclusion would be required for satellite(s): 407, 408
 WARNING: No SATCRX entry will be created.
 WARNING: CHECK_AR_SAT will NOT jump back for another iteration.
-=== CHECK_AR_SAT finished with WARNING ===
 
 --- CHECK PROCESS: AR ---
 Checking satellite coverage in PHACOR263170.OUT
@@ -705,7 +704,7 @@ Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/resear
 SATCRX 5 5 entry processed for 2 satellite(s): 407, 406
 PHACOR iteration ITER3 completed.
 
---- CHECK_AR_SAT (open or interrupted) ---
+--- CHECK_AR_SAT ---
 Found 3 DEGRADED satellite(s): 406, 407, 408
 BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
 BeiDou DEGRADED satellite with largest MEDIAN: 407 (MEDIAN=0.056) -> AR exclusion required
@@ -716,7 +715,6 @@ WARNING: Maximum number of PHACOR iterations (3) already reached.
 WARNING: Further satellite exclusion would be required for satellite(s): 407, 406
 WARNING: No SATCRX entry will be created.
 WARNING: CHECK_AR_SAT will NOT jump back for another iteration.
-=== CHECK_AR_SAT finished with WARNING ===
 
 --- CHECK PROCESS: AR ---
 Checking satellite coverage in PHACOR263260.OUT
@@ -1020,7 +1018,7 @@ Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/resear
 SATCRX 5 5 entry processed for 1 satellite(s): 406
 PHACOR iteration ITER3 completed.
 
---- CHECK_AR_SAT (open or interrupted) ---
+--- CHECK_AR_SAT ---
 Found 3 DEGRADED satellite(s): 406, 407, 408
 BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
 BeiDou DEGRADED satellite with largest MEDIAN: 406 (MEDIAN=0.057) -> AR exclusion required
@@ -1032,7 +1030,6 @@ WARNING: Maximum number of PHACOR iterations (3) already reached.
 WARNING: Further satellite exclusion would be required for satellite(s): 406
 WARNING: No SATCRX entry will be created.
 WARNING: CHECK_AR_SAT will NOT jump back for another iteration.
-=== CHECK_AR_SAT finished with WARNING ===
 
 --- CHECK PROCESS: AR ---
 Checking satellite coverage in PHACOR263340.OUT
