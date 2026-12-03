@@ -32,6 +32,7 @@
 26/289	Reduced number of stations (float)	AC24	excluded
 26/289	Reduced number of stations (float)	CPVG	monitor
 26/289	Reduced number of stations (float)	JDPR	excluded
+26/289	Reduced number of stations (fixed)	INEG	monitor
 26/290	Reduced number of stations (float)	AC24	excluded
 26/290	Reduced number of stations (float)	CPVG	monitor
 26/290	Reduced number of stations (float)	JDPR	excluded
@@ -70,6 +71,7 @@
 26/300	Reduced number of stations (float)	CPVG	monitor
 26/300	Reduced number of stations (float)	INEG	monitor
 26/300	Reduced number of stations (float)	JDPR	excluded
+26/300	Reduced number of stations (fixed)	INEG	monitor
 26/301	Reduced number of stations (float)	AC24	excluded
 26/301	Reduced number of stations (float)	CPVG	monitor
 26/301	Reduced number of stations (float)	JDPR	excluded
@@ -94,6 +96,9 @@
 26/306	Reduced number of stations (float)	JDPR	excluded
 26/307	Reduced number of stations (float)	AC24	monitor
 26/307	Reduced number of stations (float)	JDPR	excluded
+26/307	Reduced number of stations (fixed)	AC24	monitor
+26/307	Reduced number of stations (fixed)	INEG	monitor
+26/307	Reduced number of stations (fixed)	WUH2	monitor
 26/308	Reduced number of stations (float)	AC24	monitor
 26/308	Reduced number of stations (float)	CPVG	monitor
 26/308	Reduced number of stations (float)	INEG	monitor
@@ -102,6 +107,8 @@
 26/309	Reduced number of stations (float)	JDPR	excluded
 26/309	Reduced number of stations (float)	PALM	monitor
 26/309	Reduced number of stations (float)	WUH2	monitor
+26/309	Reduced number of stations (fixed)	INEG	monitor
+26/309	Reduced number of stations (fixed)	WUH2	monitor
 26/310	Reduced number of stations (float)	AC24	excluded
 26/310	Reduced number of stations (float)	INEG	monitor
 26/310	Reduced number of stations (float)	JDPR	excluded
