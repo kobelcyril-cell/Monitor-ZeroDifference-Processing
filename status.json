@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:15:02.682320",
+  "updated": "2026-12-03T11:17:04.048581",
   "PREPARATION": [
     {
       "session_id": "263360",
@@ -192,13 +192,13 @@
           "id": "104",
           "name": "ZD_CCRNXC",
           "extra": "ZD_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
           "extra": "ZD_WGT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "111",
@@ -255,7 +255,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 31
+      "progress": 37
     }
   ],
   "CODESCREENING": [
