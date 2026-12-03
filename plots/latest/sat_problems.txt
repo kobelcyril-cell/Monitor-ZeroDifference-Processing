@@ -20,10 +20,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262800.OUT
+Checked 90 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26280/Code_only_clock_estimation_bad_obs.txt
@@ -61,10 +63,12 @@ Satellites with RMS above soft limit (warning only): 1, 2, 17, 30
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262810.OUT
+Checked 89 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26281/Code_only_clock_estimation_bad_obs.txt
@@ -100,7 +104,8 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 12, 20
 Total satellites marked: 2
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -137,10 +142,16 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Found 1 DEGRADED satellite(s): 435
+BeiDou: found 1 DEGRADED satellite(s): 435
+Satellite 435 is DEGRADED but has sufficient 286 observations (>=100), MEDIAN=0.060, MAX=0.739 -> no AR exclusion
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262830.OUT
+Satellite 429 has 287 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
+Checked 89 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26283/Code_only_clock_estimation_bad_obs.txt
@@ -174,10 +185,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262840.OUT
+Checked 89 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26284/Code_only_clock_estimation_bad_obs.txt
@@ -206,10 +219,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262850.OUT
+Checked 89 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26285/Code_only_clock_estimation_bad_obs.txt
@@ -240,10 +255,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262860.OUT
+Checked 88 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26286/Code_only_clock_estimation_bad_obs.txt
@@ -285,10 +302,12 @@ Satellites with RMS above soft limit (warning only): 6, 8, 11, 12, 13, 15, 18, 2
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262870.OUT
+Checked 88 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26287/Code_only_clock_estimation_bad_obs.txt
@@ -320,10 +339,12 @@ Satellites with RMS above soft limit (warning only): 14
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262880.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26288/Code_only_clock_estimation_bad_obs.txt
@@ -351,10 +372,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262890.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26289/Code_only_clock_estimation_bad_obs.txt
@@ -391,10 +414,12 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 502
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262900.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26290/Code_only_clock_estimation_bad_obs.txt
@@ -427,7 +452,23 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 502
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 407 (MEDIAN=0.052) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.533) -> AR exclusion required
+Satellite 408 is DEGRADED but has sufficient 165 observations (>=100), MEDIAN=0.050, MAX=1.533 -> no AR exclusion
+Next PHACOR iteration: ITER1
+Archived PHACOR log:
+/storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR262910.OUT
+-> /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR262910_ITER1.OUT
+Processing satellite 407: DEGRADED, OBS=172, MEDIAN=0.052, MAX=1.533
+Deleted 77 OUT-files matching *2910_NLB.OUT
+Satellite 407 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+Processing satellite 406: DEGRADED, OBS=163, MEDIAN=0.050, MAX=1.533
+Deleted 0 OUT-files matching *2910_NLB.OUT
+Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+SATCRX 5 5 entry processed for 2 satellite(s): 407, 406
+PHACOR iteration ITER1 completed.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -462,10 +503,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262920.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26292/Code_only_clock_estimation_bad_obs.txt
@@ -497,7 +540,8 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 110
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -532,10 +576,12 @@ Satellites with RMS above soft limit (warning only): 28
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262940.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26294/Code_only_clock_estimation_bad_obs.txt
@@ -566,7 +612,8 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -609,7 +656,8 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 8
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -647,7 +695,8 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 104
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -687,7 +736,11 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 17, 20
 Total satellites marked: 2
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Found 1 DEGRADED satellite(s): 414
+BeiDou: found 1 DEGRADED satellite(s): 414
+Satellite 414 is DEGRADED but has sufficient 257 observations (>=100), MEDIAN=0.052, MAX=0.669 -> no AR exclusion
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -719,7 +772,8 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -755,7 +809,8 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -789,10 +844,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263010.OUT
+Checked 86 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26301/Code_only_clock_estimation_bad_obs.txt
@@ -824,7 +881,8 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 408
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -853,10 +911,12 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 18
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263030.OUT
+Checked 84 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26303/Code_only_clock_estimation_bad_obs.txt
@@ -884,7 +944,8 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -926,7 +987,8 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 5, 22,
 Total satellites marked: 4
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -955,7 +1017,23 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 407 (MEDIAN=0.063) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=0.604) -> AR exclusion required
+Satellite 408 is DEGRADED but has sufficient 182 observations (>=100), MEDIAN=0.062, MAX=0.603 -> no AR exclusion
+Next PHACOR iteration: ITER1
+Archived PHACOR log:
+/storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263060.OUT
+-> /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263060_ITER1.OUT
+Processing satellite 407: DEGRADED, OBS=188, MEDIAN=0.063, MAX=0.603
+Deleted 79 OUT-files matching *3060_NLB.OUT
+Satellite 407 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+Processing satellite 406: DEGRADED, OBS=176, MEDIAN=0.059, MAX=0.604
+Deleted 0 OUT-files matching *3060_NLB.OUT
+Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+SATCRX 5 5 entry processed for 2 satellite(s): 407, 406
+PHACOR iteration ITER1 completed.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
@@ -986,10 +1064,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263070.OUT
+Checked 85 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26307/Code_only_clock_estimation_bad_obs.txt
@@ -1018,10 +1098,12 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263080.OUT
+Checked 85 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26308/Code_only_clock_estimation_bad_obs.txt
@@ -1049,7 +1131,27 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou: found 3 DEGRADED satellite(s): 406, 407, 408
+BeiDou DEGRADED satellite with largest MEDIAN: 408 (MEDIAN=0.053) -> AR exclusion required
+BeiDou DEGRADED satellite with largest MAX: 406 (MAX=1.761) -> AR exclusion required
+Satellite 407 is DEGRADED but has sufficient 175 observations (>=100), MEDIAN=0.052, MAX=1.761 -> no AR exclusion
+Next PHACOR iteration: ITER1
+Archived PHACOR log:
+/storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263090.OUT
+-> /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT//PHACOR263090_ITER1.OUT
+Processing satellite 408: DEGRADED, OBS=172, MEDIAN=0.053, MAX=1.761
+Deleted 76 OUT-files matching *3090_NLB.OUT
+Satellite 408 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+Processing satellite 406: DEGRADED, OBS=168, MEDIAN=0.052, MAX=1.761
+Deleted 0 OUT-files matching *3090_NLB.OUT
+Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX)
+SATCRX 5 5 entry processed for 2 satellite(s): 408, 406
+PHACOR iteration ITER1 completed.
+
+--- CHECK_AR_SAT ---
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
 BLOCK NOT FOUND
