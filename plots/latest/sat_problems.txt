@@ -108,7 +108,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262820.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26282/Code_only_clock_estimation_bad_obs.txt
@@ -470,8 +471,13 @@ Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/resear
 SATCRX 5 5 entry processed for 2 satellite(s): 407, 406
 PHACOR iteration ITER1 completed.
 
+--- CHECK_AR_SAT ---
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262910.OUT
+Checked 85 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26291/Code_only_clock_estimation_bad_obs.txt
@@ -544,7 +550,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262930.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26293/Code_only_clock_estimation_bad_obs.txt
@@ -616,7 +623,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262950.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26295/Code_only_clock_estimation_bad_obs.txt
@@ -660,7 +668,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262960.OUT
+Checked 86 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26296/Code_only_clock_estimation_bad_obs.txt
@@ -699,7 +708,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262970.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26297/Code_only_clock_estimation_bad_obs.txt
@@ -743,7 +753,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262980.OUT
+Checked 86 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26298/Code_only_clock_estimation_bad_obs.txt
@@ -776,7 +787,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR262990.OUT
+Checked 87 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26299/Code_only_clock_estimation_bad_obs.txt
@@ -813,7 +825,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263000.OUT
+Checked 86 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26300/Code_only_clock_estimation_bad_obs.txt
@@ -885,7 +898,9 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263020.OUT
+Satellite 18 has 279 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
+Checked 84 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26302/Code_only_clock_estimation_bad_obs.txt
@@ -948,7 +963,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263040.OUT
+Checked 85 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26304/Code_only_clock_estimation_bad_obs.txt
@@ -991,7 +1007,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263050.OUT
+Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26305/Code_only_clock_estimation_bad_obs.txt
@@ -1035,8 +1052,14 @@ Satellite 406 excluded from AR (5 5 entry created in SATCRX file /storage/resear
 SATCRX 5 5 entry processed for 2 satellite(s): 407, 406
 PHACOR iteration ITER1 completed.
 
+--- CHECK_AR_SAT ---
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263060.OUT
+Satellite 408 has 265 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
+Checked 83 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26306/Code_only_clock_estimation_bad_obs.txt
@@ -1154,7 +1177,8 @@ Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263090.OUT
+Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26309/Code_only_clock_estimation_bad_obs.txt

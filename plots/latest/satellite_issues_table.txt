@@ -228,6 +228,7 @@ Satellite Flag       Date        YY/DDD
 426       FEW        2026-10-28  26/301  
 442       FEW        2026-10-28  26/301  
 12        GAP        2026-10-29  26/302  
+18        COVERAGE   2026-10-29  26/302  
 18        FEW        2026-10-29  26/302  
 214       FEW        2026-10-29  26/302  
 218       FEW        2026-10-29  26/302  
@@ -267,6 +268,7 @@ Satellite Flag       Date        YY/DDD
 218       FEW        2026-11-02  26/306  
 406       AR         2026-11-02  26/306  
 407       AR         2026-11-02  26/306  
+408       COVERAGE   2026-11-02  26/306  
 434       FEW        2026-11-02  26/306  
 128       GAP        2026-11-03  26/307  
 214       FEW        2026-11-03  26/307  
@@ -483,7 +485,7 @@ Satellite  Count
 12        6
 15        1
 17        3
-18        3
+18        4
 20        4
 21        2
 22        2
@@ -504,7 +506,7 @@ Satellite  Count
 218       56
 406       10
 407       4
-408       4
+408       5
 411       42
 412       37
 413       37
@@ -548,6 +550,7 @@ Satellite  Flag       Count
 17        EXCL       1
 17        GAP        1
 17        RMS        1
+18        COVERAGE   1
 18        EXCL       1
 18        FEW        1
 18        RMS        1
@@ -586,6 +589,7 @@ Satellite  Flag       Count
 406       RMS        1
 407       AR         4
 408       AR         2
+408       COVERAGE   1
 408       EXCL       1
 408       RMS        1
 411       FEW        42
@@ -649,7 +653,7 @@ Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 218        56        56                         1.75
 406        9         9                          84.21
 407        4         4                          92.98
-408        3         3                          94.74
+408        4         4                          92.98
 411        42        42                         26.32
 412        37        37                         35.09
 413        37        37                         35.09
