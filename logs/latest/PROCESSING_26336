@@ -45,3 +45,14 @@ Station count is larger than V_MINC.
 
 === FIND_OUTLIER_STA started ===
 Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263360.OUT
+Stations: 79 | Outlier candidates: 0
+HELMR1 RMS: 60.84 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N          0.950              43.499                  521.994
+    E          4.040              57.199                  686.384
+    U         -3.660              44.967                  539.607
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
