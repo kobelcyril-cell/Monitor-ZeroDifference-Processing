@@ -144,3 +144,8 @@ BEI   30        1719241      1678312       2.4%
 QZS   3          206870       201081       2.8%
 tot   118       7837190      7558033       3.6%
 ==============================================
+
+=== ZD_CHECK_PPP_RMS started: 20263350 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263350.PRC (mtime 1796279636); FIN >= 20 and FIN >= 5 x EDL
+216 stations compared, 0 flagged, 293 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
