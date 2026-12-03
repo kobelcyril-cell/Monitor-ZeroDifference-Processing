@@ -1,4 +1,6 @@
 const satclk_files = [
+    "sat_clock_completeness_26280.txt",
+    "sat_clock_completeness_26281.txt",
     "sat_clock_completeness_26310.txt",
     "sat_clock_completeness_26311.txt",
     "sat_clock_completeness_26312.txt",
