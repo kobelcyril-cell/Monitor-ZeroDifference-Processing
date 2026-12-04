@@ -98,3 +98,12 @@ Checking satellite coverage in PHACOR263370.OUT
 Satellite 6 has 220 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
 Checked 82 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
 === CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Monitor station PALM: soft limit 30 m exceeded in U=31.12; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.160        156      1493683        67040
+==============================================
