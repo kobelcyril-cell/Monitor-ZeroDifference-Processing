@@ -124,3 +124,31 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263360 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263360.PRC (mtime 1796387046); FIN >= 20 and FIN >= 5 x EDL
+YARR flagged: EDL RMS=0.75 (n=22590), FIN RMS=68.00 (n=22590)
+219 stations compared, 1 flagged, 295 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3360.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3360.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3360.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3360.CZO
+PPP excluded station YARR (RMS): FIN RMS=68.00, EDL RMS=0.75; limits 20 and 5 x EDL RMS
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263360 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263360.PRC (mtime 1796387046); minimum phase coverage 360 minutes
+GLSV flagged: 64 phase epochs x 300 s = 19200 s; start 26-12-02  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263360_GLSV.OUT
+MIKL flagged: 14 phase epochs x 300 s = 4200 s; start 26-12-02 11:50:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263360_MIKL.OUT
+218 active FIN stations checked, 2 flagged, 216 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3360.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3360.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3360.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3360.CZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/MIKL3360.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/MIKL3360.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/MIKL3360.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/MIKL3360.CZO
+PPP excluded station GLSV (phase coverage): 19200 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263360_GLSV.OUT
+PPP excluded station MIKL (phase coverage): 4200 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263360_MIKL.OUT
+=== ZD_CHECK_PPP_COVERAGE finished ===
