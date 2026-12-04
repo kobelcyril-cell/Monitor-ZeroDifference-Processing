@@ -2310,10 +2310,13 @@ RMS soft limit: 5 m; hard limit: 15 m
 No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263370.OUT
+Satellite 6 has 220 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
+Checked 82 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26337/Code_only_clock_estimation_bad_obs.txt
