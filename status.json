@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:54:02.469859",
+  "updated": "2026-12-04T12:55:03.961757",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -127,19 +127,19 @@
           "id": "121",
           "name": "ZD_CCRNXC",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "122",
           "name": "ZD_RNXCLK",
           "extra": "PPP_GEN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_RNXGRA",
           "extra": "PPP_GEN",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "221",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 7
+      "progress": 12
     }
   ],
   "IX": [
