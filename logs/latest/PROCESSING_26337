@@ -128,3 +128,8 @@ Station excluded by MAUPRP: PNGM
 Station excluded by MAUPRP: POHN
 Station excluded by MAUPRP: THTG
 === CHECK_MAUPRP_DEL finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3370: 58; V_MINC: 60.
+ERROR: Number of stations (58) is not larger than the minimum specified by V_MINC (60).
+=== ZD_CHECK_MIN_STA stopped ===
