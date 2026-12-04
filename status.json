@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:23:03.543399",
+  "updated": "2026-12-04T13:24:02.570845",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -295,7 +295,7 @@
           "id": "600",
           "name": "ZD_PHACMB_P",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "601",
@@ -307,13 +307,13 @@
           "id": "602",
           "name": "ZD_DEL_RXO",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "902",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 82
+      "progress": 87
     }
   ],
   "IX": [
