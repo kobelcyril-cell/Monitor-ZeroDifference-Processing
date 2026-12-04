@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:06:03.176413",
+  "updated": "2026-12-04T13:07:03.403999",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -187,13 +187,13 @@
           "id": "243",
           "name": "ZD_CODXTRP",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "244",
           "name": "ZD_CRDMERGE",
           "extra": "PPP_GE2",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "281",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 36
+      "progress": 39
     }
   ],
   "IX": [
