@@ -34,3 +34,9 @@ Number of station observation files for session 3370: 80; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
 Maneuver detected by CODXTR: satellite 6 excluded (SATCRUX 3 2, 2026 12 03 18 20 00 to 23 59 59 GPS time).
+==== DELETE OUTLIER OBS FILES ====
+CODXTR file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/CODXTR.26_3370
+Timestamp  : Fri Dec  4 09:09:57 2026
+No stations with >50% bad observations found.
+Total deleted files: 0
+=========================
