@@ -105,3 +105,26 @@ Station count is larger than V_MINC.
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26337/Code_only_clock_estimation_bad_obs.txt
 All satellites look healthy: for every satellite, combined L1/L2 BAD observations do not exceed OK observations.
 === CHECK PROCESS: PHASE-SCREENING finished ===
+
+=== CHECK_MAUPRP_DEL started ===
+Checking file: MPR263370.DEL
+Station excluded by MAUPRP: AREG
+Station excluded by MAUPRP: AUCK
+Station excluded by MAUPRP: BOGT
+Station excluded by MAUPRP: CHPI
+Station excluded by MAUPRP: CHTI
+Station excluded by MAUPRP: CKIS
+Station excluded by MAUPRP: FALK
+Station excluded by MAUPRP: GAMB
+Station excluded by MAUPRP: GLPS
+Station excluded by MAUPRP: HOB2
+Station excluded by MAUPRP: ISPA
+Station excluded by MAUPRP: MDO1
+Station excluded by MAUPRP: MGUE
+Station excluded by MAUPRP: MKEA
+Station excluded by MAUPRP: NIUM
+Station excluded by MAUPRP: PALM
+Station excluded by MAUPRP: PNGM
+Station excluded by MAUPRP: POHN
+Station excluded by MAUPRP: THTG
+=== CHECK_MAUPRP_DEL finished ===
