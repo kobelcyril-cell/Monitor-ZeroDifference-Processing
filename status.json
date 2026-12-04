@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:53:03.337864",
+  "updated": "2026-12-04T14:54:01.941020",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -149,7 +149,7 @@
           "id": "120",
           "name": "ZD_ATTXTR",
           "extra": "ZD_FIN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "130",
@@ -191,7 +191,7 @@
           "id": "170",
           "name": "ZD_SAVE_RES",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "171",
@@ -206,7 +206,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 75
+      "progress": 81
     }
   ],
   "3DF": [
