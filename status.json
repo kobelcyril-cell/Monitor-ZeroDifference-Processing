@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:25:05.236898",
+  "updated": "2026-12-04T06:27:06.626513",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -123,13 +123,13 @@
           "id": "141",
           "name": "ZD_MRKOB__P",
           "extra": "ZD_EDT",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "142",
           "name": "ZD_MRKOB__E",
           "extra": "ZD_EDT",
-          "status": "running"
+          "status": "waiting"
         },
         {
           "id": "150",
@@ -174,7 +174,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 66
+      "progress": 62
     }
   ],
   "FA": [
