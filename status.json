@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:21:04.934448",
+  "updated": "2026-12-04T06:23:04.793919",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -111,19 +111,19 @@
           "id": "130",
           "name": "ZD_RES_CHK",
           "extra": "ZD_EDT",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "140",
           "name": "ZD_RESRMS_MAX",
           "extra": "ZD_EDT",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "141",
           "name": "ZD_MRKOB__P",
           "extra": "ZD_EDT",
-          "status": "running"
+          "status": "waiting"
         },
         {
           "id": "142",
@@ -174,7 +174,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 62
+      "progress": 54
     }
   ],
   "FA": [
