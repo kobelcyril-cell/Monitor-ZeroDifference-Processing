@@ -61,3 +61,23 @@ Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BNDY337
 Station BNDY: deleted 4 file(s) matching BNDY3370.*.
 Deleted 4 outlier station file(s). Jumping to PID 100.
 === FIND_OUTLIER_STA finished (repeat processing) ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263370.OUT
+Stations: 78 | Outlier candidates: 1
+HELMR1 RMS: 74.72 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -6.080              41.001                  492.016
+    E        -10.320              57.369                  688.430
+    U         -3.990              36.190                  434.283
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+KERG 91201M002       577.58    277.63   -115.17    651.11    14.24  N: z=14.24 > 12.00
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3370.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3370.CZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3370.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3370.PZO
+Station KERG: deleted 4 file(s) matching KERG3370.*.
+Deleted 4 outlier station file(s). Jumping to PID 100.
+=== FIND_OUTLIER_STA finished (repeat processing) ===
