@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:05:01.702007",
+  "updated": "2026-12-04T09:06:02.237944",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -23,13 +23,13 @@
           "id": "100",
           "name": "ZD_CODSPP_P",
           "extra": "ZD_GEN",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "101",
           "name": "ZD_CODSPP_E",
           "extra": "ZD_GEN",
-          "status": "running"
+          "status": "waiting"
         },
         {
           "id": "102",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 6
     }
   ],
   "CODESCREENING": [
