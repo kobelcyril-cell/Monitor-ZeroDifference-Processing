@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:46:01.942163",
+  "updated": "2026-12-04T08:47:01.396624",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -27,7 +27,7 @@
           "id": "102",
           "name": "ZD_INIT_BRD",
           "extra": "ZD_NAV",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 16
     }
   ],
   "PREPROCESSING": [
