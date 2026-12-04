@@ -1239,7 +1239,11 @@
 26/336	Reduced number of stations (fixed)	MIZU	monitor	
 26/336	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/336	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/336	PPP	GLSV	excluded	phase coverage: 19200 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263360_GLSV.OUT
+26/336	PPP	MIKL	excluded	phase coverage: 4200 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263360_MIKL.OUT
 26/336	PPP	NYA2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/336	PPP	SMST	excluded	CODSPP: program failed after retry
+26/336	PPP	YARR	excluded	RMS: FIN RMS=68.00, EDL RMS=0.75; limits 20 and 5 x EDL RMS
 26/337	Reduced number of stations (float)	AC24	excluded	
 26/337	Reduced number of stations (float)	CORD	monitor	
 26/337	Reduced number of stations (float)	INEG	monitor	
