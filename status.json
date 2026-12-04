@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:01:02.649510",
+  "updated": "2026-12-04T17:03:05.432235",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -177,13 +177,13 @@
           "id": "303",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DF",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "400",
           "name": "ZD_CLKEST",
           "extra": "ZD_1H0",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "401",
@@ -210,7 +210,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 57
+      "progress": 64
     }
   ]
 }
