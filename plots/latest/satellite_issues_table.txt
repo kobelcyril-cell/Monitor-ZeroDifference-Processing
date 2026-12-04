@@ -477,6 +477,7 @@ Satellite Flag       Date        YY/DDD
 214       FEW        2026-12-02  26/336  
 218       FEW        2026-12-02  26/336  
 412       FEW        2026-12-02  26/336  
+6         MANEUVER   2026-12-03  26/337  
 214       FEW        2026-12-03  26/337  
 218       FEW        2026-12-03  26/337  
 411       FEW        2026-12-03  26/337  
@@ -486,6 +487,7 @@ Satellite Flag       Date        YY/DDD
 === SUMMARY (per satellite) ===
 Satellite  Count
 5         3
+6         1
 8         2
 12        6
 15        1
@@ -545,6 +547,7 @@ Satellite  Flag       Count
 5         EXCL       1
 5         GAP        1
 5         RMS        1
+6         MANEUVER   1
 8         EXCL       1
 8         RMS        1
 12        COVERAGE   1
@@ -633,6 +636,7 @@ Satellite  Flag       Count
 Days with completed GAP, RMS and AR satellite checks: 57
 Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 5          2         2                          96.49
+6          1         0                          100.00
 8          1         1                          98.25
 12         4         4                          92.98
 15         1         1                          98.25
