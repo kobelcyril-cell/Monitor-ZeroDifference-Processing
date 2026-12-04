@@ -1,24 +1,4 @@
-[2026-12-04 12:40:16]
-04-Dec-2026 11:40:16 Fr  Doy: 26/338/L/11  Week: 2447/5/26W49  MJD: 61378.48630
+[2026-12-04 12:41:24]
+04-Dec-2026 11:41:25 Fr  Doy: 26/338/L/11  Week: 2447/5/26W49  MJD: 61378.48709
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-          24503646 icpu-aiub RUNBPE_Q ck18y530 CG       0:24      1 bnode060
-          24503662 icpu-aiub RUNBPE_Q ck18y530 CG       0:21      1 bnode060
-          24503682 icpu-aiub RUNBPE_Q ck18y530 CG       0:22      1 bnode060
-          24503730 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503729 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503728 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503727 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503726 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503725 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503724 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503723 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503722 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503721 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503720 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503719 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503718 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503717 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503716 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503715 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503714 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          24503713 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (None)
+          24503742 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Resources)
