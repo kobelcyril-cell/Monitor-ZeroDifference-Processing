@@ -41,3 +41,23 @@ Total deleted files: 0
 Number of station observation files for session 3370: 79; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263370.OUT
+Stations: 79 | Outlier candidates: 1
+HELMR1 RMS: 77.15 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -5.170              43.737                  524.840
+    E        -11.920              64.152                  769.825
+    U         -4.620              29.311                  351.732
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+BNDY 50185M001       201.40    204.05   -387.22    481.81    13.05  U: z=13.05 > 12.00
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BNDY3370.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BNDY3370.PZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BNDY3370.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BNDY3370.CZO
+Station BNDY: deleted 4 file(s) matching BNDY3370.*.
+Deleted 4 outlier station file(s). Jumping to PID 100.
+=== FIND_OUTLIER_STA finished (repeat processing) ===
