@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:59:04.337773",
+  "updated": "2026-12-05T11:00:03.348086",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -133,13 +133,13 @@
           "id": "200",
           "name": "ZD_COOVEL",
           "extra": "ZD3D_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_POLUPD",
           "extra": "ZD3D_GEN",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "300",
@@ -190,7 +190,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 25
     }
   ],
   "CLKDENF": [
