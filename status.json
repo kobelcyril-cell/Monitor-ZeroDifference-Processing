@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:24:04.134621",
+  "updated": "2026-12-05T05:25:02.409337",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -35,13 +35,13 @@
           "id": "102",
           "name": "ZD_CODXTR",
           "extra": "ZD_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_DEL_CDXT_OBS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "104",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 18
+      "progress": 25
     }
   ],
   "CODESCREENING": [
