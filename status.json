@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:13:03.150922",
+  "updated": "2026-12-05T08:14:02.742154",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -177,13 +177,13 @@
           "id": "190",
           "name": "ZD_ORBGENF",
           "extra": "ZD_FIN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_SOLTYPE",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "300",
@@ -204,7 +204,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 80
+      "progress": 84
     }
   ],
   "FINISH": [
