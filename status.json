@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:17:02.929730",
+  "updated": "2026-12-05T09:19:04.572507",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -223,25 +223,25 @@
           "id": "302",
           "name": "ZD_PPPEDT_P",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "303",
           "name": "ZD_GPSXTRP",
           "extra": "PPP_GEN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "304",
           "name": "ZD_PPP_RES_SUM",
           "extra": "PPP_AUX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "311",
           "name": "ZD_PPP_IAR",
           "extra": "PPP_IAR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "312",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 51
+      "progress": 58
     }
   ],
   "IX": [
