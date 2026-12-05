@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:28:03.386139",
+  "updated": "2026-12-05T05:30:03.141787",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -59,19 +59,19 @@
           "id": "111",
           "name": "ZD_GPSESTW_E",
           "extra": "ZD_WGT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_RES_CHK",
           "extra": "ZD_WGT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "113",
           "name": "ZD_CHECK_CODE_STA",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 43
+      "progress": 56
     }
   ],
   "CODESCREENING": [
