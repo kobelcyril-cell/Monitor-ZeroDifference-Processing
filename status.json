@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:37:03.016472",
+  "updated": "2026-12-05T08:38:03.136101",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -129,19 +129,19 @@
           "id": "500",
           "name": "ZD_STDPRE",
           "extra": "ZD3D_3DS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "600",
           "name": "ZD_SAVE_RES_3D",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "700",
           "name": "ZD_DEL_RES_3D",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 66
+      "progress": 83
     }
   ],
   "CLKDEN": [
