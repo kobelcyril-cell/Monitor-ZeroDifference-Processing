@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:49:02.161851",
+  "updated": "2026-12-05T12:50:03.074404",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -195,13 +195,13 @@
           "id": "402",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1HN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "500",
           "name": "ZD_DEL_RES_CLKD",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -210,7 +210,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 78
+      "progress": 85
     }
   ]
 }
