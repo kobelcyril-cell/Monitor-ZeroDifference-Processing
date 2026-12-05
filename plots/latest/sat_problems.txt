@@ -2344,10 +2344,12 @@ Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 6
 Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
-BLOCK NOT FOUND
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
 
 --- CHECK PROCESS: AR ---
-BLOCK NOT FOUND
+Checking satellite coverage in PHACOR263380.OUT
+Checked 81 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 
 --- CHECK PROCESS: PHASE-SCREENING ---
 Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26338/Code_only_clock_estimation_bad_obs.txt
