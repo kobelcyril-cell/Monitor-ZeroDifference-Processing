@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:29:03.128855",
+  "updated": "2026-12-05T08:30:03.068764",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -97,16 +97,16 @@
           "id": "120",
           "name": "ZD_ARCSPLIT_SATCRUX",
           "extra": "ZD_ARCSPLIT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 66
+      "progress": 83
     }
   ],
   "3D": [
