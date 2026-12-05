@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:32:02.680379",
+  "updated": "2026-12-05T08:33:02.234610",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -93,13 +93,13 @@
           "id": "200",
           "name": "ZD_COOVEL",
           "extra": "ZD3D_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_POLUPD",
           "extra": "ZD3D_GEN",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "300",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 25
     }
   ],
   "CLKDEN": [
