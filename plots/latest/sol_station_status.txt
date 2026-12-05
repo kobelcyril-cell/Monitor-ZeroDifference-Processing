@@ -1265,7 +1265,9 @@
 26/337	Reduced number of stations (fixed)	PALM	monitor	
 26/337	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/337	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/337	PPP	GLSV	excluded	phase coverage: 8700 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263370_GLSV.OUT
 26/337	PPP	NYA2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/337	PPP	SMST	excluded	CODSPP: program failed after retry
 26/338	Reduced number of stations (float)	AC24	monitor	
 26/338	Reduced number of stations (float)	MIZU	monitor	
 26/338	Reduced number of stations (float)	PTVL	excluded	
