@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:26:02.635894",
+  "updated": "2026-12-05T08:28:02.728250",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -79,19 +79,19 @@
           "id": "090",
           "name": "ZD_ARCSPLIT_CHECK",
           "extra": "ZD_ARCSPLIT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "100",
           "name": "ZD_ARCSPLIT_ORBGEN",
           "extra": "ZD_ARCSPLIT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_ARCSPLIT_EVAL",
           "extra": "ZD_ARCSPLIT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -106,7 +106,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 50
     }
   ],
   "3D": [
