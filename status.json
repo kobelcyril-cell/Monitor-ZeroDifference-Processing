@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:13:03.385111",
+  "updated": "2026-12-05T05:14:02.577451",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -99,13 +99,13 @@
           "id": "140",
           "name": "ZD_RNXSMTAP",
           "extra": "ZD_RNX",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_RNXSMT_P",
           "extra": "ZD_RNX",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "142",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 62
+      "progress": 66
     }
   ],
   "PREPROCESSING": [
