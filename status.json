@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:59:02.250842",
+  "updated": "2026-12-05T09:00:02.164273",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -109,7 +109,7 @@
           "id": "003",
           "name": "ZD_COPY_OBS",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "004",
@@ -121,7 +121,7 @@
           "id": "100",
           "name": "ZD_DEL_RXO",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "121",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 14
+      "progress": 17
     }
   ],
   "IX": [
