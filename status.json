@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:31:06.672556",
+  "updated": "2026-12-05T05:32:04.813945",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -83,13 +83,13 @@
           "id": "121",
           "name": "ZD_GPSEST_E",
           "extra": "ZD_MON",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "122",
           "name": "ZD_SATMONAP",
           "extra": "ZD_MON",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "123",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 68
+      "progress": 75
     }
   ],
   "CODESCREENING": [
