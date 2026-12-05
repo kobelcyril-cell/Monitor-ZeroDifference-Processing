@@ -1263,6 +1263,16 @@
 26/337	Reduced number of stations (float)	JDPR	excluded	
 26/337	Reduced number of stations (float)	PALM	monitor	
 26/337	Reduced number of stations (fixed)	PALM	monitor	
+26/337	Full station network	AC24	excluded	
+26/337	Full station network	INEG	monitor	
+26/337	Full station network	JDPR	excluded	
+26/337	Full station network	KAT1	monitor	
+26/337	Full station network	MIZU	monitor	
+26/337	Full station network	NYA1	monitor	
+26/337	Full station network	PTVL	excluded	
+26/337	Full station network	RAEG	excluded	
+26/337	Full station network	SAMO	monitor	
+26/337	Full station network	TWTF	monitor	
 26/337	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/337	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/337	PPP	GLSV	excluded	phase coverage: 8700 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263370_GLSV.OUT
