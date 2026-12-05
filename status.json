@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:04:05.251729",
+  "updated": "2026-12-05T06:05:05.685665",
   "PREPARATION": [
     {
       "session_id": "263380",
@@ -75,13 +75,13 @@
           "id": "111",
           "name": "ZD_GPSESTCP_E",
           "extra": "ZD_ORP",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_ADDNEQ2",
           "extra": "ZD_ORP",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "113",
@@ -174,7 +174,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 29
+      "progress": 33
     }
   ],
   "FA": [
