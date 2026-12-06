@@ -130,3 +130,8 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263380 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263380.PRC (mtime 1796539248); FIN >= 20 and FIN >= 5 x EDL
+214 stations compared, 0 flagged, 292 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
