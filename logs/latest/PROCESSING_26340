@@ -101,3 +101,8 @@ Monitor station NYA1: soft limit 30 m exceeded in U=-32.30; hard limit not excee
 Monitor station PALM: soft limit 30 m exceeded in U=34.46; hard limit not exceeded.
 Monitor station TWTF: soft limit 30 m exceeded in U=40.45; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+
+=== CHECK_AR_SAT started ===
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+=== CHECK_AR_SAT finished ===
