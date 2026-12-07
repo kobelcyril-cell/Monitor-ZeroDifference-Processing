@@ -1305,6 +1305,17 @@
 26/339	Reduced number of stations (float)	AC24	excluded	
 26/339	Reduced number of stations (float)	SAMO	monitor	
 26/339	Reduced number of stations (fixed)	SAMO	monitor	
+26/339	Full station network	AC24	excluded	
+26/339	Full station network	INEG	monitor	
+26/339	Full station network	JDPR	excluded	
+26/339	Full station network	MIZU	monitor	
+26/339	Full station network	NYA1	monitor	
+26/339	Full station network	POLV	monitor	
+26/339	Full station network	PTVL	excluded	
+26/339	Full station network	RAEG	excluded	
+26/339	Full station network	SAMO	monitor	
+26/339	Full station network	TASH	monitor	
+26/339	Full station network	TWTF	monitor	
 26/339	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/339	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/339	PPP	KAT1	excluded	RMS: FIN RMS=25.17, EDL RMS=1.25; limits 20 and 5 x EDL RMS
