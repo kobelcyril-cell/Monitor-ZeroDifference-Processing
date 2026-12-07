@@ -1305,8 +1305,15 @@
 26/339	Reduced number of stations (float)	AC24	excluded	
 26/339	Reduced number of stations (float)	SAMO	monitor	
 26/339	Reduced number of stations (fixed)	SAMO	monitor	
+26/339	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
+26/339	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/339	PPP	KAT1	excluded	RMS: FIN RMS=25.17, EDL RMS=1.25; limits 20 and 5 x EDL RMS
+26/339	PPP	NYA2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/339	PPP	SMST	excluded	CODSPP: program failed after retry
 26/340	Reduced number of stations (float)	AC24	excluded	
 26/340	Reduced number of stations (float)	JDPR	excluded	
 26/340	Reduced number of stations (float)	NYA1	monitor	
 26/340	Reduced number of stations (float)	PALM	monitor	
 26/340	Reduced number of stations (float)	TWTF	monitor	
+26/340	Reduced number of stations (fixed)	PALM	monitor	
+26/340	Reduced number of stations (fixed)	TWTF	monitor	
