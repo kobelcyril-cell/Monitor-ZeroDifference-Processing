@@ -39,3 +39,23 @@ Total deleted files: 0
 Number of station observation files for session 3400: 79; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263400.OUT
+Stations: 79 | Outlier candidates: 1
+HELMR1 RMS: 78.89 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N        -10.350              46.821                  561.846
+    E         -7.330              59.601                  715.206
+    U         -8.660              40.505                  486.056
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+KERG 91201M002       590.08    379.31     14.48    701.63    12.82  N: z=12.82 > 12.00
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3400.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3400.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3400.PZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG3400.CZO
+Station KERG: deleted 4 file(s) matching KERG3400.*.
+Deleted 4 outlier station file(s). Jumping to PID 100.
+=== FIND_OUTLIER_STA finished (repeat processing) ===
