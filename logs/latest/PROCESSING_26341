@@ -93,3 +93,28 @@ No satellite requires an AR exclusion.
 Checking satellite coverage in PHACOR263410.OUT
 Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 === CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.100        154      1498166        66736
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2253959      2194354       2.6%
+GLO   23        1580564      1536067       2.8%
+GAL   30        2026855      1888206       6.8%
+BEI   30        1815734      1768136       2.6%
+QZS   3          203461       200126       1.6%
+tot   118       7880573      7586889       3.7%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         3860           83.5
+GAL         3322           86.2
+BEI         2966           86.3
+=============================================================
