@@ -1328,6 +1328,19 @@
 26/340	Reduced number of stations (float)	TWTF	monitor	
 26/340	Reduced number of stations (fixed)	PALM	monitor	
 26/340	Reduced number of stations (fixed)	TWTF	monitor	
+26/340	Full station network	AC24	excluded	
+26/340	Full station network	CHUM	monitor	
+26/340	Full station network	INEG	monitor	
+26/340	Full station network	JDPR	excluded	
+26/340	Full station network	MARS	monitor	
+26/340	Full station network	MIZU	monitor	
+26/340	Full station network	NYA1	monitor	
+26/340	Full station network	PALM	monitor	
+26/340	Full station network	PTAG	monitor	
+26/340	Full station network	PTVL	excluded	
+26/340	Full station network	SAMO	monitor	
+26/340	Full station network	STR2	excluded	
+26/340	Full station network	TWTF	monitor	
 26/340	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/340	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/340	PPP	NYA2	excluded	COPY_OBS: fixed RINEX exclusion list
