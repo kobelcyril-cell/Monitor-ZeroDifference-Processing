@@ -83,3 +83,8 @@ Excluded station AC24: hard limit 50 m exceeded in U=67.71. Re-included in PPP i
 Monitor station PALM: soft limit 30 m exceeded in U=31.12; hard limit not exceeded.
 Excluded station PTVL: hard limit 50 m exceeded in N=54.07, E=54.30, U=-53.59. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 === CHECK PROCESS: SOL finished ===
+
+=== CHECK_AR_SAT started ===
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+=== CHECK_AR_SAT finished ===
