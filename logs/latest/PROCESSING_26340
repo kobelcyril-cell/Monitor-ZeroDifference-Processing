@@ -143,3 +143,13 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263400 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263400.PRC (mtime 1796711538); FIN >= 20 and FIN >= 5 x EDL
+209 stations compared, 0 flagged, 285 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263400 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263400.PRC (mtime 1796711538); minimum phase coverage 360 minutes
+209 active FIN stations checked, 0 flagged, 209 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COVERAGE finished ===
