@@ -153,3 +153,41 @@ Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263400.PRC (mtime 179671
 Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263400.PRC (mtime 1796711538); minimum phase coverage 360 minutes
 209 active FIN stations checked, 0 flagged, 209 PZH stations after exclusions (must exceed 60)
 === ZD_CHECK_PPP_COVERAGE finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=56.51. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station CHUM: soft limit 30 m exceeded in E=37.05, U=32.65; hard limit not exceeded.
+Monitor station INEG: soft limit 30 m exceeded in E=46.72; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-77.42. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MARS: soft limit 30 m exceeded in U=-33.23; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=46.74; hard limit not exceeded.
+Monitor station NYA1: soft limit 30 m exceeded in U=-34.12; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=30.52; hard limit not exceeded.
+Monitor station PTAG: soft limit 30 m exceeded in N=31.90; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=80.42. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=36.34; hard limit not exceeded.
+Excluded station STR2: hard limit 50 m exceeded in E=57.33. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station TWTF: soft limit 30 m exceeded in U=46.34; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     4.920        570      4942020       148151
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2809428      2694163       4.1%
+GLO   23        1982201      1898142       4.2%
+GAL   30        2501177      2312225       7.6%
+BEI   30        2062940      1990355       3.5%
+QZS   3          232857       228267       2.0%
+tot   118       9588603      9123152       4.9%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        12021           86.9
+GAL         9956           89.3
+BEI         7331           87.5
+=============================================================
