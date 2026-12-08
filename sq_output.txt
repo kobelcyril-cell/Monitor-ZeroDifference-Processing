@@ -1,4 +1,7 @@
-[2026-12-08 05:20:25]
-08-Dec-2026 04:20:25 Tu  Doy: 26/342/E/04  Week: 2448/2/26W50  MJD: 61382.18084
+[2026-12-08 05:21:31]
+08-Dec-2026 04:21:31 Tu  Doy: 26/342/E/04  Week: 2448/2/26W50  MJD: 61382.18161
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-          24647854 icpu-aiub RUNBPE_Q ck18y530  R       0:05      1 bnode060
+          24647860 icpu-aiub RUNBPE_Q ck18y530  R       0:43      1 bnode060
+          24647861 icpu-aiub RUNBPE_Q ck18y530  R       0:43      1 bnode061
+          24647862 icpu-aiub RUNBPE_Q ck18y530  R       0:43      1 bnode062
+          24647863 icpu-aiub RUNBPE_Q ck18y530  R       0:43      1 bnode063
