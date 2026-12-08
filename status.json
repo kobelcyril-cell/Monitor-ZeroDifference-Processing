@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:05:01.566382",
+  "updated": "2026-12-08T07:06:01.252094",
   "PREPARATION": [
     {
       "session_id": "263410",
@@ -67,46 +67,9 @@
   "ARCSPLIT": [
     {
       "session_id": "263410",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "extra": "NO_OPT",
-          "status": "running"
-        },
-        {
-          "id": "090",
-          "name": "ZD_ARCSPLIT_CHECK",
-          "extra": "ZD_ARCSPLIT",
-          "status": "waiting"
-        },
-        {
-          "id": "100",
-          "name": "ZD_ARCSPLIT_ORBGEN",
-          "extra": "ZD_ARCSPLIT",
-          "status": "waiting"
-        },
-        {
-          "id": "110",
-          "name": "ZD_ARCSPLIT_EVAL",
-          "extra": "ZD_ARCSPLIT",
-          "status": "waiting"
-        },
-        {
-          "id": "120",
-          "name": "ZD_ARCSPLIT_SATCRUX",
-          "extra": "ZD_ARCSPLIT",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "extra": "NO_OPT",
-          "status": "waiting"
-        }
-      ],
-      "progress": 0
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "3D": [
