@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:35:04.145735",
+  "updated": "2026-12-09T09:37:04.332211",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -133,13 +133,13 @@
           "id": "122",
           "name": "ZD_RNXCLK",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_RNXGRA",
           "extra": "PPP_GEN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "221",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 9
+      "progress": 14
     }
   ],
   "IX": [
