@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:35:03.187648",
+  "updated": "2026-12-09T05:36:03.637739",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -49,13 +49,13 @@
           "id": "102",
           "name": "ZD_ADDNEQ2",
           "extra": "ZD_ORC",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_ORBGENA",
           "extra": "ZD_1DS",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "104",
@@ -172,7 +172,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 20
     }
   ],
   "PHASESCREENING": [
