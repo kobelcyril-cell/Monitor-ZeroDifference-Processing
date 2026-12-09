@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:13:04.951616",
+  "updated": "2026-12-09T22:14:01.760342",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -161,7 +161,7 @@
           "id": "131",
           "name": "ZD_OBSXTR_EXTRACT",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "132",
@@ -179,13 +179,13 @@
           "id": "140",
           "name": "ZD_OBSXTR",
           "extra": "ZD_FIN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_AMB_EXTRACT",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "170",
@@ -206,7 +206,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 56
+      "progress": 75
     }
   ],
   "3DF": [
