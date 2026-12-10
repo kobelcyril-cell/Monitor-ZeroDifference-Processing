@@ -96,3 +96,25 @@ Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288
 === CHECK PROCESS: SOL started ===
 Monitor station TWTF: soft limit 30 m exceeded in N=30.08, U=33.94; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.120        150      1473206        66105
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2240026      2180285       2.7%
+GLO   23        1565525      1520268       2.9%
+GAL   30        1989940      1853667       6.8%
+BEI   30        1763768      1715490       2.7%
+QZS   3          200343       196559       1.9%
+tot   118       7759602      7466269       3.8%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         3731           84.3
+GAL         3192           86.1
+BEI         2815           85.8
+=============================================================
