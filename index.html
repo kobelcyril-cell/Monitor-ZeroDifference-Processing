@@ -48,7 +48,7 @@
     h1 { margin: 10px 0 8px; color: var(--bright); font-size: clamp(26px, 4vw, 42px); line-height: 1.05; letter-spacing: -.04em; }
     .hero p { color: var(--muted); margin: 0; font-size: 13px; }
     .page-clock { text-align: right; color: var(--muted); font: 11px/1.8 var(--mono); }
-    .page-clock strong { color: var(--text); font-weight: 500; }
+    .page-clock strong { color: var(--text); font-size: 15px; font-weight: 600; }
     .overview { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); background: rgba(14,22,30,.88); margin-bottom: 42px; }
     .overview-item { padding: 17px 20px; min-height: 75px; }
     .overview-item + .overview-item { border-left: 1px solid var(--line); }
@@ -165,7 +165,7 @@
         <h1 id="view-title" tabindex="-1">Processing Control</h1>
         <p id="view-description">Pipeline activity, queued work and recent logs.</p>
       </div>
-      <div class="page-clock">SYSTEM TIME<br><strong id="page-time">—</strong></div>
+      <div class="page-clock">TODAY IN BERN · YYDDD<br><strong id="page-day">—</strong><br><span id="page-time">—</span></div>
     </div>
 
     <div id="overview" class="overview" aria-label="System overview">
@@ -235,7 +235,22 @@
   <script>
     const $ = (id) => document.getElementById(id);
     const now = () => new Date().toLocaleString();
-    $('page-time').textContent = now();
+    const bernTimeZone = 'Europe/Zurich';
+    const pageClockFormat = new Intl.DateTimeFormat('en-GB', {
+      timeZone: bernTimeZone, year: 'numeric', month: 'short', day: 'numeric',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    });
+    const dayCodeFormat = new Intl.DateTimeFormat('en-GB', {
+      timeZone: bernTimeZone, year: 'numeric', month: 'numeric', day: 'numeric'
+    });
+    function updatePageClock(instant = new Date()) {
+      const { year, month, day } = Object.fromEntries(dayCodeFormat.formatToParts(instant)
+        .map(({ type, value }) => [type, value]));
+      const dayOfYear = (Date.UTC(+year, month - 1, +day) - Date.UTC(+year, 0, 1)) / 86400000 + 1;
+      $('page-day').textContent = `${year.slice(-2)}${String(dayOfYear).padStart(3, '0')}`;
+      $('page-time').textContent = pageClockFormat.format(instant);
+    }
+    updatePageClock();
     const plotModal = $('plot-modal');
     const modalImage = $('plot-modal-image');
     const modalCaption = $('plot-modal-caption');
@@ -374,12 +389,16 @@
     const qcLabels = {
       available: 'Available',
       missing: 'Missing',
+      scheduled: 'Scheduled',
       not_due: 'Not yet due',
       waiting_processing: 'Waiting for processing',
       waiting_reference: 'Waiting for MGEX reference'
     };
     const qcCheckedFormat = new Intl.DateTimeFormat('en-GB', {
-      dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Zurich'
+      dateStyle: 'medium', timeStyle: 'short', timeZone: bernTimeZone
+    });
+    const qcDateFormat = new Intl.DateTimeFormat('en-GB', {
+      dateStyle: 'medium', timeZone: 'UTC'
     });
 
     function renderQcCoverage() {
@@ -429,6 +448,9 @@
         const state = Object.hasOwn(qcLabels, row.state) ? row.state : '';
         status.className = ['missing', 'available'].includes(state) ? `qc-${state}` : 'qc-waiting';
         status.textContent = qcLabels[state] ?? 'Unknown';
+        if (state === 'scheduled' && row.scheduled_for) {
+          status.textContent = `Scheduled for ${qcDateFormat.format(new Date(row.scheduled_for))}`;
+        }
         if (state === 'missing' && row.days_overdue > 0) {
           status.textContent += ` · ${row.days_overdue} ${row.days_overdue === 1 ? 'day' : 'days'} overdue`;
         }
@@ -667,7 +689,10 @@
       if (qcView) updateQcCoverage();
       else if (!$('status-view').hidden) updateMonitor();
     }, 600000);
-    setInterval(() => { if (!$('status-view').hidden) updateQueue(); }, 30000);
+    setInterval(() => {
+      updatePageClock();
+      if (!$('status-view').hidden) updateQueue();
+    }, 30000);
     window.addEventListener('hashchange', () => {
       const active = document.activeElement;
       const filter = $('solution-nav').contains(active);
