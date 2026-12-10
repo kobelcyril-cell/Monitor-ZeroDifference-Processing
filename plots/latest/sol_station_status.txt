@@ -1371,9 +1371,14 @@
 26/342	Reduced number of stations (float)	TWTF	monitor	
 26/342	Reduced number of stations (fixed)	PALM	monitor	
 26/342	Reduced number of stations (fixed)	TWTF	monitor	
+26/342	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
+26/342	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/342	PPP	NYA2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/342	PPP	SMST	excluded	CODSPP: program failed after retry
 26/343	Reduced number of stations (float)	AC24	excluded	
 26/343	Reduced number of stations (float)	JDPR	excluded	
 26/343	Reduced number of stations (float)	PALM	monitor	
 26/343	Reduced number of stations (float)	PTVL	excluded	
 26/343	Reduced number of stations (float)	SAMO	excluded	
 26/343	Reduced number of stations (float)	TWTF	monitor	
+26/343	Reduced number of stations (fixed)	TWTF	monitor	
