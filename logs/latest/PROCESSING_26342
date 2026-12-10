@@ -130,3 +130,19 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263420 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263420.PRC (mtime 1796886231); FIN >= 20 and FIN >= 5 x EDL
+KAT1 flagged: EDL RMS=1.64 (n=22796), FIN RMS=22.70 (n=22796)
+204 stations compared, 1 flagged, 280 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13420.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13420.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13420.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13420.CZO
+PPP excluded station KAT1 (RMS): FIN RMS=22.70, EDL RMS=1.64; limits 20 and 5 x EDL RMS
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263420 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263420.PRC (mtime 1796886231); minimum phase coverage 360 minutes
+203 active FIN stations checked, 0 flagged, 203 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COVERAGE finished ===
