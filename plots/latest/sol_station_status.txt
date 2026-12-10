@@ -1371,6 +1371,16 @@
 26/342	Reduced number of stations (float)	TWTF	monitor	
 26/342	Reduced number of stations (fixed)	PALM	monitor	
 26/342	Reduced number of stations (fixed)	TWTF	monitor	
+26/342	Full station network	AC24	excluded	
+26/342	Full station network	JDPR	excluded	
+26/342	Full station network	MIZU	monitor	
+26/342	Full station network	PALM	monitor	
+26/342	Full station network	PTVL	excluded	
+26/342	Full station network	RAEG	excluded	
+26/342	Full station network	SAMO	monitor	
+26/342	Full station network	TWTF	monitor	
+26/342	Full station network	UNB3	monitor	
+26/342	Full station network	URAL	excluded	
 26/342	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/342	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/342	PPP	KAT1	excluded	RMS: FIN RMS=22.70, EDL RMS=1.64; limits 20 and 5 x EDL RMS
