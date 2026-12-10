@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:44:04.550799",
+  "updated": "2026-12-10T09:46:02.697044",
   "PREPARATION": [
     {
       "session_id": "263430",
@@ -214,7 +214,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-10T09:44:04+01:00",
+    "checked_at": "2026-12-10T09:46:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -3346,9 +3346,9 @@
           "date": "2026-12-02",
           "day": "26336",
           "solution": "R3I",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-07",
-          "days_overdue": 2
+          "days_overdue": 0
         },
         {
           "date": "2026-12-02",
@@ -3378,9 +3378,9 @@
           "date": "2026-12-01",
           "day": "26335",
           "solution": "R3I",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-06",
-          "days_overdue": 3
+          "days_overdue": 0
         },
         {
           "date": "2026-12-01",
