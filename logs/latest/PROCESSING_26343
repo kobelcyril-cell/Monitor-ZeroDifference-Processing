@@ -87,3 +87,8 @@ Monitor station TWTF: soft limit 30 m exceeded in U=32.02; hard limit not exceed
 Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 === CHECK_AR_SAT finished ===
+
+=== CHECK PROCESS: AR started ===
+Checking satellite coverage in PHACOR263430.OUT
+Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
+=== CHECK PROCESS: AR finished ===
