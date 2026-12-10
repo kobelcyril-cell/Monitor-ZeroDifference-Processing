@@ -146,3 +146,38 @@ PPP excluded station KAT1 (RMS): FIN RMS=22.70, EDL RMS=1.64; limits 20 and 5 x 
 Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263420.PRC (mtime 1796886231); minimum phase coverage 360 minutes
 203 active FIN stations checked, 0 flagged, 203 PZH stations after exclusions (must exceed 60)
 === ZD_CHECK_PPP_COVERAGE finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=59.08. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station JDPR: hard limit 50 m exceeded in N=-71.62. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in E=39.67; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=34.87; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=81.77. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station RAEG: hard limit 50 m exceeded in N=-58.94, E=-67.17, U=116.80. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=44.80, U=-39.27; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=46.63; hard limit not exceeded.
+Monitor station UNB3: soft limit 30 m exceeded in N=35.71; hard limit not exceeded.
+Excluded station URAL: hard limit 50 m exceeded in U=-59.50. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     5.000        560      4847049       145044
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        11868           87.2
+GAL         9897           89.4
+BEI         7484           88.2
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        2820210      2706624       4.0%
+GLO   23        1988714      1903234       4.3%
+GAL   30        2417619      2231980       7.7%
+BEI   29        2022382      1953555       3.4%
+QZS   3          242410       236411       2.5%
+tot   117       9491335      9031804       4.8%
+==============================================
