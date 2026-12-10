@@ -120,6 +120,17 @@
     .solution-nav { display: flex; flex-wrap: wrap; gap: 4px; }
     .solution-nav a { border-color: var(--line); }
     #plot-count { color: var(--muted); font: 11px var(--mono); }
+    .qc-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; font-size: 13px; }
+    .qc-controls label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+    .qc-controls input { accent-color: var(--accent); }
+    .qc-table-wrap { overflow: auto; max-height: 29rem; }
+    .qc-table { width: 100%; border-collapse: collapse; text-align: left; font: 12px/1.5 var(--sans); }
+    .qc-table th, .qc-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); }
+    .qc-table thead th { position: sticky; top: 0; background: var(--panel-raised); }
+    .qc-table tbody th { font: 11px var(--mono); }
+    .qc-table .qc-missing { color: var(--red); font-weight: 600; }
+    .qc-table .qc-available { color: var(--cyan); }
+    .qc-table .qc-waiting { color: var(--amber); }
     .plot-group { margin: 0 0 26px; }
     .plot-group h2 { margin: 0 0 12px; color: var(--bright); font-size: 17px; }
     .plots-container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -182,6 +193,23 @@
 
       </div>
       <div id="plots-view" hidden>
+        <section id="qc-coverage" class="section" aria-labelledby="qc-coverage-title" hidden>
+          <div class="section-head">
+            <h2 id="qc-coverage-title" class="section-title">Daily coverage</h2>
+            <span id="qc-checked" class="section-note"></span>
+          </div>
+          <div class="qc-controls">
+            <strong id="qc-summary" role="status"></strong>
+            <label><input id="qc-gaps-only" type="checkbox" checked disabled> Show gaps only</label>
+          </div>
+          <div id="qc-empty" class="empty-state" hidden></div>
+          <div id="qc-table-wrap" class="panel qc-table-wrap" role="region" aria-labelledby="qc-coverage-title" tabindex="0" hidden>
+            <table class="qc-table">
+              <thead><tr><th scope="col">Observation day</th><th scope="col">Solution</th><th scope="col">Status</th></tr></thead>
+              <tbody id="qc-rows"></tbody>
+            </table>
+          </div>
+        </section>
         <div id="plot-toolbar" class="plot-toolbar" hidden>
           <nav id="solution-nav" class="solution-nav" aria-label="Solutions"></nav>
           <span id="plot-count" role="status"></span>
@@ -338,10 +366,110 @@
 
     let preferredSolution = 'R1I';
     let selectedSolution = preferredSolution;
+    let qcView;
+    let qcCoverage;
+    let qcRequest = 0;
+    let qcLoadFailed = false;
+    const qcGapsOnly = { validation: true, comparison: true };
+    const qcLabels = {
+      available: 'Available',
+      missing: 'Missing',
+      not_due: 'Not yet due',
+      waiting_processing: 'Waiting for processing',
+      waiting_reference: 'Waiting for MGEX reference'
+    };
+    const qcCheckedFormat = new Intl.DateTimeFormat('en-GB', {
+      dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Zurich'
+    });
+
+    function renderQcCoverage() {
+      const group = qcCoverage?.[qcView];
+      const hasData = Array.isArray(group?.rows);
+      const table = $('qc-table-wrap');
+      const empty = $('qc-empty');
+      const filter = $('qc-gaps-only');
+      const summary = $('qc-summary');
+      const checked = $('qc-checked');
+      const rows = $('qc-rows');
+      rows.replaceChildren();
+      filter.disabled = !hasData;
+      checked.textContent = '';
+      summary.textContent = '';
+      table.hidden = true;
+      empty.hidden = false;
+      if (!hasData) {
+        const loading = !qcCoverage && !qcLoadFailed;
+        empty.textContent = loading ? 'Checking daily coverage…' : 'Daily coverage is unavailable.';
+        return;
+      }
+
+      filter.checked = qcGapsOnly[qcView];
+      const stamp = new Date(qcCoverage.checked_at);
+      const validStamp = Number.isFinite(stamp.getTime());
+      const stale = qcLoadFailed || !validStamp || Date.now() - stamp.getTime() > 30 * 60 * 1000;
+      const period = `Last ${qcCoverage.window_days} days`;
+      checked.textContent = validStamp
+        ? `${period} · ${stale ? 'Stale' : 'Checked'} ${qcCheckedFormat.format(stamp)} (Bern)`
+        : `${period} · Check time unavailable`;
+      const gaps = group.rows.filter((row) => row.state === 'missing');
+      const label = gaps.length === 1 ? qcView : `${qcView}s`;
+      summary.textContent = `${gaps.length} missing ${label}${stale ? ' at last check' : ''}`;
+      const visible = filter.checked ? gaps : group.rows;
+      empty.hidden = visible.length > 0;
+      table.hidden = !visible.length;
+      empty.textContent = filter.checked ? 'No missing reports in this period.' : 'No days in this period.';
+      for (const row of visible) {
+        const tr = document.createElement('tr');
+        const day = document.createElement('th');
+        day.scope = 'row';
+        day.textContent = `${row.day.slice(0, 2)}/${row.day.slice(2)} · ${row.date}`;
+        const solution = document.createElement('td');
+        solution.textContent = `${row.solution} · ${solutions[row.solution]}`;
+        const status = document.createElement('td');
+        const state = Object.hasOwn(qcLabels, row.state) ? row.state : '';
+        status.className = ['missing', 'available'].includes(state) ? `qc-${state}` : 'qc-waiting';
+        status.textContent = qcLabels[state] ?? 'Unknown';
+        if (state === 'missing' && row.days_overdue > 0) {
+          status.textContent += ` · ${row.days_overdue} ${row.days_overdue === 1 ? 'day' : 'days'} overdue`;
+        }
+        tr.append(day, solution, status);
+        rows.append(tr);
+      }
+    }
+
+    async function updateQcCoverage() {
+      const request = ++qcRequest;
+      try {
+        const response = await fetch(`status.json?ts=${Date.now()}`);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        if (request !== qcRequest) return;
+        if (!data.qc_coverage) throw new Error('QC coverage unavailable');
+        qcCoverage = data.qc_coverage;
+        qcLoadFailed = false;
+      } catch {
+        if (request !== qcRequest) return;
+        qcLoadFailed = true;
+      }
+      if (qcView) renderQcCoverage();
+    }
+
+    $('qc-gaps-only').addEventListener('change', (event) => {
+      qcGapsOnly[qcView] = event.target.checked;
+      renderQcCoverage();
+    });
+
     function renderView() {
       const [requestedView, requestedSolution] = location.hash.slice(1).split('/');
       const view = Object.hasOwn(views, requestedView) ? requestedView : 'status';
       const isQC = view === 'validation' || view === 'comparison';
+      const previousQcView = qcView;
+      qcView = isQC ? view : undefined;
+      $('qc-coverage').hidden = !isQC;
+      if (isQC) {
+        renderQcCoverage();
+        if (qcView !== previousQcView) updateQcCoverage();
+      }
       if (isQC && (Object.hasOwn(solutions, requestedSolution) || requestedSolution === 'all')) {
         preferredSolution = requestedSolution;
       }
@@ -535,7 +663,10 @@
       });
     }
     renderView();
-    setInterval(() => { if (!$('status-view').hidden) updateMonitor(); }, 600000);
+    setInterval(() => {
+      if (qcView) updateQcCoverage();
+      else if (!$('status-view').hidden) updateMonitor();
+    }, 600000);
     setInterval(() => { if (!$('status-view').hidden) updateQueue(); }, 30000);
     window.addEventListener('hashchange', () => {
       const active = document.activeElement;
