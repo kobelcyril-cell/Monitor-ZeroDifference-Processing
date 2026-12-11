@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:20:04.975922",
+  "updated": "2026-12-11T05:21:05.143646",
   "PREPARATION": [
     {
       "session_id": "263440",
@@ -43,13 +43,13 @@
           "id": "101",
           "name": "ZD_GPSEST_ADDNEQ2_E",
           "extra": "ZD_ORC",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
           "name": "ZD_ADDNEQ2",
           "extra": "ZD_ORC",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "103",
@@ -172,7 +172,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 16
     }
   ],
   "PHASESCREENING": [
@@ -280,7 +280,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-11T05:20:05+01:00",
+    "checked_at": "2026-12-11T05:21:05+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
