@@ -2501,3 +2501,31 @@ All satellites look healthy: for every satellite, combined L1/L2 BAD observation
 --- ORBIT AND MANEUVER DIAGNOSTICS ---
 No orbit or maneuver issues logged
 
+==================== 26/344 ====================
+
+--- CHECK_SAT_GAPS ---
+Checking file: SMT263440.SMC
+Few observations for satellite 218 - Satellite not excluded
+No data gaps detected in PHASE OBSERVATIONS.
+
+--- CHECK_SAT_RMS ---
+Checking file: ORBGEN_APR3440.OUT
+RMS soft limit: 5 m; hard limit: 15 m
+-> Large RMS (7.95 m) of a priori orbit for satellite 25. Keep an eye on this.
+-> Large RMS (5.49 m) of a priori orbit for satellite 31. Keep an eye on this.
+Satellites with RMS above soft limit (warning only): 25, 31
+No satellites above hard limit or with invalid RMS were detected.
+
+--- CHECK_AR_SAT ---
+BLOCK NOT FOUND
+
+--- CHECK PROCESS: AR ---
+BLOCK NOT FOUND
+
+--- CHECK PROCESS: PHASE-SCREENING ---
+Code-only clock observation report written to /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/../MSC/MSC_26344/Code_only_clock_estimation_bad_obs.txt
+All satellites look healthy: for every satellite, combined L1/L2 BAD observations do not exceed OK observations.
+
+--- ORBIT AND MANEUVER DIAGNOSTICS ---
+No orbit or maneuver issues logged
+
