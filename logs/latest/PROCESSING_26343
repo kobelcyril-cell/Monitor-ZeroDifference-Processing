@@ -123,3 +123,25 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263430 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263430.PRC (mtime 1796970988); FIN >= 20 and FIN >= 5 x EDL
+ALIC flagged: EDL RMS=1.04 (n=21442), FIN RMS=39.31 (n=21442)
+YARR flagged: EDL RMS=0.99 (n=22254), FIN RMS=31.14 (n=22254)
+205 stations compared, 2 flagged, 278 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3430.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3430.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3430.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3430.CZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3430.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3430.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3430.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/YARR3430.CZO
+PPP excluded station ALIC (RMS): FIN RMS=39.31, EDL RMS=1.04; limits 20 and 5 x EDL RMS
+PPP excluded station YARR (RMS): FIN RMS=31.14, EDL RMS=0.99; limits 20 and 5 x EDL RMS
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263430 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263430.PRC (mtime 1796970988); minimum phase coverage 360 minutes
+203 active FIN stations checked, 0 flagged, 203 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COVERAGE finished ===
