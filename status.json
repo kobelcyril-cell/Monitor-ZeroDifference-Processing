@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:45:04.675506",
+  "updated": "2026-12-11T05:46:05.001313",
   "PREPARATION": [
     {
       "session_id": "263440",
@@ -117,19 +117,19 @@
           "id": "140",
           "name": "ZD_RESRMS_MAX",
           "extra": "ZD_EDT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_MRKOB__P",
           "extra": "ZD_EDT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "142",
           "name": "ZD_MRKOB__E",
           "extra": "ZD_EDT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "150",
@@ -174,7 +174,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 58
+      "progress": 66
     }
   ],
   "FA": [
@@ -274,7 +274,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-11T05:45:04+01:00",
+    "checked_at": "2026-12-11T05:46:05+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
