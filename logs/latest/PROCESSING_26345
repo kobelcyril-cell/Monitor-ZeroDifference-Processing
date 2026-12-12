@@ -39,3 +39,41 @@ Total deleted files: 0
 Number of station observation files for session 3450: 79; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263450.OUT
+Stations: 79 | Outlier candidates: 4
+HELMR1 RMS: 741.98 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         66.570             204.851                 2458.210
+    E       -130.020             154.828                 1857.935
+    U         28.680             294.800                 3537.602
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+CUSV 21904S001     -5033.39   5175.28    646.35   7248.19    34.27  N: z=24.90 > 12.00; E: z=34.27 > 12.00
+PIMO 22003M001       563.00  -3068.81   -529.27   3164.60    18.98  E: z=18.98 > 12.00
+POL2 12348M001      1785.67   1368.23  -3636.66   4276.21    12.43  U: z=12.43 > 12.00
+IISC 22306M002     -1476.36   1789.68   2360.69   3309.90    12.40  E: z=12.40 > 12.00
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3450.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3450.CZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3450.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3450.PZO
+Station CUSV: deleted 4 file(s) matching CUSV3450.*.
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/IISC3450.CZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/IISC3450.PZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/IISC3450.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/IISC3450.CZH
+Station IISC: deleted 4 file(s) matching IISC3450.*.
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/PIMO3450.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/PIMO3450.PZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/PIMO3450.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/PIMO3450.CZO
+Station PIMO: deleted 4 file(s) matching PIMO3450.*.
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POL23450.CZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POL23450.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POL23450.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POL23450.PZO
+Station POL2: deleted 4 file(s) matching POL23450.*.
+Deleted 16 outlier station file(s). Jumping to PID 100.
+=== FIND_OUTLIER_STA finished (repeat processing) ===
