@@ -177,3 +177,8 @@ Monitor station SAMO: soft limit 30 m exceeded in N=42.40, U=-37.38; hard limit 
 Excluded station TWTF: hard limit 50 m exceeded in U=50.08. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 Excluded station URAL: hard limit 50 m exceeded in N=-50.50, E=-86.45. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     5.040        558      4804095       145191
+==============================================
