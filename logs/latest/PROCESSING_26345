@@ -131,3 +131,8 @@ Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288
 === CHECK PROCESS: SOL started ===
 Monitor station MIZU: soft limit 30 m exceeded in E=42.79; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.100        146      1427825        65336
+==============================================
