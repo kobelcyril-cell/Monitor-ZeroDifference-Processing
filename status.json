@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:56:03.716164",
+  "updated": "2026-12-12T10:57:03.711894",
   "PREPARATION": [
     {
       "session_id": "263450",
@@ -169,19 +169,19 @@
           "id": "500",
           "name": "ZD_STDPRE",
           "extra": "ZD3D_3DS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "600",
           "name": "ZD_SAVE_RES_3D",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "700",
           "name": "ZD_DEL_RES_3D",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -190,7 +190,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 66
+      "progress": 83
     }
   ],
   "CLKDENF": [
@@ -202,7 +202,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-12T10:56:03+01:00",
+    "checked_at": "2026-12-12T10:57:03+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
