@@ -1418,6 +1418,19 @@
 26/344	Reduced number of stations (float)	PALM	monitor	
 26/344	Reduced number of stations (float)	PTVL	excluded	
 26/344	Reduced number of stations (fixed)	PALM	monitor	
+26/344	Full station network	AC24	excluded	
+26/344	Full station network	BNDY	monitor	
+26/344	Full station network	CZTG	monitor	
+26/344	Full station network	INEG	monitor	
+26/344	Full station network	JDPR	excluded	
+26/344	Full station network	KAT1	excluded	
+26/344	Full station network	MARS	monitor	
+26/344	Full station network	MIZU	monitor	
+26/344	Full station network	PALM	monitor	
+26/344	Full station network	PTVL	excluded	
+26/344	Full station network	SAMO	monitor	
+26/344	Full station network	TWTF	excluded	
+26/344	Full station network	URAL	excluded	
 26/344	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/344	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/344	PPP	HAL1	excluded	phase coverage: 18000 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263440_HAL1.OUT
