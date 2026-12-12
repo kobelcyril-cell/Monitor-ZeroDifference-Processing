@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:13:02.335982",
+  "updated": "2026-12-12T07:14:03.541628",
   "PREPARATION": [
     {
       "session_id": "263450",
@@ -55,13 +55,13 @@
           "id": "050",
           "name": "ZD_COPY_APR_AR",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "100",
           "name": "ZD_SATMRK",
           "extra": "ZD_IAR_AMB",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "110",
@@ -178,7 +178,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 4
+      "progress": 9
     }
   ],
   "IA": [
@@ -262,7 +262,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-12T07:13:02+01:00",
+    "checked_at": "2026-12-12T07:14:03+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
