@@ -117,3 +117,8 @@ Excluded station AC24: hard limit 50 m exceeded in U=64.42. Re-included in PPP i
 Excluded station JDPR: hard limit 50 m exceeded in N=-52.32, E=-60.59. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 Monitor station MIZU: soft limit 30 m exceeded in E=40.13; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+
+=== CHECK_AR_SAT started ===
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+=== CHECK_AR_SAT finished ===
