@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:49:03.950293",
+  "updated": "2026-12-12T05:50:05.617212",
   "PREPARATION": [
     {
       "session_id": "263450",
@@ -139,13 +139,13 @@
           "id": "125",
           "name": "ZD_OSBMERGE",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "130",
           "name": "ZD_GPSEST_DELOLD_P",
           "extra": "ZD_COC",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "131",
@@ -172,7 +172,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 76
+      "progress": 80
     }
   ],
   "PHASESCREENING": [
@@ -280,7 +280,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-12T05:49:04+01:00",
+    "checked_at": "2026-12-12T05:50:07+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
