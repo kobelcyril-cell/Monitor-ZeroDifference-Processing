@@ -77,3 +77,17 @@ Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POL2345
 Station POL2: deleted 4 file(s) matching POL23450.*.
 Deleted 16 outlier station file(s). Jumping to PID 100.
 === FIND_OUTLIER_STA finished (repeat processing) ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263450.OUT
+Stations: 75 | Outlier candidates: 0
+HELMR1 RMS: 89.07 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N        -15.840              58.830                  705.955
+    E          1.450              62.151                  745.807
+    U         -3.820              63.692                  764.310
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
