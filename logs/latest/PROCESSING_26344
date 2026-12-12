@@ -161,3 +161,19 @@ DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/HAL13440.CZH
 DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/HAL13440.CZO
 PPP excluded station HAL1 (phase coverage): 18000 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263440_HAL1.OUT
 === ZD_CHECK_PPP_COVERAGE finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=63.91. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station BNDY: soft limit 30 m exceeded in E=31.65; hard limit not exceeded.
+Monitor station CZTG: soft limit 30 m exceeded in N=-30.43; hard limit not exceeded.
+Monitor station INEG: soft limit 30 m exceeded in E=41.64; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-73.71. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station KAT1: hard limit 50 m exceeded in E=-57.54. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MARS: soft limit 30 m exceeded in U=-34.63; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=40.19; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=32.21; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=81.15. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=42.40, U=-37.38; hard limit not exceeded.
+Excluded station TWTF: hard limit 50 m exceeded in U=50.08. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station URAL: hard limit 50 m exceeded in N=-50.50, E=-86.45. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
