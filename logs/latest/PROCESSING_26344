@@ -145,3 +145,19 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263440 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263440.PRC (mtime 1797063952); FIN >= 20 and FIN >= 5 x EDL
+204 stations compared, 0 flagged, 280 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263440 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263440.PRC (mtime 1797063952); minimum phase coverage 360 minutes
+HAL1 flagged: 60 phase epochs x 300 s = 18000 s; start 26-12-10  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263440_HAL1.OUT
+204 active FIN stations checked, 1 flagged, 203 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/HAL13440.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/HAL13440.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/HAL13440.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/HAL13440.CZO
+PPP excluded station HAL1 (phase coverage): 18000 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263440_HAL1.OUT
+=== ZD_CHECK_PPP_COVERAGE finished ===
