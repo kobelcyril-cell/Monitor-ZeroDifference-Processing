@@ -39,3 +39,23 @@ Total deleted files: 0
 Number of station observation files for session 3460: 79; V_MINC: 60.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263460.OUT
+Stations: 79 | Outlier candidates: 1
+HELMR1 RMS: 399.70 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N        -21.180             154.027                 1848.328
+    E        -24.460             243.117                 2917.401
+    U        -41.690             202.419                 2429.033
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+CUSV 21904S001      2375.85  -1403.11   2002.36   3409.23    15.56  N: z=15.56 > 12.00
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3460.PZO
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3460.CZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3460.PZH
+Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/CUSV3460.CZO
+Station CUSV: deleted 4 file(s) matching CUSV3460.*.
+Deleted 4 outlier station file(s). Jumping to PID 100.
+=== FIND_OUTLIER_STA finished (repeat processing) ===
