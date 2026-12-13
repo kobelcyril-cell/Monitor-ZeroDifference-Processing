@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:23:03.642204",
+  "updated": "2026-12-13T05:24:03.368026",
   "PREPARATION": [
     {
       "session_id": "263460",
@@ -59,13 +59,13 @@
           "id": "111",
           "name": "ZD_GPSESTW_E",
           "extra": "ZD_WGT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_RES_CHK",
           "extra": "ZD_WGT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "113",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 43
+      "progress": 50
     }
   ],
   "CODESCREENING": [
@@ -226,7 +226,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-13T05:23:04+01:00",
+    "checked_at": "2026-12-13T05:24:03+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
