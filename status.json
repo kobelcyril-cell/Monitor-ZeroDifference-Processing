@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:58:03.378363",
+  "updated": "2026-12-13T08:59:03.979503",
   "PREPARATION": [
     {
       "session_id": "263460",
@@ -139,7 +139,7 @@
           "id": "201",
           "name": "ZD_RNXGRA",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "221",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 14
     }
   ],
   "IX": [
@@ -376,7 +376,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-13T08:58:03+01:00",
+    "checked_at": "2026-12-13T08:59:04+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
