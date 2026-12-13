@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:06:03.747984",
+  "updated": "2026-12-13T09:07:01.403778",
   "PREPARATION": [
     {
       "session_id": "263460",
@@ -187,19 +187,19 @@
           "id": "243",
           "name": "ZD_CODXTRP",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "244",
           "name": "ZD_CRDMERGE",
           "extra": "PPP_GE2",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "281",
           "name": "ZD_MAUPRPAP",
           "extra": "PPP_GE2",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "282",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 36
+      "progress": 41
     }
   ],
   "IX": [
@@ -376,7 +376,7 @@
     }
   ],
   "qc_coverage": {
-    "checked_at": "2026-12-13T09:06:03+01:00",
+    "checked_at": "2026-12-13T09:07:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
