@@ -23,3 +23,8 @@ No satellites above hard limit or with invalid RMS were detected.
 Checking file: SMT263460.SMC
 No data gaps detected in PHASE OBSERVATIONS.
 === CHECK_SAT_GAPS finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3460: 79; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
