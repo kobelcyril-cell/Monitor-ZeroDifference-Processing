@@ -1440,6 +1440,15 @@
 26/345	Reduced number of stations (float)	JDPR	excluded	
 26/345	Reduced number of stations (float)	MIZU	monitor	
 26/345	Reduced number of stations (fixed)	MIZU	monitor	
+26/345	Full station network	AC24	excluded	
+26/345	Full station network	INEG	monitor	
+26/345	Full station network	JDPR	excluded	
+26/345	Full station network	KAT1	monitor	
+26/345	Full station network	MARS	monitor	
+26/345	Full station network	MIZU	monitor	
+26/345	Full station network	PTVL	excluded	
+26/345	Full station network	SAMO	monitor	
+26/345	Full station network	TWTF	excluded	
 26/345	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/345	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/345	PPP	CUSV	excluded	RMS: FIN RMS=23.50, EDL RMS=2.89; limits 20 and 5 x EDL RMS
