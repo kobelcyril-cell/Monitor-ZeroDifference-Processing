@@ -1,4 +1,1 @@
-window.runtime_plots = [
-    "runtime_final.png",
-    "runtime_rapid.png",
-];
+window.runtime_plots = ["runtime_final.png", "runtime_rapid.png"];
