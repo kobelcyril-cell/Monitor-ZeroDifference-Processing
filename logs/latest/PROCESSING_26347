@@ -85,3 +85,9 @@ Monitor station PALM: soft limit 30 m exceeded in U=33.72; hard limit not exceed
 Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 === CHECK_AR_SAT finished ===
+
+=== CHECK PROCESS: AR started ===
+Checking satellite coverage in PHACOR263470.OUT
+Satellite 413 has 279 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
+Checked 82 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
+=== CHECK PROCESS: AR finished ===
