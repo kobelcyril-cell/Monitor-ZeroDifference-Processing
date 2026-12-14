@@ -144,3 +144,31 @@ PPP excluded station AIRA (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station AMU2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station NYA2 (COPY_OBS): fixed RINEX exclusion list
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263460 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263460.PRC (mtime 1797235527); FIN >= 20 and FIN >= 5 x EDL
+ALIC flagged: EDL RMS=1.28 (n=21346), FIN RMS=51.39 (n=21346)
+KAT1 flagged: EDL RMS=1.92 (n=23740), FIN RMS=21.74 (n=23740)
+201 stations compared, 2 flagged, 275 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3460.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3460.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3460.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/ALIC3460.CZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13460.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13460.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13460.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KAT13460.CZO
+PPP excluded station ALIC (RMS): FIN RMS=51.39, EDL RMS=1.28; limits 20 and 5 x EDL RMS
+PPP excluded station KAT1 (RMS): FIN RMS=21.74, EDL RMS=1.92; limits 20 and 5 x EDL RMS
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263460 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263460.PRC (mtime 1797235527); minimum phase coverage 360 minutes
+BOR1 flagged: 60 phase epochs x 300 s = 18000 s; start 26-12-12  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263460_BOR1.OUT
+199 active FIN stations checked, 1 flagged, 198 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BOR13460.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BOR13460.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BOR13460.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/BOR13460.CZO
+PPP excluded station BOR1 (phase coverage): 18000 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263460_BOR1.OUT
+=== ZD_CHECK_PPP_COVERAGE finished ===
