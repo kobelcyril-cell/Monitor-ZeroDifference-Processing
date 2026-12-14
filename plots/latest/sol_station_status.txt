@@ -1462,6 +1462,18 @@
 26/346	Reduced number of stations (fixed)	NYA1	monitor	
 26/346	Reduced number of stations (fixed)	PALM	monitor	
 26/346	Reduced number of stations (fixed)	TWTF	monitor	
+26/346	Full station network	AC24	excluded	
+26/346	Full station network	GLSV	excluded	
+26/346	Full station network	INEG	monitor	
+26/346	Full station network	JDPR	excluded	
+26/346	Full station network	MARS	monitor	
+26/346	Full station network	MIZU	monitor	
+26/346	Full station network	NYA1	monitor	
+26/346	Full station network	PALM	monitor	
+26/346	Full station network	PTVL	excluded	
+26/346	Full station network	SAMO	excluded	
+26/346	Full station network	TWTF	monitor	
+26/346	Full station network	YARR	excluded	
 26/346	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
 26/346	PPP	ALIC	excluded	RMS: FIN RMS=51.39, EDL RMS=1.28; limits 20 and 5 x EDL RMS
 26/346	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
