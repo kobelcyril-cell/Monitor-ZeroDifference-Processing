@@ -91,3 +91,21 @@ Checking satellite coverage in PHACOR263470.OUT
 Satellite 413 has 279 covered epochs (expected 288): Probably decreased ambiguity-resolution rate
 Checked 82 covered-epochs lines; 1 satellite(s) with coverage different from 288 epochs
 === CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Monitor station MARS: soft limit 30 m exceeded in U=-35.27; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in N=-33.94; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=33.65; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.080        156      1503680        66836
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         3835           84.2
+GAL         3200           87.4
+BEI         2763           86.0
+=============================================================

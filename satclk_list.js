@@ -66,4 +66,5 @@ const satclk_files = [
     "sat_clock_completeness_26344.txt",
     "sat_clock_completeness_26345.txt",
     "sat_clock_completeness_26346.txt",
+    "sat_clock_completeness_26347.txt",
 ];
