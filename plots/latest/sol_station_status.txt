@@ -1463,7 +1463,10 @@
 26/346	Reduced number of stations (fixed)	PALM	monitor	
 26/346	Reduced number of stations (fixed)	TWTF	monitor	
 26/346	PPP	AIRA	excluded	COPY_OBS: fixed RINEX exclusion list
+26/346	PPP	ALIC	excluded	RMS: FIN RMS=51.39, EDL RMS=1.28; limits 20 and 5 x EDL RMS
 26/346	PPP	AMU2	excluded	COPY_OBS: fixed RINEX exclusion list
+26/346	PPP	BOR1	excluded	phase coverage: 18000 s of phase observations below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263460_BOR1.OUT
+26/346	PPP	KAT1	excluded	RMS: FIN RMS=21.74, EDL RMS=1.92; limits 20 and 5 x EDL RMS
 26/346	PPP	NYA2	excluded	COPY_OBS: fixed RINEX exclusion list
 26/346	PPP	SMST	excluded	CODSPP: program failed after retry
 26/347	Reduced number of stations (float)	AC24	excluded	
