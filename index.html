@@ -146,6 +146,12 @@
       #logs-container { grid-auto-columns: minmax(min(100%, 300px), 82vw); }
       .log-card { min-width: 0; }
     }
+    #archive-history { margin: .75rem 0; border: 1px solid var(--line); padding: .65rem .85rem; font-size: .85rem; }
+    #archive-history summary { cursor: pointer; font-weight: 600; }
+    #archive-history > div { max-height: 18rem; overflow: auto; }
+    .archive-entry { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; justify-content: space-between; border-top: 1px solid var(--line); padding: .5rem 0; }
+    .archive-badge { display: inline-block; grid-column: 1 / -1; justify-self: start; margin-top: .3rem; font-size: .8rem; font-weight: 600; padding: .2rem .5rem; border-radius: .3rem; color: var(--amber); background: #382e21; }
+    .archive-badge.saved { color: var(--cyan); background: #153637; }
   </style>
 </head>
 <body>
@@ -178,6 +184,7 @@
       <div id="status-view">
       <section class="section" aria-labelledby="monitor-title">
         <div class="section-head"><h2 class="section-title" id="monitor-title">Live Process Monitor</h2><span class="section-note">SOURCE: status.json / REFRESH: 10 MIN</span></div>
+        <details id="archive-history" hidden><summary>BPE failures &amp; interruptions</summary><div></div></details>
         <div id="monitor-container"></div>
       </section>
 
@@ -573,6 +580,35 @@
         if (other.length) addGroup('Other plots', other, folder);
       }
     }
+    function archiveBadge(state) {
+      const badge = document.createElement('span');
+      badge.className = 'archive-badge ' + (state === 'available' ? 'saved' : '');
+      badge.textContent = state === 'available' ? 'Archived on Sedna'
+        : state === 'missing' ? 'No archive' : 'Archive unconfirmed';
+      return badge;
+    }
+
+    function showArchives(info) {
+      const panel = document.getElementById('archive-history');
+      const entries = info?.history ?? [];
+      panel.hidden = !entries.length && !info?.unavailable;
+      const saved = entries.filter(item => item.archive === 'available').length;
+      panel.querySelector('summary').textContent =
+        'BPE failures & interruptions · ' + saved + ' of ' + entries.length + ' archived'
+        + (info?.unavailable ? ' · Status incomplete' : '');
+      const list = panel.querySelector('div');
+      list.replaceChildren();
+      for (const item of entries) {
+        const line = document.createElement('div');
+        line.className = 'archive-entry';
+        const label = document.createElement('span');
+        label.textContent = [item.started, item.stage, item.session,
+          item.reason === 'failed' ? 'Failed' : 'Interrupted'].join(' · ');
+        line.append(label, archiveBadge(item.archive));
+        list.append(line);
+      }
+    }
+
     async function updateMonitor() {
       const container = $('monitor-container');
       try {
@@ -580,6 +616,7 @@
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         container.replaceChildren();
+        showArchives(data.archives);
         let active = 0;
         Object.entries(data).forEach(([processName, sessions]) => {
           if (processName === 'updated' || !Array.isArray(sessions)) return;
@@ -601,6 +638,7 @@
             status.textContent = session.status || 'unknown';
             heading.append(label, status);
             block.appendChild(heading);
+            if (session.status === 'error') block.appendChild(archiveBadge(session.archive));
             const percent = Math.max(0, Math.min(100, Number(session.progress) || 0));
             const meta = document.createElement('div');
             meta.className = 'progress-meta';
@@ -642,6 +680,7 @@
         $('pipeline-count').textContent = `${active} RUNNING`;
         $('refresh-time').textContent = now();
       } catch (error) {
+        showArchives(null);
         $('monitor-state').textContent = 'UNAVAILABLE';
         $('pipeline-count').textContent = '—';
         $('refresh-time').textContent = now();
