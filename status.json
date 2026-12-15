@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:16:24.108383",
+  "updated": "2026-12-15T10:17:02.151563",
   "PREPARATION": [
     {
       "session_id": "263480",
@@ -331,16 +331,16 @@
           "id": "905",
           "name": "ZD_DEL_RES_PPP",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 95
+      "progress": 97
     }
   ],
   "IX": [
@@ -379,7 +379,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T10:16:24+01:00",
+    "checked_at": "2026-12-15T10:17:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
