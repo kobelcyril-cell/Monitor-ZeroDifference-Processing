@@ -104,3 +104,8 @@ Excluded station AC24: hard limit 50 m exceeded in U=52.15. Re-included in PPP i
 Monitor station MIZU: soft limit 30 m exceeded in N=-33.77, U=34.37; hard limit not exceeded.
 Monitor station PALM: soft limit 30 m exceeded in U=37.40; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.090        154      1467959        65792
+==============================================
