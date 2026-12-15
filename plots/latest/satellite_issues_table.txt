@@ -502,6 +502,8 @@ Satellite Flag       Date        YY/DDD
 407       RMS        2026-12-08  26/342  
 218       FEW        2026-12-10  26/344  
 413       COVERAGE   2026-12-13  26/347  
+106       EXCL       2026-12-14  26/348  
+106       RMS        2026-12-14  26/348  
 
 === SUMMARY (per satellite) ===
 Satellite  Count
@@ -521,6 +523,7 @@ Satellite  Count
 32        1
 103       2
 104       2
+106       2
 109       2
 110       2
 111       1
@@ -601,6 +604,8 @@ Satellite  Flag       Count
 103       RMS        1
 104       EXCL       1
 104       RMS        1
+106       EXCL       1
+106       RMS        1
 109       EXCL       1
 109       RMS        1
 110       EXCL       1
@@ -681,6 +686,7 @@ Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 32         1         1                          98.53
 103        1         1                          98.53
 104        1         1                          98.53
+106        1         0                          100.00
 109        1         1                          98.53
 110        1         1                          98.53
 111        1         1                          98.53

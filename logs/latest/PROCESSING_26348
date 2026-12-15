@@ -23,3 +23,11 @@ Satellites with RMS above soft limit (warning only): 11
 Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 106
 Total satellites marked: 1
 === CHECK_SAT_RMS finished ===
+
+=== CHECK_SAT_GAPS started ===
+Checking file: SMT263480.SMC
+Data gap detected for satellite 117
+Few observations for satellite 414 - Satellite not excluded
+-> SATCRX 3 2 entry created for satellite 117 due to a severe day-edge gap (start 0 min, end 1280 min, phase coverage 8/72 bins) in /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX
+Detected data gaps for 1 satellites.
+=== CHECK_SAT_GAPS finished ===

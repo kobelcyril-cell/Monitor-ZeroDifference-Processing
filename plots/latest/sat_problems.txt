@@ -2616,7 +2616,14 @@ No orbit or maneuver issues logged
 BLOCK NOT FOUND
 
 --- CHECK_SAT_RMS ---
-BLOCK NOT FOUND
+Checking file: ORBGEN_APR3480.OUT
+RMS soft limit: 5 m; hard limit: 15 m
+-> Large RMS (5.69 m) of a priori orbit for satellite 11. Keep an eye on this.
+-> Large RMS detected for satellite 106: 1199.86 m (above hard limit); excluding satellite
+-> SATCRX 3 2 entry created for satellite 106 in /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX
+Satellites with RMS above soft limit (warning only): 11
+Satellites excluded in SATCRX (3 2) due to RMS above 15 m or invalid RMS: 106
+Total satellites marked: 1
 
 --- CHECK_AR_SAT ---
 BLOCK NOT FOUND
