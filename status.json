@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:40:01.195644",
+  "updated": "2026-12-15T05:41:03.239422",
   "PREPARATION": [
     {
       "session_id": "263480",
@@ -97,13 +97,13 @@
           "id": "115",
           "name": "ZD_MRKOB__P",
           "extra": "ZD_COD",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "116",
           "name": "ZD_MRKOB__E",
           "extra": "ZD_COD",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -172,7 +172,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 48
+      "progress": 52
     }
   ],
   "PHASESCREENING": [
@@ -283,7 +283,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T05:40:01+01:00",
+    "checked_at": "2026-12-15T05:41:03+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
