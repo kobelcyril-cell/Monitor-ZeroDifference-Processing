@@ -504,6 +504,9 @@ Satellite Flag       Date        YY/DDD
 413       COVERAGE   2026-12-13  26/347  
 106       EXCL       2026-12-14  26/348  
 106       RMS        2026-12-14  26/348  
+117       GAP        2026-12-14  26/348  
+117       GAP_EXCL   2026-12-14  26/348  
+414       FEW        2026-12-14  26/348  
 
 === SUMMARY (per satellite) ===
 Satellite  Count
@@ -527,6 +530,7 @@ Satellite  Count
 109       2
 110       2
 111       1
+117       2
 119       3
 120       5
 122       2
@@ -541,7 +545,7 @@ Satellite  Count
 411       44
 412       38
 413       39
-414       36
+414       37
 419       1
 420       4
 421       5
@@ -611,6 +615,8 @@ Satellite  Flag       Count
 110       EXCL       1
 110       RMS        1
 111       GAP        1
+117       GAP        1
+117       GAP_EXCL   1
 119       GAP        3
 120       ARCSPLIT   3
 120       GAP        2
@@ -638,7 +644,7 @@ Satellite  Flag       Count
 412       FEW        38
 413       COVERAGE   1
 413       FEW        38
-414       FEW        36
+414       FEW        37
 419       FEW        1
 420       FEW        4
 421       FEW        5
@@ -690,6 +696,7 @@ Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 109        1         1                          98.53
 110        1         1                          98.53
 111        1         1                          98.53
+117        1         0                          100.00
 119        3         3                          95.59
 120        3         3                          95.59
 122        2         2                          97.06
@@ -704,7 +711,7 @@ Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 411        44        44                         35.29
 412        38        38                         44.12
 413        39        39                         42.65
-414        36        36                         47.06
+414        37        36                         47.06
 419        1         1                          98.53
 420        4         4                          94.12
 421        5         5                          92.65
