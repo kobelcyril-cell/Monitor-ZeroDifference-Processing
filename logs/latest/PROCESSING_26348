@@ -31,3 +31,8 @@ Few observations for satellite 414 - Satellite not excluded
 -> SATCRX 3 2 entry created for satellite 117 due to a severe day-edge gap (start 0 min, end 1280 min, phase coverage 8/72 bins) in /storage/research/aiub_data/BSWsoftware/BERN/GLOBAL/CONFIG/ZDR_SAT_2026.CRX
 Detected data gaps for 1 satellites.
 === CHECK_SAT_GAPS finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3480: 78; V_MINC: 60.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
