@@ -121,3 +121,8 @@ tot   118       7917001      7617551       3.8%
 ==============================================
 Arc-split: no satellite met the thresholds at 2026-12-13 00:00:00.
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263470 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263470.PRC (mtime 1797326075); FIN >= 20 and FIN >= 5 x EDL
+203 stations compared, 0 flagged, 281 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
