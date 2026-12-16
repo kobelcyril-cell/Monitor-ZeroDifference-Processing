@@ -133,3 +133,14 @@ PPP excluded station SMST (CODSPP): program failed after retry
 Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263480.PRC (mtime 1797404689); FIN >= 20 and FIN >= 5 x EDL
 205 stations compared, 0 flagged, 281 PZH stations after exclusions (must exceed 60)
 === ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263480 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263480.PRC (mtime 1797404689); minimum phase coverage 360 minutes
+205 active FIN stations checked, 0 flagged, 205 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COVERAGE finished ===
+
+=== ZD_CHECK_PPP_COORD started: 20263480 ===
+PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263480.PRC; reference: /storage/scratch/aiub/camp/CK_ZDGNSS_R/STA/R1F_263480.CRD; 3D limit > 25 cm
+205 compared, 0 inactive, 0 without reliable match, 0 flagged
+205 active FIN phase pairs after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COORD finished ===
