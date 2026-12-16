@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:30:02.447556",
+  "updated": "2026-12-16T14:31:01.548211",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T14:30:03+01:00",
+    "checked_at": "2026-12-16T14:31:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -4069,10 +4069,1991 @@
     ],
     "history": [
       {
+        "date": "2026-11-24",
+        "stage": "3DF",
+        "seconds": 431,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-24",
+        "stage": "CLKDENF",
+        "seconds": 203,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-24",
+        "stage": "PPP",
+        "seconds": 9981,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "3D",
+        "seconds": 805,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "3DF",
+        "seconds": 443,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "AR",
+        "seconds": 6417,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "CLKDEN",
+        "seconds": 1896,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "CODESCREENING",
+        "seconds": 2308,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "FA",
+        "seconds": 4679,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "FINISH",
+        "seconds": 381,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "FINISHF",
+        "seconds": 405,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "IA",
+        "seconds": 6987,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "IX",
+        "seconds": 4879,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "PHASESCREENING",
+        "seconds": 1252,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "PPP",
+        "seconds": 1951,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "PREPARATION",
+        "seconds": 727,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-25",
+        "stage": "PREPROCESSING",
+        "seconds": 427,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "3D",
+        "seconds": 355,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "3DF",
+        "seconds": 152,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "AR",
+        "seconds": 1398,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "CLKDEN",
+        "seconds": 703,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "CLKDENF",
+        "seconds": 224,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "CODESCREENING",
+        "seconds": 1512,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "FA",
+        "seconds": 2869,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "FINISH",
+        "seconds": 418,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "FINISHF",
+        "seconds": 534,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "IA",
+        "seconds": 2754,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "IX",
+        "seconds": 4901,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "PHASESCREENING",
+        "seconds": 2444,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "PPP",
+        "seconds": 2490,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "PREPARATION",
+        "seconds": 1061,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-26",
+        "stage": "PREPROCESSING",
+        "seconds": 652,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "3D",
+        "seconds": 592,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "3DF",
+        "seconds": 168,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "AR",
+        "seconds": 1284,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "CLKDEN",
+        "seconds": 1121,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "CODESCREENING",
+        "seconds": 1918,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "FA",
+        "seconds": 2963,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "FINISH",
+        "seconds": 423,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "FINISHF",
+        "seconds": 240,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "IA",
+        "seconds": 2939,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "IX",
+        "seconds": 3887,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "PHASESCREENING",
+        "seconds": 2885,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "PPP",
+        "seconds": 950,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "PREPARATION",
+        "seconds": 1291,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "PREPROCESSING",
+        "seconds": 840,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "3D",
+        "seconds": 138,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "3DF",
+        "seconds": 161,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "AR",
+        "seconds": 744,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "CLKDEN",
+        "seconds": 603,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "CLKDENF",
+        "seconds": 5703,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "CODESCREENING",
+        "seconds": 681,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "FA",
+        "seconds": 1907,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "FINISH",
+        "seconds": 248,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "FINISHF",
+        "seconds": 240,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "IA",
+        "seconds": 1979,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "IX",
+        "seconds": 4293,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "PHASESCREENING",
+        "seconds": 1012,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "PPP",
+        "seconds": 967,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "PREPARATION",
+        "seconds": 517,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-28",
+        "stage": "PREPROCESSING",
+        "seconds": 195,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "3D",
+        "seconds": 161,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "3DF",
+        "seconds": 177,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "AR",
+        "seconds": 782,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "CLKDEN",
+        "seconds": 604,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "CLKDENF",
+        "seconds": 7308,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "CODESCREENING",
+        "seconds": 624,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "FA",
+        "seconds": 2066,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "FINISH",
+        "seconds": 253,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "FINISHF",
+        "seconds": 248,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "IA",
+        "seconds": 2080,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "IX",
+        "seconds": 3887,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "PHASESCREENING",
+        "seconds": 886,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "PPP",
+        "seconds": 1150,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "PREPARATION",
+        "seconds": 753,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-29",
+        "stage": "PREPROCESSING",
+        "seconds": 210,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "3D",
+        "seconds": 316,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "3DF",
+        "seconds": 144,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "AR",
+        "seconds": 4213,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "CLKDEN",
+        "seconds": 572,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "CLKDENF",
+        "seconds": 5955,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "CODESCREENING",
+        "seconds": 1227,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "FA",
+        "seconds": 2858,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "FINISH",
+        "seconds": 359,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "FINISHF",
+        "seconds": 268,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "IA",
+        "seconds": 2912,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "IX",
+        "seconds": 4515,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "PHASESCREENING",
+        "seconds": 1894,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "PPP",
+        "seconds": 1009,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "PREPARATION",
+        "seconds": 971,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-11-30",
+        "stage": "PREPROCESSING",
+        "seconds": 611,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "3D",
+        "seconds": 127,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "3DF",
+        "seconds": 414,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "AR",
+        "seconds": 830,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "ARCSPLIT",
+        "seconds": 45,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "CLKDEN",
+        "seconds": 480,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "CLKDENF",
+        "seconds": 7832,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "CODESCREENING",
+        "seconds": 870,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "FA",
+        "seconds": 1928,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "FINISH",
+        "seconds": 238,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "FINISHF",
+        "seconds": 253,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "IA",
+        "seconds": 2054,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "IX",
+        "seconds": 4040,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "PHASESCREENING",
+        "seconds": 998,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "PPP",
+        "seconds": 1028,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "PREPARATION",
+        "seconds": 563,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-01",
+        "stage": "PREPROCESSING",
+        "seconds": 200,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "3D",
+        "seconds": 126,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "3DF",
+        "seconds": 533,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "AR",
+        "seconds": 707,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "ARCSPLIT",
+        "seconds": 45,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "CLKDEN",
+        "seconds": 476,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "CLKDENF",
+        "seconds": 6242,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "CODESCREENING",
+        "seconds": 664,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "FA",
+        "seconds": 1977,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "FINISH",
+        "seconds": 252,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "FINISHF",
+        "seconds": 355,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "IA",
+        "seconds": 1997,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "IX",
+        "seconds": 4914,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "PHASESCREENING",
+        "seconds": 979,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "PPP",
+        "seconds": 2066,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "PREPARATION",
+        "seconds": 747,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-02",
+        "stage": "PREPROCESSING",
+        "seconds": 204,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "3D",
+        "seconds": 456,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "3DF",
+        "seconds": 155,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "AR",
+        "seconds": 1421,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "ARCSPLIT",
+        "seconds": 228,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "CLKDEN",
+        "seconds": 880,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "CLKDENF",
+        "seconds": 5622,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "CODESCREENING",
+        "seconds": 2312,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "FA",
+        "seconds": 2823,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "FINISH",
+        "seconds": 423,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "FINISHF",
+        "seconds": 481,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "IA",
+        "seconds": 2703,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "IX",
+        "seconds": 4868,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "PHASESCREENING",
+        "seconds": 2120,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "PPP",
+        "seconds": 2031,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "PREPARATION",
+        "seconds": 905,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-03",
+        "stage": "PREPROCESSING",
+        "seconds": 494,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "3D",
+        "seconds": 542,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "3DF",
+        "seconds": 139,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "AR",
+        "seconds": 1052,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "ARCSPLIT",
+        "seconds": 355,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "CLKDEN",
+        "seconds": 886,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "CLKDENF",
+        "seconds": 5481,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "CODESCREENING",
+        "seconds": 1276,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "FA",
+        "seconds": 2658,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "FINISH",
+        "seconds": 471,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "FINISHF",
+        "seconds": 249,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "IA",
+        "seconds": 3003,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "IX",
+        "seconds": 3992,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "PHASESCREENING",
+        "seconds": 1760,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "PPP",
+        "seconds": 1142,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "PREPARATION",
+        "seconds": 1175,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-04",
+        "stage": "PREPROCESSING",
+        "seconds": 787,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "3D",
+        "seconds": 164,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "3DF",
+        "seconds": 160,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "AR",
+        "seconds": 745,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "ARCSPLIT",
+        "seconds": 66,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "CLKDEN",
+        "seconds": 534,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "CLKDENF",
+        "seconds": 5304,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "CODESCREENING",
+        "seconds": 740,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "FA",
+        "seconds": 1965,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "FINISH",
+        "seconds": 255,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "FINISHF",
+        "seconds": 246,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "IA",
+        "seconds": 2039,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "IX",
+        "seconds": 3917,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "PHASESCREENING",
+        "seconds": 1110,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "PPP",
+        "seconds": 1055,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "PREPARATION",
+        "seconds": 570,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-05",
+        "stage": "PREPROCESSING",
+        "seconds": 256,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "3D",
+        "seconds": 157,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "3DF",
+        "seconds": 175,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "AR",
+        "seconds": 651,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "ARCSPLIT",
+        "seconds": 61,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "CLKDEN",
+        "seconds": 508,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "CLKDENF",
+        "seconds": 5911,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "CODESCREENING",
+        "seconds": 889,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "FA",
+        "seconds": 1973,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "FINISH",
+        "seconds": 262,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "FINISHF",
+        "seconds": 250,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "IA",
+        "seconds": 1990,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "IX",
+        "seconds": 3985,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "PHASESCREENING",
+        "seconds": 1016,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "PPP",
+        "seconds": 979,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "PREPARATION",
+        "seconds": 558,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-06",
+        "stage": "PREPROCESSING",
+        "seconds": 219,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "3D",
+        "seconds": 140,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "3DF",
+        "seconds": 146,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "AR",
+        "seconds": 638,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "ARCSPLIT",
+        "seconds": 64,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "CLKDEN",
+        "seconds": 488,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "CLKDENF",
+        "seconds": 5468,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "CODESCREENING",
+        "seconds": 692,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "FA",
+        "seconds": 1925,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "FINISH",
+        "seconds": 260,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "FINISHF",
+        "seconds": 266,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "IA",
+        "seconds": 2020,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "IX",
+        "seconds": 4213,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "PHASESCREENING",
+        "seconds": 1100,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "PPP",
+        "seconds": 42119,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "PREPARATION",
+        "seconds": 556,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-07",
+        "stage": "PREPROCESSING",
+        "seconds": 221,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "3D",
+        "seconds": 396,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "3DF",
+        "seconds": 169,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "AR",
+        "seconds": 1365,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "ARCSPLIT",
+        "seconds": 225,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "CLKDEN",
+        "seconds": 2629,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "CLKDENF",
+        "seconds": 5060,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "CODESCREENING",
+        "seconds": 1173,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "FA",
+        "seconds": 2679,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "FINISH",
+        "seconds": 437,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "FINISHF",
+        "seconds": 249,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "IA",
+        "seconds": 2816,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "IX",
+        "seconds": 3808,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "PHASESCREENING",
+        "seconds": 2021,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "PPP",
+        "seconds": 1112,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "PREPARATION",
+        "seconds": 1224,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-08",
+        "stage": "PREPROCESSING",
+        "seconds": 536,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "3D",
+        "seconds": 190,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "3DF",
+        "seconds": 356,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "AR",
+        "seconds": 720,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "ARCSPLIT",
+        "seconds": 76,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "CLKDEN",
+        "seconds": 490,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "CLKDENF",
+        "seconds": 5571,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "CODESCREENING",
+        "seconds": 1179,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "FA",
+        "seconds": 2001,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "FINISH",
+        "seconds": 255,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "FINISHF",
+        "seconds": 265,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "IA",
+        "seconds": 1988,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "IX",
+        "seconds": 3841,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "PHASESCREENING",
+        "seconds": 1139,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "PPP",
+        "seconds": 986,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "PREPARATION",
+        "seconds": 977,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-09",
+        "stage": "PREPROCESSING",
+        "seconds": 841,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "3D",
+        "seconds": 153,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "3DF",
+        "seconds": 429,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "AR",
+        "seconds": 681,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "ARCSPLIT",
+        "seconds": 61,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "CLKDEN",
+        "seconds": 479,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "CLKDENF",
+        "seconds": 5642,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "CODESCREENING",
+        "seconds": 929,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "FA",
+        "seconds": 1940,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "FINISH",
+        "seconds": 254,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "FINISHF",
+        "seconds": 356,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "IA",
+        "seconds": 2027,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "IX",
+        "seconds": 4679,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "PHASESCREENING",
+        "seconds": 1045,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "PPP",
+        "seconds": 2046,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "PREPARATION",
+        "seconds": 578,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-10",
+        "stage": "PREPROCESSING",
+        "seconds": 227,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "3D",
+        "seconds": 528,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "AR",
+        "seconds": 1254,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "ARCSPLIT",
+        "seconds": 236,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "CLKDEN",
+        "seconds": 887,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "CODESCREENING",
+        "seconds": 1687,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "FA",
+        "seconds": 2698,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "FINISH",
+        "seconds": 356,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "FINISHF",
+        "seconds": 366,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "IA",
+        "seconds": 2760,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "IX",
+        "seconds": 4527,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "PHASESCREENING",
+        "seconds": 2027,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "PPP",
+        "seconds": 2030,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "PREPARATION",
+        "seconds": 915,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-11",
+        "stage": "PREPROCESSING",
+        "seconds": 592,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "3D",
+        "seconds": 336,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "3DF",
+        "seconds": 408,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "AR",
+        "seconds": 1196,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "ARCSPLIT",
+        "seconds": 175,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "CLKDEN",
+        "seconds": 923,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "CLKDENF",
+        "seconds": 5290,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "CODESCREENING",
+        "seconds": 1662,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "FA",
+        "seconds": 2691,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "FINISH",
+        "seconds": 355,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "IA",
+        "seconds": 2877,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "PHASESCREENING",
+        "seconds": 2161,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "PPP",
+        "seconds": 912,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "PREPARATION",
+        "seconds": 930,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-12",
+        "stage": "PREPROCESSING",
+        "seconds": 677,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "3D",
+        "seconds": 164,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
         "stage": "3DF",
         "date": "2026-12-13",
         "seconds": 163,
         "errors": 0
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "AR",
+        "seconds": 653,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "ARCSPLIT",
+        "seconds": 52,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "CLKDEN",
+        "seconds": 508,
+        "source": "legacy",
+        "date_basis": "configured_offset"
       },
       {
         "stage": "CLKDENF",
@@ -4081,10 +6062,136 @@
         "errors": 0
       },
       {
+        "date": "2026-12-13",
+        "stage": "CODESCREENING",
+        "seconds": 716,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "FA",
+        "seconds": 1980,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "FINISH",
+        "seconds": 250,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "FINISHF",
+        "seconds": 354,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "IA",
+        "seconds": 2073,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "IX",
+        "seconds": 4820,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "PHASESCREENING",
+        "seconds": 996,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "PPP",
+        "seconds": 2033,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "PREPARATION",
+        "seconds": 562,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-13",
+        "stage": "PREPROCESSING",
+        "seconds": 249,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "3D",
+        "seconds": 321,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "AR",
+        "seconds": 2924,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "ARCSPLIT",
+        "seconds": 177,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "CLKDEN",
+        "seconds": 735,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "CODESCREENING",
+        "seconds": 1459,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "FA",
+        "seconds": 3712,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "FINISH",
+        "seconds": 415,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
         "stage": "FINISHF",
         "date": "2026-12-14",
         "seconds": 255,
         "errors": 0
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "IA",
+        "seconds": 3678,
+        "source": "legacy",
+        "date_basis": "configured_offset"
       },
       {
         "stage": "IX",
@@ -4093,10 +6200,31 @@
         "errors": 0
       },
       {
+        "date": "2026-12-14",
+        "stage": "PHASESCREENING",
+        "seconds": 1917,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
         "stage": "PPP",
         "date": "2026-12-14",
         "seconds": 1657,
         "errors": 0
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "PREPARATION",
+        "seconds": 1084,
+        "source": "legacy",
+        "date_basis": "configured_offset"
+      },
+      {
+        "date": "2026-12-14",
+        "stage": "PREPROCESSING",
+        "seconds": 509,
+        "source": "legacy",
+        "date_basis": "configured_offset"
       },
       {
         "stage": "3D",

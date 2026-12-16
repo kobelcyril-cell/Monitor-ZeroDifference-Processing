@@ -571,7 +571,7 @@
           bars(output, rows.filter(r => r.stage === select.value), true);
         }
         select.addEventListener('change', render);
-        history.append(select, output);
+        history.append(select, output, chartElement('p', 'Legacy dates use the configured processing offsets.'))
         render();
       }).catch(() => {
         if (charts.isConnected) charts.textContent = 'Processing charts unavailable.';
