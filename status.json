@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:58:14.221173",
+  "updated": "2026-12-16T14:01:01.242674",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T13:58:14+01:00",
+    "checked_at": "2026-12-16T14:01:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -4548,10 +4548,54 @@
       ]
     },
     "comparison": {
-      "R1I": [],
-      "R3I": [],
-      "F1X": [],
-      "F3I": []
+      "R1I": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_R1I_RQ.png",
+        "std_comparison.png",
+        "stddif_beidou.png",
+        "stddif_galileo.png",
+        "stddif_glonass.png",
+        "stddif_gps.png",
+        "stddif_qzss.png"
+      ],
+      "R3I": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_R3I_RQ.png",
+        "std_comparison.png",
+        "stddif_beidou.png",
+        "stddif_galileo.png",
+        "stddif_glonass.png",
+        "stddif_gps.png",
+        "stddif_qzss.png"
+      ],
+      "F1X": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_F1X_RQ.png",
+        "std_comparison.png",
+        "stddif_beidou.png",
+        "stddif_galileo.png",
+        "stddif_glonass.png",
+        "stddif_gps.png",
+        "stddif_qzss.png"
+      ],
+      "F3I": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_F3I_RQ.png",
+        "std_comparison.png",
+        "stddif_beidou.png",
+        "stddif_galileo.png",
+        "stddif_glonass.png",
+        "stddif_gps.png",
+        "stddif_qzss.png"
+      ]
     }
   }
 }
