@@ -94,3 +94,32 @@ No satellite requires an AR exclusion.
 Checking satellite coverage in PHACOR263490.OUT
 Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 === CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Monitor station MIZU: soft limit 30 m exceeded in N=-44.50; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=37.95; hard limit not exceeded.
+Monitor station SAMO: soft limit 30 m exceeded in E=41.42; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=48.51; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.120        230      2166727        81383
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3327309      3245370       2.5%
+GLO   22        2256807      2188779       3.0%
+GAL   30        2950721      2749762       6.8%
+BEI   30        2518150      2458031       2.4%
+QZS   3          319923       313737       1.9%
+tot   117      11372910     10955679       3.7%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         5703           83.8
+GAL         4776           86.7
+BEI         4046           86.7
+=============================================================
