@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:47:09.256513",
+  "updated": "2026-12-16T07:48:02.492455",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -199,25 +199,25 @@
           "id": "281",
           "name": "ZD_MAUPRPAP",
           "extra": "PPP_GE2",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "282",
           "name": "ZD_MAUPRP_P_PPP",
           "extra": "PPP_GE2",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "283",
           "name": "ZD_MPRXTR",
           "extra": "PPP_GE2",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_PPPEDTAP",
           "extra": "PPP_GEN",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -346,7 +346,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 40
+      "progress": 47
     }
   ],
   "IX": [
@@ -385,7 +385,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T07:47:09+01:00",
+    "checked_at": "2026-12-16T07:48:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
