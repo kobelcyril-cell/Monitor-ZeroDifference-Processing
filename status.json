@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:00:01.459385",
+  "updated": "2026-12-16T07:01:05.098132",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -105,13 +105,13 @@
           "id": "122",
           "name": "ZD_PRE_ELIM_CLK_E",
           "extra": "ZD_1DS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "123",
           "name": "ZD_ITE_PRE_CLK",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "130",
@@ -204,7 +204,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 32
+      "progress": 36
     }
   ],
   "FINISH": [
@@ -283,7 +283,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T07:00:01+01:00",
+    "checked_at": "2026-12-16T07:01:05+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
