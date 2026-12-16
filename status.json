@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:55:01.579828",
+  "updated": "2026-12-16T13:56:33.630780",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T13:55:01+01:00",
+    "checked_at": "2026-12-16T13:56:34+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3661,6 +3661,844 @@
           "days_overdue": 0
         }
       ]
+    }
+  },
+  "processing": {
+    "runtimes": [
+      {
+        "stage": "PREPARATION",
+        "date": "2026-12-15",
+        "seconds": 570,
+        "errors": 0
+      },
+      {
+        "stage": "PREPROCESSING",
+        "date": "2026-12-15",
+        "seconds": 240,
+        "errors": 0
+      },
+      {
+        "stage": "CODESCREENING",
+        "date": "2026-12-15",
+        "seconds": 931,
+        "errors": 0
+      },
+      {
+        "stage": "PHASESCREENING",
+        "date": "2026-12-15",
+        "seconds": 1356,
+        "errors": 0
+      },
+      {
+        "stage": "FA",
+        "date": "2026-12-15",
+        "seconds": 2156,
+        "errors": 0
+      },
+      {
+        "stage": "AR",
+        "date": "2026-12-15",
+        "seconds": 643,
+        "errors": 0
+      },
+      {
+        "stage": "IA",
+        "date": "2026-12-15",
+        "seconds": 2238,
+        "errors": 0
+      },
+      {
+        "stage": "FINISH",
+        "date": "2026-12-15",
+        "seconds": 239,
+        "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-15",
+        "seconds": 48,
+        "errors": 0
+      },
+      {
+        "stage": "3D",
+        "date": "2026-12-15",
+        "seconds": 145,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDEN",
+        "date": "2026-12-15",
+        "seconds": 876,
+        "errors": 0
+      },
+      {
+        "stage": "PPP",
+        "date": "2026-12-14",
+        "seconds": 1657,
+        "errors": 0
+      },
+      {
+        "stage": "IX",
+        "date": "2026-12-14",
+        "seconds": 3743,
+        "errors": 0
+      },
+      {
+        "stage": "FINISHF",
+        "date": "2026-12-14",
+        "seconds": 255,
+        "errors": 0
+      },
+      {
+        "stage": "3DF",
+        "date": "2026-12-13",
+        "seconds": 163,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDENF",
+        "date": "2026-12-13",
+        "seconds": 5584,
+        "errors": 0
+      }
+    ],
+    "stages": [
+      "PREPARATION",
+      "PREPROCESSING",
+      "CODESCREENING",
+      "PHASESCREENING",
+      "FA",
+      "AR",
+      "IA",
+      "FINISH",
+      "ARCSPLIT",
+      "3D",
+      "CLKDEN",
+      "PPP",
+      "IX",
+      "FINISHF",
+      "3DF",
+      "CLKDENF"
+    ],
+    "completion": [
+      {
+        "date": "2026-12-02",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF",
+          "3DF",
+          "CLKDENF"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN",
+          "PPP",
+          "IX",
+          "FINISHF"
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "stages": [
+          "PREPARATION",
+          "PREPROCESSING",
+          "CODESCREENING",
+          "PHASESCREENING",
+          "FA",
+          "AR",
+          "IA",
+          "FINISH",
+          "ARCSPLIT",
+          "3D",
+          "CLKDEN"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "stage": "3DF",
+        "date": "2026-12-13",
+        "seconds": 163,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDENF",
+        "date": "2026-12-13",
+        "seconds": 5584,
+        "errors": 0
+      },
+      {
+        "stage": "FINISHF",
+        "date": "2026-12-14",
+        "seconds": 255,
+        "errors": 0
+      },
+      {
+        "stage": "IX",
+        "date": "2026-12-14",
+        "seconds": 3743,
+        "errors": 0
+      },
+      {
+        "stage": "PPP",
+        "date": "2026-12-14",
+        "seconds": 1657,
+        "errors": 0
+      },
+      {
+        "stage": "3D",
+        "date": "2026-12-15",
+        "seconds": 145,
+        "errors": 0
+      },
+      {
+        "stage": "AR",
+        "date": "2026-12-15",
+        "seconds": 643,
+        "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-15",
+        "seconds": 48,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDEN",
+        "date": "2026-12-15",
+        "seconds": 876,
+        "errors": 0
+      },
+      {
+        "stage": "CODESCREENING",
+        "date": "2026-12-15",
+        "seconds": 931,
+        "errors": 0
+      },
+      {
+        "stage": "FA",
+        "date": "2026-12-15",
+        "seconds": 2156,
+        "errors": 0
+      },
+      {
+        "stage": "FINISH",
+        "date": "2026-12-15",
+        "seconds": 239,
+        "errors": 0
+      },
+      {
+        "stage": "IA",
+        "date": "2026-12-15",
+        "seconds": 2238,
+        "errors": 0
+      },
+      {
+        "stage": "PHASESCREENING",
+        "date": "2026-12-15",
+        "seconds": 1356,
+        "errors": 0
+      },
+      {
+        "stage": "PREPARATION",
+        "date": "2026-12-15",
+        "seconds": 570,
+        "errors": 0
+      },
+      {
+        "stage": "PREPROCESSING",
+        "date": "2026-12-15",
+        "seconds": 240,
+        "errors": 0
+      }
+    ]
+  },
+  "messages": {
+    "reports": [
+      {
+        "date": "2026-12-15",
+        "events": [
+          [
+            "CHECK_AR_SAT",
+            "finished"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "events": [
+          [
+            "ZD_CHECK_PPP_COORD",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "finished"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "events": [
+          [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "finished"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      }
+    ]
+  },
+  "plots": {
+    "processing": [
+      "amb_stats.png",
+      "amb_total.png",
+      "deleted_files.png",
+      "gpsxtr_fil.png",
+      "gpsxtr_obs.png",
+      "gpsxtr_par.png",
+      "gpsxtr_rms.png",
+      "large_obs_files.png",
+      "num_obs_files.png",
+      "obsxtr_bad.png",
+      "obsxtr_sat.png",
+      "obsxtr_total.png",
+      "obsxtr_usable.png",
+      "satellite_flags_overview.png",
+      "sol_station_status.png",
+      "station_checks.png"
+    ],
+    "validation": {
+      "R1I": [],
+      "R3I": [],
+      "F1X": [],
+      "F3I": []
+    },
+    "comparison": {
+      "R1I": [],
+      "R3I": [],
+      "F1X": [],
+      "F3I": []
     }
   }
 }
