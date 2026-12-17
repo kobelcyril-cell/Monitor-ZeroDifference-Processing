@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:32:15.162966",
+  "updated": "2026-12-17T06:33:02.175335",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -161,34 +161,34 @@
           "id": "190",
           "name": "ZD_ORBGENF",
           "extra": "ZD_FIN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_SOLTYPE",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_GPSXTR",
           "extra": "ZD_FIN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_SOL",
           "extra": "ZD_CHK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 80
+      "progress": 96
     }
   ],
   "AR": [
@@ -283,7 +283,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T06:32:15+01:00",
+    "checked_at": "2026-12-17T06:33:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3841,9 +3841,9 @@
         "errors": 0
       },
       {
-        "stage": "AR",
-        "date": "2026-12-15",
-        "seconds": 643,
+        "stage": "FA",
+        "date": "2026-12-16",
+        "seconds": 2387,
         "errors": 0
       },
       {
@@ -4197,7 +4197,8 @@
           "PREPARATION",
           "PREPROCESSING",
           "CODESCREENING",
-          "PHASESCREENING"
+          "PHASESCREENING",
+          "FA"
         ]
       }
     ],
@@ -6430,6 +6431,12 @@
         "stage": "CODESCREENING",
         "date": "2026-12-16",
         "seconds": 999,
+        "errors": 0
+      },
+      {
+        "stage": "FA",
+        "date": "2026-12-16",
+        "seconds": 2387,
         "errors": 0
       },
       {
