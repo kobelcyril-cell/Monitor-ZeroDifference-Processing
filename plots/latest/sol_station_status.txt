@@ -1532,6 +1532,11 @@
 26/349	Reduced number of stations (fixed)	PALM	monitor	
 26/349	Reduced number of stations (fixed)	SAMO	monitor	
 26/349	Reduced number of stations (fixed)	TWTF	monitor	
+26/349	PPP	SMST	excluded	CODSPP: program failed after retry
+26/349	Fixed RINEX exclusions	AIRA	excluded	Fixed exclusion: AIRA3490.26O
+26/349	Fixed RINEX exclusions	AMU2	excluded	Fixed exclusion: AMU23490.26O
+26/349	Fixed RINEX exclusions	NRMD	excluded	Fixed exclusion: NRMD3490.26O
+26/349	Fixed RINEX exclusions	NYA2	excluded	Fixed exclusion: NYA23490.26O
 26/350	Reduced number of stations (float)	AC24	excluded	
 26/350	Reduced number of stations (float)	MIZU	monitor	
 26/350	Reduced number of stations (float)	PALM	monitor	
