@@ -1,12 +1,17 @@
-[2026-12-17 10:26:18]
-17-Dec-2026 09:26:19 Th  Doy: 26/351/J/09  Week: 2449/4/26W51  MJD: 61391.39328
+[2026-12-17 10:27:25]
+17-Dec-2026 09:27:23 Th  Doy: 26/351/J/09  Week: 2449/4/26W51  MJD: 61391.39402
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+          25397192 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25397189 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25397188 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25397187 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25397186 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25397185 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (None)
+          25397160 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25397108 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25397051 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25396887 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25396861 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25396841 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25396840 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (None)
+          25396841 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (None)
           25391759 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25397079 icpu-aiub RUNBPE_Q ck18y530  R       1:00      1 bnode062
-          25391610 icpu-aiub ZDGNSS_R ck18y530  R    1:16:12      1 bnode063
+          25391610 icpu-aiub ZDGNSS_R ck18y530  R    1:17:19      1 bnode063
