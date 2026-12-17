@@ -151,3 +151,39 @@ PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263490.PRC; referen
 166 compared, 1 inactive, 0 without reliable match, 0 flagged
 166 active FIN phase pairs after exclusions (must exceed 60)
 === ZD_CHECK_PPP_COORD finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=60.83. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station INEG: soft limit 30 m exceeded in E=41.31; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-70.78. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in E=42.42; hard limit not exceeded.
+Monitor station NRC1: soft limit 30 m exceeded in N=-34.31; hard limit not exceeded.
+Monitor station NYA1: soft limit 30 m exceeded in U=-43.48; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=31.73; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=83.28. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=33.49; hard limit not exceeded.
+Excluded station TWTF: hard limit 50 m exceeded in U=51.79. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station WUHN: soft limit 30 m exceeded in E=40.70, U=37.37; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.410        562      4854702       145498
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        12201           87.2
+GAL        10065           89.1
+BEI         7661           87.8
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3765636      3638766       3.4%
+GLO   22        2553108      2455100       3.8%
+GAL   30        3283196      3044652       7.3%
+BEI   30        2780203      2697371       3.0%
+QZS   3          331295       324342       2.1%
+tot   117      12713438     12160231       4.4%
+==============================================
