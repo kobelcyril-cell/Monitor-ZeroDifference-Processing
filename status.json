@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:21:02.632255",
+  "updated": "2026-12-17T09:22:02.063245",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -123,107 +123,25 @@
   "CLKDENF": [
     {
       "session_id": "263480",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "extra": "NO_OPT",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_CLKD",
-          "extra": "NO_OPT",
-          "status": "finished"
-        },
-        {
-          "id": "200",
-          "name": "ZD_GPSEST_P",
-          "extra": "NO_OPT",
-          "status": "finished"
-        },
-        {
-          "id": "201",
-          "name": "ZD_GPSEST_E",
-          "extra": "ZD_1DR",
-          "status": "running"
-        },
-        {
-          "id": "250",
-          "name": "ZD_TRPMERGE",
-          "extra": "NO_OPT",
-          "status": "waiting"
-        },
-        {
-          "id": "300",
-          "name": "ZD_PRE_CCRNXC",
-          "extra": "ZD_1DR",
-          "status": "waiting"
-        },
-        {
-          "id": "301",
-          "name": "ZD_CCRNXC",
-          "extra": "ZD_1DR",
-          "status": "waiting"
-        },
-        {
-          "id": "302",
-          "name": "ZD_CCRNXC",
-          "extra": "ZD_1DX",
-          "status": "waiting"
-        },
-        {
-          "id": "303",
-          "name": "ZD_CCRNXC",
-          "extra": "ZD_1DF",
-          "status": "waiting"
-        },
-        {
-          "id": "400",
-          "name": "ZD_CLKEST",
-          "extra": "ZD_1H0",
-          "status": "waiting"
-        },
-        {
-          "id": "401",
-          "name": "ZD_CCRNXC",
-          "extra": "ZD_1H0",
-          "status": "waiting"
-        },
-        {
-          "id": "402",
-          "name": "ZD_CCRNXC",
-          "extra": "ZD_1HN",
-          "status": "waiting"
-        },
-        {
-          "id": "450",
-          "name": "ZD_SAVE_RES_CLKD",
-          "extra": "NO_OPT",
-          "status": "waiting"
-        },
-        {
-          "id": "500",
-          "name": "ZD_DEL_RES_CLKD",
-          "extra": "NO_OPT",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "extra": "NO_OPT",
-          "status": "waiting"
-        }
-      ],
-      "progress": 20
+      "status": "error",
+      "tasks": [],
+      "progress": 100,
+      "archive": "available"
     }
   ],
   "archives": {
-    "history": []
+    "history": [
+      {
+        "started": "2026-12-17 05:00:29",
+        "stage": "CLKDENF",
+        "session": "263480",
+        "reason": "failed",
+        "archive": "available"
+      }
+    ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T09:21:02+01:00",
+    "checked_at": "2026-12-17T09:22:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3845,6 +3763,12 @@
         "date": "2026-12-14",
         "seconds": 146,
         "errors": 0
+      },
+      {
+        "stage": "CLKDENF",
+        "date": "2026-12-14",
+        "seconds": 81,
+        "errors": 1
       }
     ],
     "stages": [
@@ -6249,6 +6173,12 @@
         "seconds": 735,
         "source": "legacy",
         "date_basis": "configured_offset"
+      },
+      {
+        "stage": "CLKDENF",
+        "date": "2026-12-14",
+        "seconds": 81,
+        "errors": 1
       },
       {
         "date": "2026-12-14",
