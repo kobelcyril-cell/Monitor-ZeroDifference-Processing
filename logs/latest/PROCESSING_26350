@@ -36,3 +36,8 @@ No data gaps detected in PHASE OBSERVATIONS.
 RAW stations: 120; missing or empty PZH: 1
 WARNING: GMSD (GMSD3500.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
 === CHECK_IMPORTED_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3500: 119; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
