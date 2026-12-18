@@ -34,3 +34,8 @@ RAW stations: 120; missing or empty PZH: 2
 WARNING: GMSD (GMSD3510.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
 WARNING: MELI (MELI3510.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
 === CHECK_IMPORTED_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3510: 118; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
