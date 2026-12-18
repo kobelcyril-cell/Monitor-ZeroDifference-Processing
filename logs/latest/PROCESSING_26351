@@ -98,3 +98,8 @@ Monitor station SAMO: soft limit 30 m exceeded in N=-39.86, E=32.08; hard limit 
 Ambiguity resolution fine for all satellites.
 No satellite requires an AR exclusion.
 === CHECK_AR_SAT finished ===
+
+=== CHECK PROCESS: AR started ===
+Checking satellite coverage in PHACOR263510.OUT
+Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
+=== CHECK PROCESS: AR finished ===
