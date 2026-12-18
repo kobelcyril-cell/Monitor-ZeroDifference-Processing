@@ -79,3 +79,8 @@ All satellites look healthy: for every satellite, combined L1/L2 BAD observation
 Checking file: MPR263510.DEL
 No station excluded in MAUPRP.
 === CHECK_MAUPRP_DEL finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3510: 118; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
