@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:04:01.620304",
+  "updated": "2026-12-18T05:05:01.902724",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -15,13 +15,13 @@
           "id": "100",
           "name": "ZD_COPY_OBS",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
           "name": "ZD_COPY_REF",
           "extra": "ZD_0",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
@@ -45,19 +45,19 @@
           "id": "105",
           "name": "ZD_CHECK_GRD_FILES",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "106",
           "name": "ZD_MOD_FIX",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_STATION_SELECTION",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 32
     }
   ],
   "PREPROCESSING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T05:04:01+01:00",
+    "checked_at": "2026-12-18T05:05:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -6538,6 +6538,15 @@
   "messages": {
     "reports": [
       {
+        "date": "2026-12-17",
+        "events": [
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
+      {
         "date": "2026-12-16",
         "events": [
           [
@@ -6640,111 +6649,6 @@
       },
       {
         "date": "2026-12-15",
-        "events": [
-          [
-            "ZD_CHECK_PPP_COORD",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_COVERAGE",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "finished"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "finished"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "started"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "started"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "finished"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
-            "started"
-          ]
-        ]
-      },
-      {
-        "date": "2026-12-14",
         "events": [
           [
             "ZD_CHECK_PPP_COORD",
