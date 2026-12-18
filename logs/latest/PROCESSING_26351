@@ -103,3 +103,9 @@ No satellite requires an AR exclusion.
 Checking satellite coverage in PHACOR263510.OUT
 Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 === CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Monitor station MIZU: soft limit 30 m exceeded in N=-43.24; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=33.76; hard limit not exceeded.
+Monitor station SAMO: soft limit 30 m exceeded in E=46.99; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===

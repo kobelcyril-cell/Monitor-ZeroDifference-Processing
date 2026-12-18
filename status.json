@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:24:01.670671",
+  "updated": "2026-12-18T07:25:02.154673",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -165,37 +165,37 @@
           "id": "171",
           "name": "ZD_ADDNEQ2_CLK_E",
           "extra": "ZD_1DS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "180",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "190",
           "name": "ZD_ORBGENF",
           "extra": "ZD_FIN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_SOLTYPE",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_GPSXTR",
           "extra": "ZD_FIN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_SOL",
           "extra": "ZD_CHK",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -204,7 +204,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 72
+      "progress": 92
     }
   ],
   "FINISH": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T07:24:01+01:00",
+    "checked_at": "2026-12-18T07:25:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3868,6 +3868,12 @@
         "errors": 0
       },
       {
+        "stage": "IA",
+        "date": "2026-12-17",
+        "seconds": 2500,
+        "errors": 0
+      },
+      {
         "stage": "FINISH",
         "date": "2026-12-16",
         "seconds": 248,
@@ -4215,7 +4221,8 @@
           "CODESCREENING",
           "PHASESCREENING",
           "FA",
-          "AR"
+          "AR",
+          "IA"
         ]
       }
     ],
@@ -6556,6 +6563,12 @@
         "stage": "FA",
         "date": "2026-12-17",
         "seconds": 2393,
+        "errors": 0
+      },
+      {
+        "stage": "IA",
+        "date": "2026-12-17",
+        "seconds": 2500,
         "errors": 0
       },
       {
