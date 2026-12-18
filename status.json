@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:10:02.289337",
+  "updated": "2026-12-18T08:11:17.343616",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -295,52 +295,52 @@
           "id": "601",
           "name": "ZD_DEL_RXO",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_PPP_RMS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "903",
           "name": "ZD_CHECK_PPP_COVERAGE",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "904",
           "name": "ZD_CHECK_PPP_COORD",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "905",
           "name": "ZD_MERGECRDP",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "906",
           "name": "ZD_DEL_RES_PPP",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 80
+      "progress": 97
     }
   ],
   "IX": [
@@ -394,7 +394,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T08:10:02+01:00",
+    "checked_at": "2026-12-18T08:11:17+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3994,6 +3994,12 @@
         "errors": 0
       },
       {
+        "stage": "PPP",
+        "date": "2026-12-16",
+        "seconds": 1354,
+        "errors": 0
+      },
+      {
         "stage": "IX",
         "date": "2026-12-15",
         "seconds": 3735,
@@ -4300,7 +4306,8 @@
           "FINISH",
           "ARCSPLIT",
           "3D",
-          "CLKDEN"
+          "CLKDEN",
+          "PPP"
         ]
       },
       {
@@ -6630,6 +6637,12 @@
         "errors": 0
       },
       {
+        "stage": "PPP",
+        "date": "2026-12-16",
+        "seconds": 1354,
+        "errors": 0
+      },
+      {
         "stage": "PREPARATION",
         "date": "2026-12-16",
         "seconds": 613,
@@ -6816,6 +6829,18 @@
         "date": "2026-12-16",
         "events": [
           [
+            "ZD_CHECK_PPP_COORD",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_RMS",
+            "finished"
+          ],
+          [
             "CHECK_AR_SAT",
             "finished"
           ],
@@ -6901,14 +6926,6 @@
           ],
           [
             "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
             "started"
           ]
         ]

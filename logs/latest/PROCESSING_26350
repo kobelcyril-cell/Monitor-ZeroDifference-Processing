@@ -139,3 +139,25 @@ Fixed exclusion: AMU2 (AMU23500.26O exists)
 Fixed exclusion: NYA2 (NYA23500.26O exists)
 Fixed exclusion: NRMD (NRMD3500.26O exists)
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263500 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263500.PRC (mtime 1797577822); FIN >= 20 and FIN >= 5 x EDL
+165 stations compared, 0 flagged, 281 PZH stations after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263500 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263500.PRC (mtime 1797577822); minimum phase coverage 360 minutes
+GLSV flagged: 165 nominal epochs x 300 s, 29 clocks x 300 s; upper bound 8700 s; start 26-12-16  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263500_GLSV.OUT
+165 active FIN stations checked, 1 flagged, 164 PZH stations after exclusions (must exceed 60)
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3500.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3500.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3500.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/GLSV3500.CZO
+PPP excluded station GLSV (phase coverage): at most 8700 s (165 nominal epochs, 29 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263500_GLSV.OUT
+=== ZD_CHECK_PPP_COVERAGE finished ===
+
+=== ZD_CHECK_PPP_COORD started: 20263500 ===
+PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263500.PRC; reference: /storage/scratch/aiub/camp/CK_ZDGNSS_R/STA/R1F_263500.CRD; 3D limit > 25 cm
+164 compared, 1 inactive, 0 without reliable match, 0 flagged
+164 active FIN phase pairs after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COORD finished ===
