@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:07:02.145441",
+  "updated": "2026-12-18T05:08:02.669586",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -87,25 +87,25 @@
           "id": "131",
           "name": "ZD_ORBGEN_APR",
           "extra": "ZD_0",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "132",
           "name": "ZD_CHECK_SAT_RMS",
           "extra": "ZD_RNX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_RNXSMTAP",
           "extra": "ZD_RNX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_RNXSMT_P",
           "extra": "ZD_RNX",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "142",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 52
+      "progress": 64
     }
   ],
   "PREPROCESSING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T05:07:05+01:00",
+    "checked_at": "2026-12-18T05:08:04+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -6540,6 +6540,14 @@
       {
         "date": "2026-12-17",
         "events": [
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
           [
             "CHECK_OBSENTRIES",
             "finished"
