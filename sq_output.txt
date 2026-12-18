@@ -1,12 +1,20 @@
-[2026-12-18 02:58:30]
-18-Dec-2026 01:58:30 Fr  Doy: 26/352/B/01  Week: 2449/5/26W51  MJD: 61392.08229
+[2026-12-18 03:00:37]
+18-Dec-2026 02:00:37 Fr  Doy: 26/352/C/02  Week: 2449/5/26W51  MJD: 61392.08376
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+          25438685 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438684 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438683 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438682 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438681 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438680 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438679 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438678 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          25438677 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (None)
+          25438662 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
+          25438634 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25438613 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25438595 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25438585 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25438567 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25438554 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25408948 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25438631 icpu-aiub RUNBPE_Q ck18y530  R       0:04      1 bnode063
-          25438540 icpu-aiub ZDGNSS_R ck18y530  R       1:04      1 bnode060
-          25408947 icpu-aiub ZDGNSS_R ck18y530  R    7:54:16      1 bnode061
+          25438567 icpu-aiub ZDGNSS_R ck18y530  R       0:55      1 bnode060
+          25408947 icpu-aiub ZDGNSS_R ck18y530  R    7:56:23      1 bnode061
