@@ -1,18 +1,13 @@
-[2026-12-19 05:37:48]
-19-Dec-2026 04:37:48 Sa  Doy: 26/353/E/04  Week: 2449/6/26W51  MJD: 61393.19292
+[2026-12-19 05:38:30]
+19-Dec-2026 04:38:31 Sa  Doy: 26/353/E/04  Week: 2449/6/26W51  MJD: 61393.19341
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
           25534072 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (BeginTime)
-          25550612 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode061
-          25550613 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode062
-          25550614 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode063
-          25550615 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode060
-          25550616 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode061
-          25550617 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode062
-          25550618 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode063
-          25550619 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode060
-          25550620 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode061
-          25550621 icpu-aiub RUNBPE_Q ck18y530  R       3:12      1 bnode062
-          25550611 icpu-aiub RUNBPE_Q ck18y530  R       3:15      1 bnode060
-          25550610 icpu-aiub RUNBPE_Q ck18y530  R       3:16      1 bnode061
-          25550653 icpu-aiub ZDGNSS_R ck18y530  R       1:40      1 bnode063
-          25472074 icpu-aiub ZDGNSS_R ck18y530  R   15:46:52      1 bnode062
+          25550612 icpu-aiub RUNBPE_Q ck18y530  R       3:54      1 bnode061
+          25550613 icpu-aiub RUNBPE_Q ck18y530  R       3:54      1 bnode062
+          25550614 icpu-aiub RUNBPE_Q ck18y530  R       3:54      1 bnode063
+          25550615 icpu-aiub RUNBPE_Q ck18y530  R       3:54      1 bnode060
+          25550616 icpu-aiub RUNBPE_Q ck18y530  R       3:54      1 bnode061
+          25550617 icpu-aiub RUNBPE_Q ck18y530  R       3:54      1 bnode062
+          25550610 icpu-aiub RUNBPE_Q ck18y530  R       3:58      1 bnode061
+          25550681 icpu-aiub ZDGNSS_R ck18y530  R       0:22      1 bnode063
+          25472074 icpu-aiub ZDGNSS_R ck18y530  R   15:47:34      1 bnode062
