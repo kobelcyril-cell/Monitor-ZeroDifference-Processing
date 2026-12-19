@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:22:17.053723",
+  "updated": "2026-12-19T07:23:01.688394",
   "PREPARATION": [
     {
       "session_id": "263520",
@@ -99,19 +99,19 @@
           "id": "201",
           "name": "ZD_POLUPD",
           "extra": "ZD3D_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_ADDNEQ2_LA_P",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_ADDNEQ2_LA_E",
           "extra": "ZD3D_3DS",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "302",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 23
+      "progress": 38
     }
   ],
   "CLKDEN": [
@@ -226,7 +226,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-19T07:22:17+01:00",
+    "checked_at": "2026-12-19T07:23:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
