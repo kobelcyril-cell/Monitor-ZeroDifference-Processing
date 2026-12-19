@@ -29,3 +29,14 @@ Total satellites marked: 1
 Checking file: SMT263520.SMC
 No data gaps detected in PHASE OBSERVATIONS.
 === CHECK_SAT_GAPS finished ===
+
+=== CHECK_IMPORTED_STA started ===
+RAW stations: 120; missing or empty PZH: 2
+WARNING: GMSD (GMSD3520.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: MELI (MELI3520.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+=== CHECK_IMPORTED_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3520: 118; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
