@@ -511,6 +511,8 @@ Satellite Flag       Date        YY/DDD
 117       RMS        2026-12-16  26/350  
 410       EXCL       2026-12-16  26/350  
 410       RMS        2026-12-16  26/350  
+117       EXCL       2026-12-18  26/352  
+117       RMS        2026-12-18  26/352  
 
 === SUMMARY (per satellite) ===
 Satellite  Count
@@ -534,7 +536,7 @@ Satellite  Count
 109       2
 110       2
 111       1
-117       4
+117       6
 119       3
 120       5
 122       2
@@ -620,10 +622,10 @@ Satellite  Flag       Count
 110       EXCL       1
 110       RMS        1
 111       GAP        1
-117       EXCL       1
+117       EXCL       2
 117       GAP        1
 117       GAP_EXCL   1
-117       RMS        1
+117       RMS        2
 119       GAP        3
 120       ARCSPLIT   3
 120       GAP        2
@@ -705,7 +707,7 @@ Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 109        1         1                          98.61
 110        1         1                          98.61
 111        1         1                          98.61
-117        2         2                          97.22
+117        3         2                          97.22
 119        3         3                          95.83
 120        3         3                          95.83
 122        2         2                          97.22
