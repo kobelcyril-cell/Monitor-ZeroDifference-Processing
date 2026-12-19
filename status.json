@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:01:05.409621",
+  "updated": "2026-12-19T05:02:01.589375",
   "PREPARATION": [
     {
       "session_id": "263520",
@@ -27,7 +27,7 @@
           "id": "102",
           "name": "ZD_INIT_BRD",
           "extra": "ZD_NAV",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 16
     }
   ],
   "PREPROCESSING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-19T05:01:05+01:00",
+    "checked_at": "2026-12-19T05:02:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
