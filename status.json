@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:38:03.188748",
+  "updated": "2026-12-19T06:39:01.566000",
   "PREPARATION": [
     {
       "session_id": "263520",
@@ -151,34 +151,34 @@
           "id": "151",
           "name": "ZD_GPSEST_E",
           "extra": "ZD_IAR_NLI",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "161",
           "name": "ZD_IAR_STA",
           "extra": "ZD_IAR_CHK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "COPY_APR_AR_new",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_AR",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 77
+      "progress": 95
     }
   ],
   "IA": [
@@ -280,7 +280,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-19T06:38:03+01:00",
+    "checked_at": "2026-12-19T06:39:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3844,6 +3844,12 @@
         "errors": 0
       },
       {
+        "stage": "AR",
+        "date": "2026-12-18",
+        "seconds": 645,
+        "errors": 0
+      },
+      {
         "stage": "IA",
         "date": "2026-12-17",
         "seconds": 2500,
@@ -4196,7 +4202,8 @@
           "PREPROCESSING",
           "CODESCREENING",
           "PHASESCREENING",
-          "FA"
+          "FA",
+          "AR"
         ]
       }
     ],
@@ -6615,6 +6622,12 @@
         "stage": "PREPROCESSING",
         "date": "2026-12-17",
         "seconds": 242,
+        "errors": 0
+      },
+      {
+        "stage": "AR",
+        "date": "2026-12-18",
+        "seconds": 645,
         "errors": 0
       },
       {
