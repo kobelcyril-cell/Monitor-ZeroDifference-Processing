@@ -1620,6 +1620,12 @@
 26/353	Reduced number of stations (float)	PTVL	excluded	
 26/353	Reduced number of stations (float)	SAMO	monitor	
 26/353	Reduced number of stations (float)	TWTF	monitor	
+26/353	Reduced number of stations (fixed)	AC24	excluded	
+26/353	Reduced number of stations (fixed)	LPGS	monitor	
+26/353	Reduced number of stations (fixed)	MIZU	monitor	
+26/353	Reduced number of stations (fixed)	PALM	monitor	
+26/353	Reduced number of stations (fixed)	SAMO	monitor	
+26/353	Reduced number of stations (fixed)	TWTF	monitor	
 26/353	Fixed RINEX exclusions	AIRA	excluded	Fixed exclusion: AIRA3530.26O
 26/353	Fixed RINEX exclusions	NYA2	excluded	Fixed exclusion: NYA23530.26O
 26/353	Observation import	GMSD	missing	missing PZH after import: GMSD3530.26O

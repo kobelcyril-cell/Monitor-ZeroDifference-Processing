@@ -129,3 +129,25 @@ Monitor station PALM: soft limit 30 m exceeded in U=39.51; hard limit not exceed
 Monitor station SAMO: soft limit 30 m exceeded in N=-32.13, E=46.26; hard limit not exceeded.
 Monitor station TWTF: soft limit 30 m exceeded in U=44.39; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.070        234      2276956        82699
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         5783           84.9
+GAL         4885           87.2
+BEI         4171           86.9
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3399906      3320650       2.3%
+GLO   23        2381821      2315376       2.8%
+GAL   30        3056069      2852057       6.7%
+BEI   30        2655299      2595314       2.3%
+QZS   3          332945       326717       1.9%
+tot   118      11826040     11410114       3.5%
+==============================================
