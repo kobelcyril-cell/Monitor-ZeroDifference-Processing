@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:03:01.452531",
+  "updated": "2026-12-20T05:04:01.514203",
   "PREPARATION": [
     {
       "session_id": "263530",
@@ -15,7 +15,7 @@
           "id": "100",
           "name": "ZD_COPY_OBS",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 20
     }
   ],
   "PREPROCESSING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-20T05:03:01+01:00",
+    "checked_at": "2026-12-20T05:04:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -6832,111 +6832,6 @@
       },
       {
         "date": "2026-12-17",
-        "events": [
-          [
-            "ZD_CHECK_PPP_COORD",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_COVERAGE",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "finished"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "finished"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_IMPORTED_STA",
-            "finished"
-          ],
-          [
-            "CHECK_IMPORTED_STA",
-            "started"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "started"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "started"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "finished"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "started"
-          ]
-        ]
-      },
-      {
-        "date": "2026-12-16",
         "events": [
           [
             "ZD_CHECK_PPP_COORD",
