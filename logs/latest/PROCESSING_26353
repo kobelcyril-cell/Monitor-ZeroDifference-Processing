@@ -35,3 +35,9 @@ WARNING: GMSD (GMSD3530.26O): missing PZH after import; check RNXSMT/RXOBV3 repo
 Number of station observation files for session 3530: 119; V_MINC: 100.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+==== DELETE OUTLIER OBS FILES ====
+CODXTR file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/CODXTR.26_3530
+Timestamp  : Sun Dec 20 05:11:24 2026
+No stations with >50% bad observations found.
+Total deleted files: 0
+=========================
