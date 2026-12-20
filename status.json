@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:34:01.475264",
+  "updated": "2026-12-20T06:35:01.349707",
   "PREPARATION": [
     {
       "session_id": "263530",
@@ -149,46 +149,46 @@
           "id": "171",
           "name": "ZD_ADDNEQ2_CLK_E",
           "extra": "ZD_1DS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "180",
           "name": "ZD_CCRNXC",
           "extra": "ZD_1DS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "190",
           "name": "ZD_ORBGENF",
           "extra": "ZD_FIN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_SOLTYPE",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_GPSXTR",
           "extra": "ZD_FIN",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_SOL",
           "extra": "ZD_CHK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 72
+      "progress": 96
     }
   ],
   "AR": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-20T06:34:01+01:00",
+    "checked_at": "2026-12-20T06:35:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3856,6 +3856,12 @@
         "errors": 0
       },
       {
+        "stage": "FA",
+        "date": "2026-12-19",
+        "seconds": 2262,
+        "errors": 0
+      },
+      {
         "stage": "AR",
         "date": "2026-12-18",
         "seconds": 645,
@@ -4213,7 +4219,8 @@
           "PREPARATION",
           "PREPROCESSING",
           "CODESCREENING",
-          "PHASESCREENING"
+          "PHASESCREENING",
+          "FA"
         ]
       }
     ],
@@ -6734,6 +6741,12 @@
         "stage": "CODESCREENING",
         "date": "2026-12-19",
         "seconds": 1227,
+        "errors": 0
+      },
+      {
+        "stage": "FA",
+        "date": "2026-12-19",
+        "seconds": 2262,
         "errors": 0
       },
       {
