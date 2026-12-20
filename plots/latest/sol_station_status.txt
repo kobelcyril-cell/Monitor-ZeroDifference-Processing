@@ -1608,6 +1608,7 @@
 26/352	Reduced number of stations (float)	PTVL	excluded	
 26/352	Reduced number of stations (float)	SAMO	excluded	
 26/352	Reduced number of stations (fixed)	PALM	monitor	
+26/352	PPP	GLSV	excluded	phase coverage: at most 7800 s (203 nominal epochs, 26 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263520_GLSV.OUT
 26/352	PPP	SMST	excluded	CODSPP: program failed after retry
 26/352	Fixed RINEX exclusions	AIRA	excluded	Fixed exclusion: AIRA3520.26O
 26/352	Fixed RINEX exclusions	AMU2	excluded	Fixed exclusion: AMU23520.26O
