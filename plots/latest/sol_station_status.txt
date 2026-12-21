@@ -1641,6 +1641,15 @@
 26/353	Reduced number of stations (fixed)	PALM	monitor	
 26/353	Reduced number of stations (fixed)	SAMO	monitor	
 26/353	Reduced number of stations (fixed)	TWTF	monitor	
+26/353	Full station network	AC24	excluded	
+26/353	Full station network	INEG	monitor	
+26/353	Full station network	JDPR	excluded	
+26/353	Full station network	MIZU	monitor	
+26/353	Full station network	NYA1	monitor	
+26/353	Full station network	PALM	monitor	
+26/353	Full station network	PTVL	excluded	
+26/353	Full station network	SAMO	monitor	
+26/353	Full station network	TWTF	excluded	
 26/353	PPP	GLSV	excluded	phase coverage: at most 5700 s (19 nominal epochs, 19 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263530_GLSV.OUT
 26/353	PPP	SMST	excluded	CODSPP: program failed after retry
 26/353	Fixed RINEX exclusions	AIRA	excluded	Fixed exclusion: AIRA3530.26O
