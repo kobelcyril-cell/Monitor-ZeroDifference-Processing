@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:13:04.830140",
+  "updated": "2026-12-21T05:14:01.615729",
   "PREPARATION": [
     {
       "session_id": "263540",
@@ -47,37 +47,37 @@
           "id": "104",
           "name": "ZD_CCRNXC",
           "extra": "ZD_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
           "extra": "ZD_WGT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "111",
           "name": "ZD_GPSESTW_E",
           "extra": "ZD_WGT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_RES_CHK",
           "extra": "ZD_WGT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "113",
           "name": "ZD_CHECK_CODE_STA",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_GPSEST_P",
           "extra": "ZD_MON",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "121",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 31
+      "progress": 62
     }
   ],
   "CODESCREENING": [
@@ -244,7 +244,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-21T05:13:05+01:00",
+    "checked_at": "2026-12-21T05:14:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
