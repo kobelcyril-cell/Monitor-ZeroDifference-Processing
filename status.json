@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:35:02.007582",
+  "updated": "2026-12-21T06:36:30.684248",
   "PREPARATION": [
     {
       "session_id": "263540",
@@ -115,43 +115,43 @@
           "id": "133",
           "name": "ZD_PHACOR",
           "extra": "ZD_IAR_NLB",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "134",
           "name": "ZD_CHECK_AR_SAT",
           "extra": "ZD_IAR_NLB",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "135",
           "name": "ZD_PHACOR_POST",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_ORBGEN",
           "extra": "ZD_IAR_NLB",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_PHACMB",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "150",
           "name": "ZD_GPSEST_P",
           "extra": "ZD_IAR_NLI",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "151",
           "name": "ZD_GPSEST_E",
           "extra": "ZD_IAR_NLI",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "161",
@@ -178,7 +178,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 50
+      "progress": 77
     }
   ],
   "IA": [
@@ -280,7 +280,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-21T06:35:02+01:00",
+    "checked_at": "2026-12-21T06:36:32+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -6846,6 +6846,14 @@
       {
         "date": "2026-12-20",
         "events": [
+          [
+            "CHECK_AR_SAT",
+            "finished"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
