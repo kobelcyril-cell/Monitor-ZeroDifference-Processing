@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:00:02.067519",
+  "updated": "2026-12-21T05:01:02.301776",
   "PREPARATION": [
     {
       "session_id": "263530",
@@ -147,7 +147,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-21T05:00:03+01:00",
+    "checked_at": "2026-12-21T05:01:04+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3680,12 +3680,6 @@
   },
   "processing": {
     "runtimes": [
-      {
-        "stage": "PREPARATION",
-        "date": "2026-12-19",
-        "seconds": 593,
-        "errors": 0
-      },
       {
         "stage": "PREPROCESSING",
         "date": "2026-12-19",
