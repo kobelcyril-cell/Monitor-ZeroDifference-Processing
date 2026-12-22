@@ -148,3 +148,9 @@ Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263540.PRC (mtime 179792
 Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263540.PRC (mtime 1797922553); minimum phase coverage 360 minutes
 164 active FIN stations checked, 0 flagged, 164 PZH stations after exclusions (must exceed 60)
 === ZD_CHECK_PPP_COVERAGE finished ===
+
+=== ZD_CHECK_PPP_COORD started: 20263540 ===
+PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263540.PRC; reference: /storage/scratch/aiub/camp/CK_ZDGNSS_R/STA/R1F_263540.CRD; 3D limit > 25 cm
+164 compared, 0 inactive, 0 without reliable match, 0 flagged
+164 active FIN phase pairs after exclusions (must exceed 60)
+=== ZD_CHECK_PPP_COORD finished ===
