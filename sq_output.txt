@@ -1,68 +1,18 @@
-[2026-12-22 11:28:17]
-22-Dec-2026 10:28:18 Tu  Doy: 26/356/K/10  Week: 2450/2/26W52  MJD: 61396.43632
+[2026-12-22 11:29:20]
+22-Dec-2026 10:29:21 Tu  Doy: 26/356/K/10  Week: 2450/2/26W52  MJD: 61396.43705
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
           25863834 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (BeginTime)
+          25875094 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25874865 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25874691 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25874641 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25874395 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25874278 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25875049 icpu-aiub RUNBPE_Q ck18y530  R       0:25      1 bnode060
-          25875050 icpu-aiub RUNBPE_Q ck18y530  R       0:25      1 bnode060
-          25875051 icpu-aiub RUNBPE_Q ck18y530  R       0:25      1 bnode061
-          25875044 icpu-aiub RUNBPE_Q ck18y530  R       0:26      1 bnode061
-          25875045 icpu-aiub RUNBPE_Q ck18y530  R       0:26      1 bnode061
-          25875046 icpu-aiub RUNBPE_Q ck18y530  R       0:26      1 bnode061
-          25875047 icpu-aiub RUNBPE_Q ck18y530  R       0:26      1 bnode061
-          25875048 icpu-aiub RUNBPE_Q ck18y530  R       0:26      1 bnode061
-          25875039 icpu-aiub RUNBPE_Q ck18y530  R       0:27      1 bnode063
-          25875040 icpu-aiub RUNBPE_Q ck18y530  R       0:27      1 bnode063
-          25875041 icpu-aiub RUNBPE_Q ck18y530  R       0:27      1 bnode063
-          25875042 icpu-aiub RUNBPE_Q ck18y530  R       0:27      1 bnode062
-          25875043 icpu-aiub RUNBPE_Q ck18y530  R       0:27      1 bnode062
-          25875035 icpu-aiub RUNBPE_Q ck18y530  R       0:28      1 bnode061
-          25875036 icpu-aiub RUNBPE_Q ck18y530  R       0:28      1 bnode061
-          25875037 icpu-aiub RUNBPE_Q ck18y530  R       0:28      1 bnode061
-          25875038 icpu-aiub RUNBPE_Q ck18y530  R       0:28      1 bnode063
-          25875031 icpu-aiub RUNBPE_Q ck18y530  R       0:29      1 bnode061
-          25875032 icpu-aiub RUNBPE_Q ck18y530  R       0:29      1 bnode062
-          25875033 icpu-aiub RUNBPE_Q ck18y530  R       0:29      1 bnode063
-          25875034 icpu-aiub RUNBPE_Q ck18y530  R       0:29      1 bnode062
-          25875026 icpu-aiub RUNBPE_Q ck18y530  R       0:30      1 bnode061
-          25875027 icpu-aiub RUNBPE_Q ck18y530  R       0:30      1 bnode061
-          25875028 icpu-aiub RUNBPE_Q ck18y530  R       0:30      1 bnode062
-          25875029 icpu-aiub RUNBPE_Q ck18y530  R       0:30      1 bnode063
-          25875030 icpu-aiub RUNBPE_Q ck18y530  R       0:30      1 bnode061
-          25875023 icpu-aiub RUNBPE_Q ck18y530  R       0:31      1 bnode062
-          25875024 icpu-aiub RUNBPE_Q ck18y530  R       0:31      1 bnode061
-          25875025 icpu-aiub RUNBPE_Q ck18y530  R       0:31      1 bnode061
-          25875016 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode063
-          25875017 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode062
-          25875021 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode063
-          25875022 icpu-aiub RUNBPE_Q ck18y530  R       0:32      1 bnode062
-          25874942 icpu-aiub RUNBPE_Q ck18y530  R       0:33      1 bnode062
-          25874943 icpu-aiub RUNBPE_Q ck18y530  R       0:33      1 bnode060
-          25874944 icpu-aiub RUNBPE_Q ck18y530  R       0:33      1 bnode062
-          25874945 icpu-aiub RUNBPE_Q ck18y530  R       0:33      1 bnode060
-          25874896 icpu-aiub RUNBPE_Q ck18y530  R       0:34      1 bnode063
-          25874895 icpu-aiub RUNBPE_Q ck18y530  R       0:35      1 bnode060
-          25874893 icpu-aiub RUNBPE_Q ck18y530  R       0:36      1 bnode063
-          25874894 icpu-aiub RUNBPE_Q ck18y530  R       0:36      1 bnode062
-          25874892 icpu-aiub RUNBPE_Q ck18y530  R       0:38      1 bnode061
-          25874890 icpu-aiub RUNBPE_Q ck18y530  R       0:39      1 bnode060
-          25874891 icpu-aiub RUNBPE_Q ck18y530  R       0:39      1 bnode062
-          25874887 icpu-aiub RUNBPE_Q ck18y530  R       0:40      1 bnode063
-          25874889 icpu-aiub RUNBPE_Q ck18y530  R       0:40      1 bnode061
-          25874885 icpu-aiub RUNBPE_Q ck18y530  R       0:41      1 bnode063
-          25874886 icpu-aiub RUNBPE_Q ck18y530  R       0:41      1 bnode061
-          25874884 icpu-aiub RUNBPE_Q ck18y530  R       0:42      1 bnode060
-          25874883 icpu-aiub RUNBPE_Q ck18y530  R       0:43      1 bnode063
-          25874882 icpu-aiub RUNBPE_Q ck18y530  R       0:44      1 bnode060
-          25874881 icpu-aiub RUNBPE_Q ck18y530  R       0:46      1 bnode063
-          25874879 icpu-aiub RUNBPE_Q ck18y530  R       0:47      1 bnode063
-          25874877 icpu-aiub RUNBPE_Q ck18y530  R       0:50      1 bnode061
-          25874875 icpu-aiub RUNBPE_Q ck18y530  R       0:51      1 bnode061
-          25874876 icpu-aiub RUNBPE_Q ck18y530  R       0:51      1 bnode061
-          25874874 icpu-aiub RUNBPE_Q ck18y530  R       0:53      1 bnode062
-          25874142 icpu-aiub ZDGNSS_R ck18y530  R       0:32      1 bnode060
-          25841241 icpu-aiub ZDGNSS_R ck18y530  R   10:05:29      1 bnode063
+          25874278 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (None)
+          25875044 icpu-aiub RUNBPE_Q ck18y530  R       1:29      1 bnode061
+          25875045 icpu-aiub RUNBPE_Q ck18y530  R       1:29      1 bnode061
+          25875046 icpu-aiub RUNBPE_Q ck18y530  R       1:29      1 bnode061
+          25875047 icpu-aiub RUNBPE_Q ck18y530  R       1:29      1 bnode061
+          25875035 icpu-aiub RUNBPE_Q ck18y530  R       1:31      1 bnode061
+          25875024 icpu-aiub RUNBPE_Q ck18y530  R       1:34      1 bnode061
+          25874886 icpu-aiub RUNBPE_Q ck18y530  R       1:44      1 bnode061
+          25841241 icpu-aiub ZDGNSS_R ck18y530  R   10:06:32      1 bnode063
