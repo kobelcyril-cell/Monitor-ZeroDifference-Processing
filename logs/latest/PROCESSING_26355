@@ -42,3 +42,9 @@ WARNING: MELI (MELI3550.26O): missing PZH after import; check RNXSMT/RXOBV3 repo
 Number of station observation files for session 3550: 118; V_MINC: 100.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+==== DELETE OUTLIER OBS FILES ====
+CODXTR file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/CODXTR.26_3550
+Timestamp  : Tue Dec 22 05:11:47 2026
+Found station with >50% bad obs: NYAL 10317M001 -> files removed (4)
+Total deleted files: 4
+=========================
