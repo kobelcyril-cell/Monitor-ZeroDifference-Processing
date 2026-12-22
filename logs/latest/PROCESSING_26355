@@ -97,3 +97,8 @@ Excluded station PTVL: hard limit 50 m exceeded in E=88.28. Re-included in PPP i
 Excluded station SAMO: hard limit 50 m exceeded in E=59.48. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 Monitor station TWTF: soft limit 30 m exceeded in U=44.76; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+
+=== CHECK_AR_SAT started ===
+Ambiguity resolution fine for all satellites.
+No satellite requires an AR exclusion.
+=== CHECK_AR_SAT finished ===
