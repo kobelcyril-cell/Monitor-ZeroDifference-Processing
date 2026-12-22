@@ -1,19 +1,14 @@
-[2026-12-22 11:03:12]
-22-Dec-2026 10:03:13 Tu  Doy: 26/356/K/10  Week: 2450/2/26W52  MJD: 61396.41890
+[2026-12-22 11:04:21]
+22-Dec-2026 10:04:21 Tu  Doy: 26/356/K/10  Week: 2450/2/26W52  MJD: 61396.41969
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
           25863834 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (BeginTime)
+          25873029 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25872943 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25872820 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25872721 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
           25872719 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25872718 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (Dependency)
-          25872967 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode062
-          25872968 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode060
-          25872969 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode061
-          25872970 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode062
-          25872971 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode063
-          25872972 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode060
-          25872973 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode061
-          25872974 icpu-aiub RUNBPE_Q ck18y530  R       0:06      1 bnode062
-          25872717 icpu-aiub ZDGNSS_R ck18y530  R       0:24      1 bnode060
-          25841241 icpu-aiub ZDGNSS_R ck18y530  R    9:40:24      1 bnode063
+          25873040 icpu-aiub RUNBPE_Q ck18y530  R       0:11      1 bnode062
+          25873041 icpu-aiub RUNBPE_Q ck18y530  R       0:11      1 bnode060
+          25873045 icpu-aiub RUNBPE_Q ck18y530  R       0:11      1 bnode060
+          25872718 icpu-aiub ZDGNSS_R ck18y530  R       0:32      1 bnode061
+          25841241 icpu-aiub ZDGNSS_R ck18y530  R    9:41:33      1 bnode063
