@@ -1,6 +1,6 @@
-[2026-12-22 19:20:28]
-22-Dec-2026 18:20:28 Tu  Doy: 26/356/S/18  Week: 2450/2/26W52  MJD: 61396.76421
+[2026-12-22 19:21:51]
+22-Dec-2026 18:21:51 Tu  Doy: 26/356/S/18  Week: 2450/2/26W52  MJD: 61396.76517
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
           25883480 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (BeginTime)
-          25910512 icpu-aiub ZDGNSS_R ck18y530  R       1:11      1 bnode061
-          25841241 icpu-aiub ZDGNSS_R ck18y530  R   17:57:40      1 bnode063
+          25910794 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (None)
+          25841241 icpu-aiub ZDGNSS_R ck18y530  R   17:59:03      1 bnode063
