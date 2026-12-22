@@ -154,3 +154,19 @@ PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263540.PRC; referen
 164 compared, 0 inactive, 0 without reliable match, 0 flagged
 164 active FIN phase pairs after exclusions (must exceed 60)
 === ZD_CHECK_PPP_COORD finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=63.08. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station ADIS: soft limit 30 m exceeded in E=31.29; hard limit not exceeded.
+Monitor station GLSV: soft limit 30 m exceeded in E=-31.84, U=-42.05; hard limit not exceeded.
+Monitor station INEG: soft limit 30 m exceeded in E=36.50; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-73.46, E=-50.05. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in E=42.21; hard limit not exceeded.
+Monitor station NYA1: soft limit 30 m exceeded in U=-36.03; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=34.83; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=79.71. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=48.67, U=-36.78; hard limit not exceeded.
+Excluded station TWTF: hard limit 50 m exceeded in U=53.30. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station WUH2: soft limit 30 m exceeded in N=31.22; hard limit not exceeded.
+Monitor station YARR: soft limit 30 m exceeded in N=39.41; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
