@@ -107,3 +107,15 @@ No satellite requires an AR exclusion.
 Checking satellite coverage in PHACOR263550.OUT
 Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288 epochs
 === CHECK PROCESS: AR finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=50.84. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in N=-38.21; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=38.94; hard limit not exceeded.
+Monitor station TWTF: soft limit 30 m exceeded in U=47.83; hard limit not exceeded.
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.030        228      2221853        81243
+==============================================
