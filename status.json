@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:30:02.313569",
+  "updated": "2026-12-23T09:31:05.025790",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -147,7 +147,7 @@
           "id": "121",
           "name": "ZD_WAIT",
           "extra": "NO_OPT",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "122",
@@ -252,7 +252,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 32
+      "progress": 28
     }
   ],
   "FINISHF": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T09:30:02+01:00",
+    "checked_at": "2026-12-23T09:31:05+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
