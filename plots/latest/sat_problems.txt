@@ -2844,10 +2844,17 @@ No orbit or maneuver issues logged
 ==================== 26/356 ====================
 
 --- CHECK_SAT_GAPS ---
-BLOCK NOT FOUND
+Checking file: SMT263560.SMC
+Data gap detected for satellite 108
+-> SATCRX 5 5 entry created for satellite 108 in /storage/scratch/aiub/camp/CK_ZDGNSS_R/GEN/ZDR_SAT_2026.CRX
+Detected data gaps for 1 satellites.
 
 --- CHECK_SAT_RMS ---
-BLOCK NOT FOUND
+Checking file: ORBGEN_APR3560.OUT
+RMS soft limit: 5 m; hard limit: 15 m
+-> Large RMS (5.44 m) of a priori orbit for satellite 22. Keep an eye on this.
+Satellites with RMS above soft limit (warning only): 22
+No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
 BLOCK NOT FOUND
