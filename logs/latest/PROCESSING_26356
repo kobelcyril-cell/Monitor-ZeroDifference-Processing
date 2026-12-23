@@ -23,3 +23,10 @@ RMS soft limit: 5 m; hard limit: 15 m
 Satellites with RMS above soft limit (warning only): 22
 No satellites above hard limit or with invalid RMS were detected.
 === CHECK_SAT_RMS finished ===
+
+=== CHECK_SAT_GAPS started ===
+Checking file: SMT263560.SMC
+Data gap detected for satellite 108
+-> SATCRX 5 5 entry created for satellite 108 in /storage/scratch/aiub/camp/CK_ZDGNSS_R/GEN/ZDR_SAT_2026.CRX
+Detected data gaps for 1 satellites.
+=== CHECK_SAT_GAPS finished ===
