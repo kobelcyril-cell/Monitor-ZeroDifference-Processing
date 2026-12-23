@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:42:01.936932",
+  "updated": "2026-12-23T07:43:02.521559",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -75,6 +75,14 @@
   "3D": [
     {
       "session_id": "263560",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "CLKDEN": [
+    {
+      "session_id": "263560",
       "status": "running",
       "tasks": [
         {
@@ -85,67 +93,79 @@
         },
         {
           "id": "100",
-          "name": "ZD_COPY_FIL_3D",
+          "name": "ZD_COPY_FIL_CLKD",
           "extra": "NO_OPT",
           "status": "finished"
         },
         {
           "id": "200",
-          "name": "ZD_COOVEL",
-          "extra": "ZD3D_GEN",
+          "name": "ZD_GPSEST_P",
+          "extra": "NO_OPT",
           "status": "finished"
         },
         {
           "id": "201",
-          "name": "ZD_POLUPD",
-          "extra": "ZD3D_GEN",
-          "status": "finished"
+          "name": "ZD_GPSEST_E",
+          "extra": "ZD_1DR",
+          "status": "running"
+        },
+        {
+          "id": "250",
+          "name": "ZD_TRPMERGE",
+          "extra": "NO_OPT",
+          "status": "waiting"
         },
         {
           "id": "300",
-          "name": "ZD_ADDNEQ2_LA_P",
-          "extra": "NO_OPT",
-          "status": "finished"
+          "name": "ZD_PRE_CCRNXC",
+          "extra": "ZD_1DR",
+          "status": "waiting"
         },
         {
           "id": "301",
-          "name": "ZD_ADDNEQ2_LA_E",
-          "extra": "ZD3D_3DS",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "extra": "ZD_1DR",
+          "status": "waiting"
         },
         {
           "id": "302",
-          "name": "ZD_GPSXTRP",
-          "extra": "ZD3D_XTR",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "extra": "ZD_1DX",
+          "status": "waiting"
+        },
+        {
+          "id": "303",
+          "name": "ZD_CCRNXC",
+          "extra": "ZD_1DF",
+          "status": "waiting"
         },
         {
           "id": "400",
-          "name": "ZD_ORBGEN",
-          "extra": "ZD3D_3DS",
-          "status": "finished"
+          "name": "ZD_CLKEST",
+          "extra": "ZD_1H0",
+          "status": "waiting"
         },
         {
           "id": "401",
           "name": "ZD_CCRNXC",
-          "extra": "ZD3D_3DS",
-          "status": "finished"
+          "extra": "ZD_1H0",
+          "status": "waiting"
+        },
+        {
+          "id": "402",
+          "name": "ZD_CCRNXC",
+          "extra": "ZD_1HN",
+          "status": "waiting"
+        },
+        {
+          "id": "450",
+          "name": "ZD_SAVE_RES_CLKD",
+          "extra": "NO_OPT",
+          "status": "waiting"
         },
         {
           "id": "500",
-          "name": "ZD_STDPRE",
-          "extra": "ZD3D_3DS",
-          "status": "finished"
-        },
-        {
-          "id": "600",
-          "name": "ZD_SAVE_RES_3D",
-          "extra": "NO_OPT",
-          "status": "running"
-        },
-        {
-          "id": "700",
-          "name": "ZD_DEL_RES_3D",
+          "name": "ZD_DEL_RES_CLKD",
           "extra": "NO_OPT",
           "status": "waiting"
         },
@@ -156,15 +176,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 76
-    }
-  ],
-  "CLKDEN": [
-    {
-      "session_id": "263550",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 20
     }
   ],
   "PPP": [
@@ -226,7 +238,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T07:42:01+01:00",
+    "checked_at": "2026-12-23T07:43:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3814,9 +3826,9 @@
         "errors": 0
       },
       {
-        "stage": "CLKDEN",
-        "date": "2026-12-21",
-        "seconds": 871,
+        "stage": "3D",
+        "date": "2026-12-22",
+        "seconds": 159,
         "errors": 0
       },
       {
@@ -4146,7 +4158,8 @@
           "AR",
           "IA",
           "FINISH",
-          "ARCSPLIT"
+          "ARCSPLIT",
+          "3D"
         ]
       }
     ],
@@ -6949,6 +6962,12 @@
         "stage": "PREPROCESSING",
         "date": "2026-12-21",
         "seconds": 214,
+        "errors": 0
+      },
+      {
+        "stage": "3D",
+        "date": "2026-12-22",
+        "seconds": 159,
         "errors": 0
       },
       {
