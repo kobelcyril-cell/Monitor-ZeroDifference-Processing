@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:38:01.942670",
+  "updated": "2026-12-23T07:39:01.568642",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -101,7 +101,7 @@
           "id": "120",
           "name": "ZD_ATTXTR",
           "extra": "ZD_FIN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "130",
@@ -143,22 +143,22 @@
           "id": "170",
           "name": "ZD_SAVE_RES",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "171",
           "name": "ZD_DEL_RES_1D",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 75
+      "progress": 93
     }
   ],
   "ARCSPLIT": [
@@ -244,7 +244,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T07:38:02+01:00",
+    "checked_at": "2026-12-23T07:39:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3820,9 +3820,9 @@
         "errors": 0
       },
       {
-        "stage": "ARCSPLIT",
-        "date": "2026-12-21",
-        "seconds": 46,
+        "stage": "FINISH",
+        "date": "2026-12-22",
+        "seconds": 254,
         "errors": 0
       },
       {
@@ -4162,7 +4162,8 @@
           "PHASESCREENING",
           "FA",
           "AR",
-          "IA"
+          "IA",
+          "FINISH"
         ]
       }
     ],
@@ -6983,6 +6984,12 @@
         "stage": "FA",
         "date": "2026-12-22",
         "seconds": 2130,
+        "errors": 0
+      },
+      {
+        "stage": "FINISH",
+        "date": "2026-12-22",
+        "seconds": 254,
         "errors": 0
       },
       {
