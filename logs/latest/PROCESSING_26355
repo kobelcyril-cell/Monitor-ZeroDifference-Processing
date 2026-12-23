@@ -170,3 +170,37 @@ PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263550.PRC; referen
 168 compared, 2 inactive, 0 without reliable match, 0 flagged
 168 active FIN phase pairs after exclusions (must exceed 60)
 === ZD_CHECK_PPP_COORD finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=61.58. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station INEG: soft limit 30 m exceeded in E=34.19; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-67.90, E=-55.57. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MARS: soft limit 30 m exceeded in N=32.96, U=-40.49; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=40.69; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=36.57; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=84.51. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station SAMO: hard limit 50 m exceeded in N=53.52. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Excluded station TWTF: hard limit 50 m exceeded in U=54.52. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.720        562      4870864       146326
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        12130           87.4
+GAL         9985           89.4
+BEI         7583           87.3
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3777647      3658298       3.2%
+GLO   23        2646763      2560671       3.3%
+GAL   30        3340932      3111248       6.9%
+BEI   30        2881153      2800939       2.8%
+QZS   2          203739       198242       2.7%
+tot   117      12850234     12329398       4.1%
+==============================================
