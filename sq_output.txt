@@ -1,12 +1,12 @@
-[2026-12-23 23:57:24]
-23-Dec-2026 22:57:24 We  Doy: 26/357/W/22  Week: 2450/3/26W52  MJD: 61397.95653
+[2026-12-23 23:58:27]
+23-Dec-2026 22:58:27 We  Doy: 26/357/W/22  Week: 2450/3/26W52  MJD: 61397.95726
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-          26094441 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094439 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094438 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094437 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094436 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094435 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094432 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26094431 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26094441 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094439 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094438 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094437 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094436 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094435 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094432 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
+          26094431 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (QOSGrpCpuLimit)
           26075755 icpu-aiub ZDGNSS_R ck18y530 PD       0:00      1 (BeginTime)
