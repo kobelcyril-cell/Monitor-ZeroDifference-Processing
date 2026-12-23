@@ -30,3 +30,18 @@ Data gap detected for satellite 108
 -> SATCRX 5 5 entry created for satellite 108 in /storage/scratch/aiub/camp/CK_ZDGNSS_R/GEN/ZDR_SAT_2026.CRX
 Detected data gaps for 1 satellites.
 === CHECK_SAT_GAPS finished ===
+
+=== CHECK_IMPORTED_STA started ===
+RAW stations: 120; missing or empty PZH: 6
+WARNING: CMUM (CMUM3560.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: GMSD (GMSD3560.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: MELI (MELI3560.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: NYAL (NYAL3560.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: SGPO (SGPO3560.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: WES2 (WES23560.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+=== CHECK_IMPORTED_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3560: 114; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
