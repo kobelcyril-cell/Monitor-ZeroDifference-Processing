@@ -1730,6 +1730,9 @@
 26/356	Reduced number of stations (fixed)	MIZU	monitor	
 26/356	Reduced number of stations (fixed)	PALM	monitor	
 26/356	Reduced number of stations (fixed)	SAMO	excluded	
+26/356	PPP	MIKL	excluded	phase coverage: at most 3900 s (13 nominal epochs, 13 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263560_MIKL.OUT
+26/356	PPP	NOVM	excluded	phase coverage: at most 20400 s (74 nominal epochs, 68 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263560_NOVM.OUT
+26/356	PPP	PTAG	excluded	phase coverage: at most 15600 s (52 nominal epochs, 52 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263560_PTAG.OUT
 26/356	PPP	SMST	excluded	CODSPP: program failed after retry
 26/356	Fixed RINEX exclusions	AIRA	excluded	Fixed exclusion: AIRA3560.26O
 26/356	Fixed RINEX exclusions	AMU2	excluded	Fixed exclusion: AMU23560.26O
