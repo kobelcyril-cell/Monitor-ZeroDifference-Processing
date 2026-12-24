@@ -1,14 +1,14 @@
-[2026-12-24 17:01:17]
-24-Dec-2026 16:01:16 Th  Doy: 26/358/Q/16  Week: 2450/4/26W52  MJD: 61398.66755
+[2026-12-24 17:02:17]
+24-Dec-2026 16:02:16 Th  Doy: 26/358/Q/16  Week: 2450/4/26W52  MJD: 61398.66824
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-          26154929 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154928 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154927 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154926 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154924 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154923 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154922 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154921 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154918 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154917 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
-          26154916 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26154927 icpu-aiub RUNBPE_Q ck18y530 CG       0:29      1 bnode060
+          26154929 icpu-aiub RUNBPE_Q ck18y530 CG       0:27      1 bnode062
+          26155048 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26155047 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26155046 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26155045 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26155044 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26155043 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26155042 icpu-aiub RUNBPE_Q ck18y530 PD       0:00      1 (Priority)
+          26154918 icpu-aiub RUNBPE_Q ck18y530  R       0:31      1 bnode060
+          26154923 icpu-aiub RUNBPE_Q ck18y530  R       0:31      1 bnode060
