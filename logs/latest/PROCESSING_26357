@@ -5,3 +5,9 @@ Fixed exclusion: NYA2 (NYA23570.26O exists)
 V_NSTA = 120
 Deleted observation files from 124 stations
 === STATION_SELECTION finished ===
+
+=== CHECK_OBSENTRIES started ===
+Found 1836 station entries in IGC20.CRD
+Found 120 observation files in RAW
+Deleted 0 files without matching entries
+=== CHECK_OBSENTRIES finished ===
