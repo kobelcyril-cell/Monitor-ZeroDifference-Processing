@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:30:01.884010",
+  "updated": "2026-12-24T05:31:04.687431",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -35,13 +35,13 @@
           "id": "102",
           "name": "ZD_CODXTR",
           "extra": "ZD_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_DEL_CDXT_OBS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "104",
@@ -110,7 +110,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 18
+      "progress": 25
     }
   ],
   "CODESCREENING": [
@@ -244,7 +244,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T05:30:02+01:00",
+    "checked_at": "2026-12-24T05:31:05+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
