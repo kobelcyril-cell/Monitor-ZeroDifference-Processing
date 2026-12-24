@@ -520,6 +520,7 @@ Satellite Flag       Date        YY/DDD
 106       ARCSPLIT   2026-12-22  26/356  
 108       AR         2026-12-22  26/356  
 108       GAP        2026-12-22  26/356  
+106       ARCSPLIT   2026-12-23  26/357  
 
 === SUMMARY (per satellite) ===
 Satellite  Count
@@ -539,7 +540,7 @@ Satellite  Count
 32        1
 103       2
 104       2
-106       3
+106       4
 108       4
 109       2
 110       2
@@ -624,7 +625,7 @@ Satellite  Flag       Count
 103       RMS        1
 104       EXCL       1
 104       RMS        1
-106       ARCSPLIT   1
+106       ARCSPLIT   2
 106       EXCL       1
 106       RMS        1
 108       AR         2
@@ -717,7 +718,7 @@ Satellite  FlagDays  FlagDaysOnCompletedChecks  FlagFree[%]
 32         1         1                          98.72
 103        1         1                          98.72
 104        1         1                          98.72
-106        2         2                          97.44
+106        3         3                          96.15
 108        2         2                          97.44
 109        1         1                          98.72
 110        1         1                          98.72
