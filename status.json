@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:25:01.587472",
+  "updated": "2026-12-24T07:26:02.096796",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -292,7 +292,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T07:25:02+01:00",
+    "checked_at": "2026-12-24T07:26:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -7132,6 +7132,14 @@
       {
         "date": "2026-12-23",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
           [
             "CHECK_MAUPRP_DEL",
             "finished"
