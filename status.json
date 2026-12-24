@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:59:01.503948",
+  "updated": "2026-12-24T11:00:01.968951",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -161,13 +161,13 @@
           "id": "450",
           "name": "ZD_SAVE_RES_CLKD",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "500",
           "name": "ZD_DEL_RES_CLKD",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -176,7 +176,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 80
+      "progress": 86
     }
   ],
   "PPP": [
@@ -238,7 +238,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T10:59:01+01:00",
+    "checked_at": "2026-12-24T11:00:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
