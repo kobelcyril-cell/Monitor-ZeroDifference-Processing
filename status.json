@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:33:02.079708",
+  "updated": "2026-12-24T16:34:02.075388",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -147,7 +147,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T16:33:02+01:00",
+    "checked_at": "2026-12-24T16:34:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -195,7 +195,7 @@
           "date": "2026-12-22",
           "day": "26356",
           "solution": "F1X",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-24",
           "days_overdue": 0
         },
