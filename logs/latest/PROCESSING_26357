@@ -36,3 +36,8 @@ WARNING: MELI (MELI3570.26O): missing PZH after import; check RNXSMT/RXOBV3 repo
 WARNING: NYAL (NYAL3570.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
 WARNING: WES2 (WES23570.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
 === CHECK_IMPORTED_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3570: 115; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
