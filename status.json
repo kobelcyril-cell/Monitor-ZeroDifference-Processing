@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:03:01.759012",
+  "updated": "2026-12-24T06:04:01.962852",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -61,13 +61,13 @@
           "id": "104",
           "name": "ZD_FIND_OUTLIER_STA",
           "extra": "ZD_ORC",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
           "extra": "ZD_COD",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "111",
@@ -172,7 +172,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 24
+      "progress": 28
     }
   ],
   "PHASESCREENING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T06:03:01+01:00",
+    "checked_at": "2026-12-24T06:04:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -7131,6 +7131,14 @@
       {
         "date": "2026-12-23",
         "events": [
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
           [
             "FIND_OUTLIER_STA",
             "started"
