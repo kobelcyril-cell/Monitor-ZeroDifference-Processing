@@ -184,3 +184,15 @@ PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263570.PRC; referen
 166 compared, 2 inactive, 0 without reliable match, 0 flagged
 166 active FIN phase pairs after exclusions
 === ZD_CHECK_PPP_COORD finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=59.85. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station INEG: soft limit 30 m exceeded in E=36.93; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-71.19. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MIZU: soft limit 30 m exceeded in E=41.92; hard limit not exceeded.
+Monitor station NYA1: soft limit 30 m exceeded in U=-34.31; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=34.56; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=87.39. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=43.43, U=-34.31; hard limit not exceeded.
+Excluded station TWTF: hard limit 50 m exceeded in U=50.40. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
