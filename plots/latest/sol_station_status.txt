@@ -1762,6 +1762,8 @@
 26/357	Reduced number of stations (float)	PTVL	excluded	
 26/357	Reduced number of stations (float)	SAMO	excluded	
 26/357	Reduced number of stations (fixed)	PALM	monitor	
+26/357	PPP	KIRI	excluded	phase coverage: at most 18000 s (60 nominal epochs, 60 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263570_KIRI.OUT
+26/357	PPP	KOUC	excluded	phase coverage: at most 10200 s (34 nominal epochs, 34 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263570_KOUC.OUT
 26/357	PPP	SMST	excluded	CODSPP: program failed after retry
 26/357	Fixed RINEX exclusions	AIRA	excluded	Fixed exclusion: AIRA3570.26O
 26/357	Fixed RINEX exclusions	AMU2	excluded	Fixed exclusion: AMU23570.26O
