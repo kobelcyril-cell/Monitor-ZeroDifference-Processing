@@ -2905,7 +2905,9 @@ Arc-split: SATCRUX 4 0 written for satellite 106 at 2026-12-23 00:00:00; combine
 BLOCK NOT FOUND
 
 --- CHECK_SAT_RMS ---
-BLOCK NOT FOUND
+Checking file: ORBGEN_APR3580.OUT
+RMS soft limit: 5 m; hard limit: 15 m
+No satellites above hard limit or with invalid RMS were detected.
 
 --- CHECK_AR_SAT ---
 BLOCK NOT FOUND
