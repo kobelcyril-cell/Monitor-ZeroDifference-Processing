@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:24:02.138521",
+  "updated": "2026-12-25T09:25:01.636091",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -175,13 +175,13 @@
           "id": "241",
           "name": "ZD_CODSPP_P",
           "extra": "PPP_GEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "242",
           "name": "ZD_CODSPP_E",
           "extra": "PPP_GEN",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "243",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 31
+      "progress": 34
     }
   ],
   "IX": [
@@ -394,7 +394,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T09:24:02+01:00",
+    "checked_at": "2026-12-25T09:25:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
