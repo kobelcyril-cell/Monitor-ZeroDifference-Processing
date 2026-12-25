@@ -161,3 +161,26 @@ PPP excluded station SMST (CODSPP): program failed after retry
 Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263570.PRC (mtime 1798188497); FIN >= 20 and FIN >= 5 x EDL
 168 stations compared, 0 flagged, 278 PZH stations after exclusions
 === ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263570 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263570.PRC (mtime 1798188497); minimum phase coverage 360 minutes
+KIRI flagged: 60 nominal epochs x 300 s, 60 clocks x 300 s; upper bound 18000 s; start 26-12-23  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263570_KIRI.OUT
+KOUC flagged: 34 nominal epochs x 300 s, 34 clocks x 300 s; upper bound 10200 s; start 26-12-23  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263570_KOUC.OUT
+168 active FIN stations checked, 2 flagged, 166 PZH stations after exclusions
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KIRI3570.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KIRI3570.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KIRI3570.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KIRI3570.CZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KOUC3570.PZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KOUC3570.PZO
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KOUC3570.CZH
+DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KOUC3570.CZO
+PPP excluded station KIRI (phase coverage): at most 18000 s (60 nominal epochs, 60 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263570_KIRI.OUT
+PPP excluded station KOUC (phase coverage): at most 10200 s (34 nominal epochs, 34 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263570_KOUC.OUT
+=== ZD_CHECK_PPP_COVERAGE finished ===
+
+=== ZD_CHECK_PPP_COORD started: 20263570 ===
+PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263570.PRC; reference: /storage/scratch/aiub/camp/CK_ZDGNSS_R/STA/R1F_263570.CRD; 3D limit > 25 cm
+166 compared, 2 inactive, 0 without reliable match, 0 flagged
+166 active FIN phase pairs after exclusions
+=== ZD_CHECK_PPP_COORD finished ===
