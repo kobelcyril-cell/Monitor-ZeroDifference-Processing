@@ -156,3 +156,8 @@ Fixed exclusion: AMU2 (AMU23570.26O exists)
 Fixed exclusion: NYA2 (NYA23570.26O exists)
 Fixed exclusion: NRMD (NRMD3570.26O exists)
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263570 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263570.PRC (mtime 1798188497); FIN >= 20 and FIN >= 5 x EDL
+168 stations compared, 0 flagged, 278 PZH stations after exclusions
+=== ZD_CHECK_PPP_RMS finished ===
