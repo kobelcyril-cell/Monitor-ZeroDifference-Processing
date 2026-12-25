@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:30:02.112116",
+  "updated": "2026-12-25T06:31:30.913679",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -159,22 +159,22 @@
           "id": "901",
           "name": "ZD_CHECK_MAUPRP_DEL",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_MIN_STA",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 87
+      "progress": 95
     }
   ],
   "FA": [
@@ -292,7 +292,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T06:30:02+01:00",
+    "checked_at": "2026-12-25T06:31:31+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -3844,9 +3844,9 @@
         "errors": 0
       },
       {
-        "stage": "FA",
-        "date": "2026-12-23",
-        "seconds": 4731,
+        "stage": "PHASESCREENING",
+        "date": "2026-12-24",
+        "seconds": 2297,
         "errors": 0
       },
       {
@@ -4206,7 +4206,8 @@
         "stages": [
           "PREPARATION",
           "PREPROCESSING",
-          "CODESCREENING"
+          "CODESCREENING",
+          "PHASESCREENING"
         ]
       }
     ],
@@ -7189,6 +7190,12 @@
         "errors": 0
       },
       {
+        "stage": "PHASESCREENING",
+        "date": "2026-12-24",
+        "seconds": 2297,
+        "errors": 0
+      },
+      {
         "stage": "PREPARATION",
         "date": "2026-12-24",
         "seconds": 1002,
@@ -7207,6 +7214,22 @@
       {
         "date": "2026-12-24",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
