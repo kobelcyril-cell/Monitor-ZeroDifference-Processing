@@ -107,3 +107,25 @@ Checked 82 covered-epochs lines; 0 satellite(s) with coverage different from 288
 Monitor station MIZU: soft limit 30 m exceeded in N=-45.55; hard limit not exceeded.
 Monitor station PALM: soft limit 30 m exceeded in U=38.71; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.090        224      2140772        81194
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3254877      3172739       2.5%
+GLO   23        2290676      2231369       2.6%
+GAL   30        2915548      2721667       6.6%
+BEI   30        2472363      2411781       2.5%
+QZS   3          296590       290694       2.0%
+tot   118      11230054     10828250       3.6%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         5737           83.0
+GAL         4717           86.4
+BEI         4036           86.5
+=============================================================
