@@ -40,3 +40,9 @@ WARNING: WES2 (WES23590.26O): missing PZH after import; check RNXSMT/RXOBV3 repo
 Number of station observation files for session 3590: 114; V_MINC: 100.
 Station count is larger than V_MINC.
 === ZD_CHECK_MIN_STA finished ===
+==== DELETE OUTLIER OBS FILES ====
+CODXTR file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/CODXTR.26_3590
+Timestamp  : Sat Dec 26 05:20:20 2026
+Found station with >50% bad obs: NYAL 10317M001 -> files removed (4)
+Total deleted files: 4
+=========================
