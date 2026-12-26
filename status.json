@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:57:16.901211",
+  "updated": "2026-12-26T05:58:02.394395",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -163,16 +163,16 @@
           "id": "200",
           "name": "ZD_CHECK_MIN_STA",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 92
+      "progress": 96
     }
   ],
   "PHASESCREENING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T05:57:17+01:00",
+    "checked_at": "2026-12-26T05:58:03+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -7204,6 +7204,14 @@
       {
         "date": "2026-12-25",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
           [
             "FIND_OUTLIER_STA",
             "finished"
