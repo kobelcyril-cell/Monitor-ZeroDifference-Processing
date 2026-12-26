@@ -71,3 +71,17 @@ Deleted outlier station file: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/KERG359
 Station KERG: deleted 4 file(s) matching KERG3590.*.
 Deleted 4 outlier station file(s). Jumping to PID 100.
 === FIND_OUTLIER_STA finished (repeat processing) ===
+
+=== FIND_OUTLIER_STA started ===
+Running HELMR1 before residual analysis.
+
+File: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/HELMR_CR_263590.OUT
+Stations: 112 | Outlier candidates: 0
+HELMR1 RMS: 65.54 mm
+Component   Median [mm]     Robust scale [mm]  Limit |r-Median| [mm]
+    N         -2.315              64.745                  776.942
+    E          0.055              58.363                  700.351
+    U         -1.990              33.974                  407.685
+Station              N [mm]    E [mm]    U [mm]   3D [mm]    Score  Finding
+No outlier candidates detected.
+=== FIND_OUTLIER_STA finished ===
