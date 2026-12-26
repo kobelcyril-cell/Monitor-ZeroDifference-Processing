@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:44:02.026930",
+  "updated": "2026-12-26T09:45:02.075134",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -289,13 +289,13 @@
           "id": "331",
           "name": "ZD_CRDMERGE",
           "extra": "PPP_AUX",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "601",
           "name": "ZD_DEL_RXO",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "901",
@@ -340,7 +340,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 78
+      "progress": 80
     }
   ],
   "IX": [
@@ -394,7 +394,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T09:44:02+01:00",
+    "checked_at": "2026-12-26T09:45:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
