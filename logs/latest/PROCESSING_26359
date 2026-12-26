@@ -25,3 +25,18 @@ No satellites above hard limit or with invalid RMS were detected.
 Checking file: SMT263590.SMC
 No data gaps detected in PHASE OBSERVATIONS.
 === CHECK_SAT_GAPS finished ===
+
+=== CHECK_IMPORTED_STA started ===
+RAW stations: 120; missing or empty PZH: 6
+WARNING: CMUM (CMUM3590.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: GMSD (GMSD3590.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: KIRI (KIRI3590.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: MELI (MELI3590.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: SGPO (SGPO3590.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+WARNING: WES2 (WES23590.26O): missing PZH after import; check RNXSMT/RXOBV3 reports.
+=== CHECK_IMPORTED_STA finished ===
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3590: 114; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
