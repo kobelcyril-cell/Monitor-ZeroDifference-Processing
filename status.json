@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:06:01.694947",
+  "updated": "2026-12-26T05:07:02.354790",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T05:06:01+01:00",
+    "checked_at": "2026-12-26T05:07:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -7287,6 +7287,10 @@
       {
         "date": "2026-12-25",
         "events": [
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
           [
             "STATION_SELECTION",
             "started"
