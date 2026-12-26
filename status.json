@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:25:01.951135",
+  "updated": "2026-12-26T08:26:01.509210",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -123,13 +123,13 @@
           "id": "140",
           "name": "ZD_ADDNEQ2_DATFIL",
           "extra": "ZD_1DC",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "141",
           "name": "ZD_FIX_CHK",
           "extra": "ZD_1DC",
-          "status": "running"
+          "status": "waiting"
         },
         {
           "id": "149",
@@ -204,7 +204,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 48
+      "progress": 44
     }
   ],
   "FINISH": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T08:25:02+01:00",
+    "checked_at": "2026-12-26T08:26:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
