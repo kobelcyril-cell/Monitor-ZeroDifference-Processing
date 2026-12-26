@@ -46,3 +46,8 @@ Timestamp  : Sat Dec 26 05:20:20 2026
 Found station with >50% bad obs: NYAL 10317M001 -> files removed (4)
 Total deleted files: 4
 =========================
+
+=== ZD_CHECK_MIN_STA started ===
+Number of station observation files for session 3590: 113; V_MINC: 100.
+Station count is larger than V_MINC.
+=== ZD_CHECK_MIN_STA finished ===
