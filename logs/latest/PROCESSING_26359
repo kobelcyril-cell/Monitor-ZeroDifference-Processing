@@ -156,3 +156,19 @@ Fixed exclusion: AMU2 (AMU23590.26O exists)
 Fixed exclusion: NYA2 (NYA23590.26O exists)
 Fixed exclusion: NRMD (NRMD3590.26O exists)
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263590 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263590.PRC (mtime 1798354824); FIN >= 20 and FIN >= 5 x EDL
+168 stations compared, 0 flagged, 277 PZH stations after exclusions
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263590 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263590.PRC (mtime 1798354824); minimum phase coverage 360 minutes
+168 active FIN stations checked, 0 flagged, 168 PZH stations after exclusions
+=== ZD_CHECK_PPP_COVERAGE finished ===
+
+=== ZD_CHECK_PPP_COORD started: 20263590 ===
+PPP Part 9: /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263590.PRC; reference: /storage/scratch/aiub/camp/CK_ZDGNSS_R/STA/R1F_263590.CRD; 3D limit > 25 cm
+168 compared, 0 inactive, 0 without reliable match, 0 flagged
+168 active FIN phase pairs after exclusions
+=== ZD_CHECK_PPP_COORD finished ===
