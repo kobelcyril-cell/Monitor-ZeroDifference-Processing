@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:05:01.451566",
+  "updated": "2026-12-27T05:06:01.121442",
   "PREPARATION": [
     {
       "session_id": "263600",
@@ -57,19 +57,19 @@
           "id": "110",
           "name": "ZD_STATION_SELECTION",
           "extra": "NO_OPT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_CHECK_OBSENTRIES",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "121",
           "name": "ZD_CHECK_VAPL_ENTRIES",
           "extra": "NO_OPT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "122",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 32
+      "progress": 40
     }
   ],
   "PREPROCESSING": [
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-27T05:05:01+01:00",
+    "checked_at": "2026-12-27T05:06:01+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -7285,6 +7285,18 @@
       {
         "date": "2026-12-26",
         "events": [
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
           [
             "STATION_SELECTION",
             "started"
