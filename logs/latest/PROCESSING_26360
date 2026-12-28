@@ -168,3 +168,16 @@ DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POLV3600.CZH
 DELETED /storage/scratch/aiub/camp/CK_ZDGNSS_R/OBS/POLV3600.CZO
 PPP excluded station POLV (coordinates): PPP-R1F 3D=36.3382 cm > 25 cm, dXYZ=(-4.233,-1.561,-36.057) cm, DOMES=12336M001, R1F=unflagged
 === ZD_CHECK_PPP_COORD finished ===
+
+=== CHECK PROCESS: SOL started ===
+Excluded station AC24: hard limit 50 m exceeded in U=63.91. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station CHUM: soft limit 30 m exceeded in E=33.35; hard limit not exceeded.
+Excluded station JDPR: hard limit 50 m exceeded in N=-72.89. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station MARS: soft limit 30 m exceeded in U=-31.09; hard limit not exceeded.
+Monitor station MIZU: soft limit 30 m exceeded in E=40.85; hard limit not exceeded.
+Monitor station PALM: soft limit 30 m exceeded in U=34.44; hard limit not exceeded.
+Excluded station PTVL: hard limit 50 m exceeded in N=90.63. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+Monitor station SAMO: soft limit 30 m exceeded in N=48.89, U=-36.93; hard limit not exceeded.
+Monitor station STR2: soft limit 30 m exceeded in N=-34.93, E=47.11; hard limit not exceeded.
+Excluded station TWTF: hard limit 50 m exceeded in U=56.20. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
+=== CHECK PROCESS: SOL finished ===
