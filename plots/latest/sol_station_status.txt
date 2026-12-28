@@ -1845,6 +1845,16 @@
 26/360	Reduced number of stations (float)	PTVL	excluded	
 26/360	Reduced number of stations (float)	SAMO	excluded	
 26/360	Reduced number of stations (fixed)	PALM	monitor	
+26/360	Full station network	AC24	excluded	
+26/360	Full station network	CHUM	monitor	
+26/360	Full station network	JDPR	excluded	
+26/360	Full station network	MARS	monitor	
+26/360	Full station network	MIZU	monitor	
+26/360	Full station network	PALM	monitor	
+26/360	Full station network	PTVL	excluded	
+26/360	Full station network	SAMO	monitor	
+26/360	Full station network	STR2	monitor	
+26/360	Full station network	TWTF	excluded	
 26/360	PPP	KARR	excluded	phase coverage: at most 3600 s (12 nominal epochs, 12 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263600_KARR.OUT
 26/360	PPP	KIRI	excluded	phase coverage: at most 14400 s (48 nominal epochs, 48 receiver clocks) below 360 min; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263600_KIRI.OUT
 26/360	PPP	POLV	excluded	coordinates: PPP-R1F 3D=36.3382 cm > 25 cm, dXYZ=(-4.233,-1.561,-36.057) cm, DOMES=12336M001, R1F=unflagged
