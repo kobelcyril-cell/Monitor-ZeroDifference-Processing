@@ -134,3 +134,13 @@ Fixed exclusion: AMU2 (AMU23600.26O exists)
 Fixed exclusion: NYA2 (NYA23600.26O exists)
 Fixed exclusion: NRMD (NRMD3600.26O exists)
 PPP excluded station SMST (CODSPP): program failed after retry
+
+=== ZD_CHECK_PPP_RMS started: 20263600 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263600.PRC (mtime 1798441187); FIN >= 20 and FIN >= 5 x EDL
+166 stations compared, 0 flagged, 278 PZH stations after exclusions
+=== ZD_CHECK_PPP_RMS finished ===
+
+=== ZD_CHECK_PPP_COVERAGE started: 20263600 ===
+Report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/PPP_20263600.PRC (mtime 1798441187); minimum phase coverage 360 minutes
+KARR flagged: 12 nominal epochs x 300 s, 12 clocks x 300 s; upper bound 3600 s; start 26-12-26  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263600_KARR.OUT
+KIRI flagged: 48 nominal epochs x 300 s, 48 clocks x 300 s; upper bound 14400 s; start 26-12-26  0:00:00; report /storage/scratch/aiub/camp/CK_ZDGNSS_R/OUT/FIN_20263600_KIRI.OUT
