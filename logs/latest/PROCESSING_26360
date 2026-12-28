@@ -181,3 +181,25 @@ Monitor station SAMO: soft limit 30 m exceeded in N=48.89, U=-36.93; hard limit 
 Monitor station STR2: soft limit 30 m exceeded in N=-34.93, E=47.11; hard limit not exceeded.
 Excluded station TWTF: hard limit 50 m exceeded in U=56.20. Re-included in PPP if not explicitly excluded in script ZD_COPY_OBS
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.630        550      4798943       143952
+==============================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3752142      3628495       3.3%
+GLO   23        2661134      2569095       3.5%
+GAL   30        3317234      3083936       7.0%
+BEI   30        2889474      2806961       2.9%
+QZS   3          319737       313087       2.1%
+tot   118      12939721     12401574       4.2%
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS        11993           87.8
+GAL         9892           89.2
+BEI         7440           87.2
+=============================================================
