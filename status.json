@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:03:01.510671",
+  "updated": "2026-12-29T05:04:02.064507",
   "PREPARATION": [
     {
       "session_id": "263620",
@@ -298,7 +298,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-29T05:03:01+01:00",
+    "checked_at": "2026-12-29T05:04:02+01:00",
     "window_days": 55,
     "validation": {
       "rows": [
@@ -7478,111 +7478,6 @@
           [
             "CHECK_OBSENTRIES",
             "started"
-          ]
-        ]
-      },
-      {
-        "date": "2026-12-25",
-        "events": [
-          [
-            "ZD_CHECK_PPP_COORD",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_COVERAGE",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "finished"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "finished"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_IMPORTED_STA",
-            "finished"
-          ],
-          [
-            "CHECK_IMPORTED_STA",
-            "started"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "started"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "started"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "finished"
           ]
         ]
       }
