@@ -134,3 +134,25 @@ Monitor station MARS: soft limit 30 m exceeded in E=46.76, U=-30.17; hard limit 
 Monitor station MIZU: soft limit 30 m exceeded in N=-43.44; hard limit not exceeded.
 Monitor station PALM: soft limit 30 m exceeded in U=40.81; hard limit not exceeded.
 === CHECK PROCESS: SOL finished ===
+==== GPSXTR STATISTICS ====
+       RMS       #FIL         #OBS         #PAR
+------------------------------------------------------
+     1.030        220      2106614        79254
+==============================================
+==== Ambiguity resolution statistics ====
+SYS    Amb total  L1&L2 rel (%)
+-------------------------------------------------------------
+GPS         5426           85.7
+GAL         4603           87.0
+BEI         3865           86.9
+=============================================================
+==== OBSXTR STATISTICS ====
+Sys   Sat         Total       Usable        Bad
+-----------------------------------------------
+GPS   32        3186427      3109101       2.4%
+GLO   23        2257905      2199572       2.6%
+GAL   30        2886632      2675043       7.3%
+BEI   30        2442964      2388523       2.2%
+QZS   3          299058       292252       2.3%
+tot   118      11072986     10664491       3.7%
+==============================================
